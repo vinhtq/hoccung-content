@@ -1,0 +1,259 @@
+# Maths skill graph, grades 1–12, following the GDPT 2018 programme (first cut, 17/12/2026).
+#
+# Each skill has a generator with the same code in hoccung-backend app/learning/generators.py
+# (the backend refuses to start if one is missing); SymPy computes
+# every answer key. `prereqs` are the skills a learner needs first: a weak skill's weak
+# prerequisite is reported as the likely root cause (plan §4.6).
+#
+# This is a working subset of the programme, not the whole of it: add skills here and a
+# generator for each. Names follow the wording of the Vietnamese textbooks.
+
+subject: math
+skills:
+  # ---- Lớp 1
+  - code: m1.add_sub_10
+    grade: 1
+    name: Cộng, trừ trong phạm vi 10
+    prereqs: []
+  - code: m1.compare_100
+    grade: 1
+    name: So sánh các số trong phạm vi 100
+    prereqs: []
+  - code: m1.add_sub_100_no_carry
+    grade: 1
+    name: Cộng, trừ không nhớ trong phạm vi 100
+    prereqs: [m1.add_sub_10]
+
+  # ---- Lớp 2
+  - code: m2.add_sub_100_carry
+    grade: 2
+    name: Cộng, trừ có nhớ trong phạm vi 100
+    prereqs: [m1.add_sub_100_no_carry]
+  - code: m2.mul_div_2_5
+    grade: 2
+    name: Phép nhân, phép chia (bảng 2, bảng 5)
+    prereqs: [m1.add_sub_100_no_carry]
+  - code: m2.add_sub_1000
+    grade: 2
+    name: Cộng, trừ trong phạm vi 1000
+    prereqs: [m2.add_sub_100_carry]
+
+  # ---- Lớp 3
+  - code: m3.mul_div_tables
+    grade: 3
+    name: Nhân, chia trong bảng (bảng 2 đến bảng 9)
+    prereqs: [m2.mul_div_2_5]
+  - code: m3.mul_by_one_digit
+    grade: 3
+    name: Nhân số có hai, ba chữ số với số có một chữ số
+    prereqs: [m3.mul_div_tables]
+  - code: m3.div_by_one_digit
+    grade: 3
+    name: Chia số có hai, ba chữ số cho số có một chữ số
+    prereqs: [m3.mul_div_tables]
+  - code: m3.order_of_operations
+    grade: 3
+    name: Tính giá trị của biểu thức (có dấu ngoặc)
+    prereqs: [m3.mul_div_tables, m2.add_sub_1000]
+
+  # ---- Lớp 4
+  - code: m4.add_sub_large
+    grade: 4
+    name: Cộng, trừ các số có nhiều chữ số
+    prereqs: [m2.add_sub_1000]
+  - code: m4.mul_div_multi_digit
+    grade: 4
+    name: Nhân, chia với số có hai chữ số
+    prereqs: [m3.mul_by_one_digit, m3.div_by_one_digit]
+  - code: m4.average
+    grade: 4
+    name: Tìm số trung bình cộng
+    prereqs: [m4.add_sub_large, m3.div_by_one_digit]
+  - code: m4.fraction_simplify
+    grade: 4
+    name: Rút gọn phân số
+    prereqs: [m3.mul_div_tables]
+  - code: m4.fraction_add_sub
+    grade: 4
+    name: Cộng, trừ phân số
+    prereqs: [m4.fraction_simplify]
+  - code: m4.fraction_mul_div
+    grade: 4
+    name: Nhân, chia phân số
+    prereqs: [m4.fraction_simplify]
+
+  # ---- Lớp 5
+  - code: m5.decimal_add_sub
+    grade: 5
+    name: Cộng, trừ số thập phân
+    prereqs: [m4.add_sub_large]
+  - code: m5.decimal_mul_div
+    grade: 5
+    name: Nhân, chia số thập phân
+    prereqs: [m5.decimal_add_sub, m4.mul_div_multi_digit]
+  - code: m5.percent
+    grade: 5
+    name: Tỉ số phần trăm
+    prereqs: [m5.decimal_mul_div, m4.fraction_mul_div]
+  - code: m5.area_triangle_trapezoid
+    grade: 5
+    name: Diện tích hình tam giác, hình thang
+    prereqs: [m5.decimal_mul_div]
+
+  # ---- Lớp 6
+  - code: m6.powers
+    grade: 6
+    name: Lũy thừa với số mũ tự nhiên
+    prereqs: [m4.mul_div_multi_digit]
+  - code: m6.gcd_lcm
+    grade: 6
+    name: Ước chung lớn nhất, bội chung nhỏ nhất
+    prereqs: [m3.mul_div_tables]
+  - code: m6.integer_ops
+    grade: 6
+    name: Phép tính với số nguyên
+    prereqs: [m3.order_of_operations]
+  - code: m6.fraction_ops
+    grade: 6
+    name: Phép tính với phân số (có số âm)
+    prereqs: [m6.integer_ops, m4.fraction_add_sub, m4.fraction_mul_div]
+
+  # ---- Lớp 7
+  - code: m7.rational_ops
+    grade: 7
+    name: Phép tính với số hữu tỉ
+    prereqs: [m6.fraction_ops, m5.decimal_mul_div]
+  - code: m7.proportion
+    grade: 7
+    name: Tỉ lệ thức
+    prereqs: [m7.rational_ops]
+  - code: m7.sqrt_basic
+    grade: 7
+    name: Căn bậc hai số học
+    prereqs: [m6.powers]
+  - code: m7.evaluate_expression
+    grade: 7
+    name: Giá trị của biểu thức đại số
+    prereqs: [m6.integer_ops, m6.powers]
+  - code: m7.poly_add_sub
+    grade: 7
+    name: Cộng, trừ đa thức một biến
+    prereqs: [m7.evaluate_expression]
+  - code: m7.poly_mul
+    grade: 7
+    name: Nhân đa thức một biến
+    prereqs: [m7.poly_add_sub]
+
+  # ---- Lớp 8
+  - code: m8.identities
+    grade: 8
+    name: Hằng đẳng thức đáng nhớ
+    prereqs: [m7.poly_mul]
+  - code: m8.factor
+    grade: 8
+    name: Phân tích đa thức thành nhân tử
+    prereqs: [m8.identities, m6.gcd_lcm]
+  - code: m8.rational_expr
+    grade: 8
+    name: Rút gọn phân thức đại số
+    prereqs: [m8.factor]
+  - code: m8.linear_equation
+    grade: 8
+    name: Phương trình bậc nhất một ẩn
+    prereqs: [m7.rational_ops]
+  - code: m8.pythagoras
+    grade: 8
+    name: Định lí Pythagore
+    prereqs: [m7.sqrt_basic]
+
+  # ---- Lớp 9
+  - code: m9.radicals
+    grade: 9
+    name: Biến đổi biểu thức chứa căn bậc hai
+    prereqs: [m7.sqrt_basic, m8.identities]
+  - code: m9.linear_system
+    grade: 9
+    name: Hệ hai phương trình bậc nhất hai ẩn
+    prereqs: [m8.linear_equation]
+  - code: m9.linear_inequality
+    grade: 9
+    name: Bất phương trình bậc nhất một ẩn
+    prereqs: [m8.linear_equation]
+  - code: m9.quadratic_equation
+    grade: 9
+    name: Phương trình bậc hai một ẩn
+    prereqs: [m8.factor, m9.radicals]
+  - code: m9.vieta
+    grade: 9
+    name: Định lí Viète
+    prereqs: [m9.quadratic_equation]
+
+  # ---- Lớp 10
+  - code: m10.parabola_vertex
+    grade: 10
+    name: Hàm số bậc hai, đỉnh của parabol
+    prereqs: [m9.quadratic_equation]
+  - code: m10.quadratic_inequality
+    grade: 10
+    name: Dấu của tam thức bậc hai, bất phương trình bậc hai
+    prereqs: [m9.quadratic_equation, m9.linear_inequality]
+  - code: m10.dot_product
+    grade: 10
+    name: Tích vô hướng của hai vectơ
+    prereqs: [m6.integer_ops]
+  - code: m10.counting
+    grade: 10
+    name: Hoán vị, chỉnh hợp, tổ hợp
+    prereqs: [m4.mul_div_multi_digit]
+  - code: m10.binomial
+    grade: 10
+    name: Nhị thức Newton
+    prereqs: [m10.counting, m8.identities]
+  - code: m10.probability
+    grade: 10
+    name: Xác suất cổ điển
+    prereqs: [m10.counting, m4.fraction_simplify]
+
+  # ---- Lớp 11
+  - code: m11.trig_values
+    grade: 11
+    name: Giá trị lượng giác của góc lượng giác
+    prereqs: [m8.pythagoras]
+  - code: m11.arithmetic_seq
+    grade: 11
+    name: Cấp số cộng
+    prereqs: [m8.linear_equation]
+  - code: m11.geometric_seq
+    grade: 11
+    name: Cấp số nhân
+    prereqs: [m6.powers]
+  - code: m11.exp_log
+    grade: 11
+    name: Lũy thừa và lôgarit
+    prereqs: [m6.powers]
+  - code: m11.limits
+    grade: 11
+    name: Giới hạn của hàm số
+    prereqs: [m8.rational_expr]
+  - code: m11.derivative
+    grade: 11
+    name: Đạo hàm
+    prereqs: [m11.limits, m7.poly_mul]
+
+  # ---- Lớp 12
+  - code: m12.extrema
+    grade: 12
+    name: Cực trị của hàm số
+    prereqs: [m11.derivative, m9.quadratic_equation]
+  - code: m12.antiderivative
+    grade: 12
+    name: Nguyên hàm
+    prereqs: [m11.derivative]
+  - code: m12.integral
+    grade: 12
+    name: Tích phân
+    prereqs: [m12.antiderivative]
+  - code: m12.distance_3d
+    grade: 12
+    name: Khoảng cách giữa hai điểm trong không gian Oxyz
+    prereqs: [m8.pythagoras, m10.dot_product]
