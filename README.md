@@ -5,6 +5,7 @@ Content the hoccung-backend reads at start-up. No code lives here.
 | Path | What it holds |
 |---|---|
 | `curriculum/<subject>.yaml` | Skill graph per subject, following GDPT 2018: code, grade, name, prerequisites |
+| `evals/math-300.jsonl` | Frozen maths eval set: 300 questions over every skill and difficulty, keys from SymPy. Rebuild only on purpose (`python -m app.evals.math_eval build` in the backend), since results are compared over time |
 | `items/` | (later) reviewed question bank |
 | `sources/` | (later) licensed source manifests for the tutor's citations: URL, licence, version |
 
