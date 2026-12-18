@@ -1,0 +1,396 @@
+# Hand-written questions for the reading skills of Ngữ văn (first cut, 18/12/2026).
+#
+# Each item: skill, difficulty (1 làm quen, 2 cơ bản, 3 nâng cao), passage (an id from
+# passages.yaml, shown above the question), prompt, then either
+#   answer + wrong: a multiple-choice question (the app shuffles the four options), or
+#   accept: a short typed answer; any listed form is right (case and punctuation ignored;
+#           the right words without the right accents get half credit and a spelling note).
+# explain: why the answer is right (shown after the answer is revealed, and to teachers).
+
+items:
+  # ---------------------------------------------------------------- v6.narrative_reading
+  - skill: v6.narrative_reading
+    difficulty: 1
+    passage: but_chi
+    prompt: 'Câu chuyện được kể theo ngôi thứ mấy?'
+    answer: 'Ngôi thứ nhất'
+    wrong:
+      - 'Ngôi thứ hai'
+      - 'Ngôi thứ ba'
+      - 'Không xác định được'
+    explain: 'Người kể xưng "tôi" và kể lại chuyện của chính mình.'
+  - skill: v6.narrative_reading
+    difficulty: 1
+    passage: but_chi
+    prompt: 'Cây bút chì của nhân vật "tôi" có màu gì?'
+    answer: 'Màu xanh'
+    wrong:
+      - 'Màu đỏ'
+      - 'Màu vàng'
+      - 'Màu đen'
+    explain: '"Tôi có một cây bút chì màu xanh mà bố mua cho trong ngày khai giảng."'
+  - skill: v6.narrative_reading
+    difficulty: 2
+    passage: but_chi
+    prompt: 'Vì sao nhân vật "tôi" bẻ đôi cây bút chì?'
+    answer: 'Để chia cho bạn Minh dùng trong giờ kiểm tra'
+    wrong:
+      - 'Vì cây bút đã bị gãy sẵn'
+      - 'Vì bố bảo phải làm như vậy'
+      - 'Để vẽ được hai bức tranh cùng lúc'
+    explain: 'Minh quên mang bút trong giờ kiểm tra; "tôi" bẻ đôi bút, chuốt lại một nửa và đưa cho bạn.'
+  - skill: v6.narrative_reading
+    difficulty: 3
+    passage: but_chi
+    prompt: 'Câu nói của bố: "Cây bút ngắn đi một nửa, nhưng con thì vừa lớn thêm một chút đấy" có ý nghĩa gì?'
+    answer: 'Biết chia sẻ với bạn giúp con trưởng thành hơn'
+    wrong:
+      - 'Con đã cao thêm sau năm học'
+      - 'Bố sẽ mua cho con cây bút mới'
+      - 'Bố trách con làm hỏng bút'
+    explain: '"Lớn thêm" ở đây là lớn về tâm hồn, nhân cách: biết hi sinh cái mình quý để giúp bạn.'
+  - skill: v6.narrative_reading
+    difficulty: 1
+    passage: ong_lao_trong_cay
+    prompt: 'Ông lão trồng loại cây gì?'
+    answer: 'Cây mít'
+    wrong:
+      - 'Cây bàng'
+      - 'Cây xoài'
+      - 'Cây tre'
+    explain: 'Ông "cặm cụi đào hố, trồng những cây mít non".'
+  - skill: v6.narrative_reading
+    difficulty: 2
+    passage: ong_lao_trong_cay
+    prompt: 'Câu chuyện được kể theo ngôi thứ mấy?'
+    answer: 'Ngôi thứ ba'
+    wrong:
+      - 'Ngôi thứ nhất'
+      - 'Ngôi thứ hai'
+      - 'Kết hợp ngôi thứ nhất và ngôi thứ hai'
+    explain: 'Người kể giấu mình, gọi các nhân vật là "ông lão", "cậu bé".'
+  - skill: v6.narrative_reading
+    difficulty: 2
+    passage: ong_lao_trong_cay
+    prompt: 'Vì sao ông lão vẫn trồng cây dù biết mình khó được ăn quả?'
+    answer: 'Ông trồng cho con cháu đời sau, như ông nội đã trồng cho ông'
+    wrong:
+      - 'Ông muốn bán gỗ mít'
+      - 'Ông không biết cây mít lâu ra quả'
+      - 'Ông trồng để giữ đất cho khỏi bị lấy'
+    explain: '"Ông trồng cây này cho các cháu, cũng như ông nội ông đã trồng cho ông."'
+  - skill: v6.narrative_reading
+    difficulty: 3
+    passage: ong_lao_trong_cay
+    prompt: 'Chi tiết cậu bé xách xô nước ra tưới cây cùng ông lão cho thấy điều gì?'
+    answer: 'Cậu bé đã hiểu và muốn tiếp nối việc làm của ông lão'
+    wrong:
+      - 'Cậu bé bị ông lão bắt phải tưới cây'
+      - 'Cậu bé muốn được ăn mít sớm'
+      - 'Cậu bé thấy tưới cây là một trò chơi vui'
+    explain: 'Sau lời giải thích của ông lão, cậu bé "đứng lặng hồi lâu" rồi tự nguyện cùng chăm cây: cậu đã thấm bài học về lòng biết ơn và trách nhiệm với thế hệ sau.'
+
+  # ---------------------------------------------------------------- v8.poem_reading
+  - skill: v8.poem_reading
+    difficulty: 1
+    passage: qua_deo_ngang
+    prompt: 'Thời điểm nhà thơ đến Đèo Ngang là lúc nào?'
+    answer: 'Buổi chiều tà'
+    wrong:
+      - 'Sáng sớm'
+      - 'Giữa trưa'
+      - 'Nửa đêm'
+    explain: '"Bước tới Đèo Ngang, bóng xế tà": bóng mặt trời đã xế, lúc chiều tà.'
+  - skill: v8.poem_reading
+    difficulty: 2
+    passage: qua_deo_ngang
+    prompt: 'Hai câu thơ "Lom khom dưới núi, tiều vài chú, / Lác đác bên sông, chợ mấy nhà" gợi cảnh như thế nào?'
+    answer: 'Cảnh có sự sống con người nhưng thưa thớt, vắng vẻ'
+    wrong:
+      - 'Cảnh đông vui, nhộn nhịp'
+      - 'Cảnh hoàn toàn không có bóng người'
+      - 'Cảnh chợ phiên tấp nập'
+    explain: 'Từ láy "lom khom", "lác đác" và các từ chỉ số lượng ít "vài", "mấy" cho thấy con người nhỏ bé, thưa thớt giữa núi đèo.'
+  - skill: v8.poem_reading
+    difficulty: 3
+    passage: qua_deo_ngang
+    prompt: 'Cụm từ "ta với ta" ở câu cuối thể hiện tâm trạng gì của nhà thơ?'
+    answer: 'Nỗi cô đơn, chỉ có mình đối diện với chính mình'
+    wrong:
+      - 'Niềm vui gặp lại bạn cũ'
+      - 'Sự hào hứng trước cảnh đẹp'
+      - 'Sự giận dữ với cảnh vật'
+    explain: '"Ta với ta" chỉ một người: nhà thơ một mình đối diện với "trời, non, nước" bao la, mang "một mảnh tình riêng".'
+  - skill: v8.poem_reading
+    difficulty: 1
+    passage: ban_den_choi_nha
+    prompt: 'Ai là người đến chơi nhà nhà thơ?'
+    answer: 'Một người bạn lâu năm'
+    wrong:
+      - 'Đứa cháu nhỏ'
+      - 'Người hàng xóm'
+      - 'Người đi chợ về'
+    explain: '"Đã bấy lâu nay, bác tới nhà": "bác" là người bạn lâu ngày mới gặp.'
+  - skill: v8.poem_reading
+    difficulty: 2
+    passage: ban_den_choi_nha
+    prompt: 'Sáu câu thơ giữa (từ câu 2 đến câu 7) nói lên điều gì?'
+    answer: 'Nhà thơ không có gì để tiếp đãi bạn cho tử tế'
+    wrong:
+      - 'Nhà thơ rất giàu có'
+      - 'Vườn nhà nhà thơ bị bỏ hoang'
+      - 'Nhà thơ không muốn gặp bạn'
+    explain: 'Thứ gì cũng có mà như không: cá không chài được, gà không bắt được, rau quả còn non, đến miếng trầu cũng không có.'
+  - skill: v8.poem_reading
+    difficulty: 3
+    passage: ban_den_choi_nha
+    prompt: '"Ta với ta" trong câu cuối bài này mang ý nghĩa gì?'
+    answer: 'Tình bạn gắn bó, chân thành, không cần đến vật chất'
+    wrong:
+      - 'Sự cô đơn của nhà thơ'
+      - 'Nỗi buồn vì bạn không đến'
+      - 'Sự tiếc nuối vì nghèo'
+    explain: 'Khác với "ta với ta" trong "Qua Đèo Ngang", ở đây là hai người bạn hoà làm một: chỉ cần có nhau là đủ.'
+  - skill: v8.poem_reading
+    difficulty: 1
+    passage: thu_dieu
+    prompt: 'Bài thơ tả cảnh mùa nào?'
+    answer: 'Mùa thu'
+    wrong:
+      - 'Mùa xuân'
+      - 'Mùa hạ'
+      - 'Mùa đông'
+    explain: '"Ao thu lạnh lẽo nước trong veo", nhan đề "Thu điếu" là câu cá mùa thu.'
+  - skill: v8.poem_reading
+    difficulty: 2
+    passage: thu_dieu
+    prompt: 'Các từ "trong veo", "tẻo teo", "vắng teo" có chung vần gì, gợi cảm giác gì?'
+    answer: 'Vần "eo", gợi không gian nhỏ hẹp, tĩnh lặng'
+    wrong:
+      - 'Vần "ao", gợi sự rộn ràng'
+      - 'Vần "eo", gợi không gian rộng lớn ồn ào'
+      - 'Vần "ơ", gợi sự lo âu'
+    explain: 'Vần "eo" (gieo vần ở các câu 1, 2, 4, 6, 8) khép lại, gợi không gian thu nhỏ dần và tĩnh mịch.'
+  - skill: v8.poem_reading
+    difficulty: 1
+    passage: banh_troi_nuoc
+    prompt: 'Bài thơ miêu tả chiếc bánh trôi nước để nói về ai?'
+    answer: 'Người phụ nữ trong xã hội xưa'
+    wrong:
+      - 'Người nông dân'
+      - 'Trẻ em'
+      - 'Người thợ làm bánh'
+    explain: 'Nhà thơ mượn hình ảnh chiếc bánh (lời xưng "thân em") để nói về vẻ đẹp và số phận người phụ nữ.'
+  - skill: v8.poem_reading
+    difficulty: 3
+    passage: banh_troi_nuoc
+    prompt: 'Câu thơ "Mà em vẫn giữ tấm lòng son" khẳng định điều gì?'
+    answer: 'Dù số phận bị người khác định đoạt, người phụ nữ vẫn giữ phẩm chất trong sáng, thuỷ chung'
+    wrong:
+      - 'Chiếc bánh có nhân màu đỏ nên rất ngon'
+      - 'Người phụ nữ phải nghe theo người khác'
+      - 'Người phụ nữ muốn rời xa quê hương'
+    explain: '"Tấm lòng son" là tấm lòng son sắt, trong sạch; chữ "mà" và "vẫn" nhấn mạnh sự kiên định dù "rắn nát mặc dầu tay kẻ nặn".'
+
+  # ---------------------------------------------------------------- v9.argument_reading
+  - skill: v9.argument_reading
+    difficulty: 1
+    passage: doc_sach
+    prompt: 'Vấn đề được bàn luận trong văn bản là gì?'
+    answer: 'Lợi ích của việc đọc sách mỗi ngày'
+    wrong:
+      - 'Tác hại của điện thoại thông minh'
+      - 'Cách viết một cuốn sách hay'
+      - 'Lịch sử ra đời của sách'
+    explain: 'Câu nêu vấn đề: "đọc sách mỗi ngày vẫn là một thói quen quý giá đối với mỗi người".'
+  - skill: v9.argument_reading
+    difficulty: 2
+    passage: doc_sach
+    prompt: 'Câu nào nêu luận điểm của đoạn văn thứ hai?'
+    answer: 'Trước hết, sách mở rộng hiểu biết của chúng ta.'
+    wrong:
+      - 'Một cuốn sách lịch sử đưa ta trở về hàng nghìn năm trước.'
+      - 'Những điều ấy không chỉ là thông tin rời rạc.'
+      - 'Đọc sách còn rèn luyện khả năng tập trung.'
+    explain: 'Câu mở đoạn nêu luận điểm; các câu sau là lí lẽ và bằng chứng làm rõ luận điểm đó.'
+  - skill: v9.argument_reading
+    difficulty: 2
+    passage: doc_sach
+    prompt: 'Câu "Nhiều nghiên cứu cho thấy người có thói quen đọc sách thường ghi nhớ tốt hơn và diễn đạt mạch lạc hơn" đóng vai trò gì?'
+    answer: 'Bằng chứng'
+    wrong:
+      - 'Luận đề'
+      - 'Câu kết luận'
+      - 'Câu chuyển đoạn'
+    explain: 'Câu dẫn kết quả nghiên cứu để chứng minh cho luận điểm "đọc sách rèn luyện khả năng tập trung".'
+  - skill: v9.argument_reading
+    difficulty: 3
+    passage: doc_sach
+    prompt: 'Đoạn văn cuối có tác dụng gì đối với lập luận của bài?'
+    answer: 'Bổ sung một khía cạnh, tránh cách hiểu cực đoan về việc đọc sách'
+    wrong:
+      - 'Phủ định toàn bộ các ý trước đó'
+      - 'Đưa ra thêm một lợi ích của sách'
+      - 'Kể một câu chuyện minh hoạ'
+    explain: '"Tuy nhiên, đọc sách không có nghĩa là đọc thật nhiều mà không chọn lọc": tác giả nhìn vấn đề nhiều chiều, đưa ra lời khuyên cụ thể.'
+  - skill: v9.argument_reading
+    difficulty: 1
+    passage: tiet_kiem_nuoc
+    prompt: 'Người viết kêu gọi điều gì?'
+    answer: 'Mỗi người hãy tiết kiệm nước'
+    wrong:
+      - 'Xây thêm nhà máy nước'
+      - 'Không dùng nước để tưới cây'
+      - 'Chuyển đến vùng có nhiều nước'
+    explain: '"Tiết kiệm nước là trách nhiệm của mỗi chúng ta... Hãy bắt đầu từ chính mình, ngay hôm nay."'
+  - skill: v9.argument_reading
+    difficulty: 2
+    passage: tiet_kiem_nuoc
+    prompt: 'Những việc "khoá vòi khi đánh răng, sửa ngay vòi nước bị rỉ, dùng nước vo gạo để tưới cây" được đưa ra nhằm chứng minh điều gì?'
+    answer: 'Tiết kiệm nước không hề khó'
+    wrong:
+      - 'Nước ngọt trên Trái Đất rất ít'
+      - 'Nhiều vùng đang thiếu nước'
+      - 'Gia đình nào cũng lãng phí nước'
+    explain: 'Đó là các bằng chứng cho luận điểm "tiết kiệm nước không hề khó".'
+  - skill: v9.argument_reading
+    difficulty: 3
+    passage: tiet_kiem_nuoc
+    prompt: 'Trong đoạn cuối, người viết dùng cách lập luận nào với ý kiến "một gia đình tiết kiệm thì chẳng thay đổi được gì"?'
+    answer: 'Bác bỏ ý kiến đó'
+    wrong:
+      - 'Đồng tình với ý kiến đó'
+      - 'Giải thích ý kiến đó'
+      - 'Bỏ qua ý kiến đó'
+    explain: 'Nêu ý kiến trái chiều rồi phản bác: "Nhưng biển lớn cũng được làm nên từ những giọt nước nhỏ."'
+
+  # ---------------------------------------------------------------- v10.info_reading
+  - skill: v10.info_reading
+    difficulty: 1
+    passage: rung_ngap_man
+    prompt: 'Theo văn bản, rừng ngập mặn mọc ở đâu?'
+    answer: 'Vùng đất ven biển, nơi nước mặn và nước ngọt gặp nhau'
+    wrong:
+      - 'Trên các sườn núi cao'
+      - 'Giữa các sa mạc'
+      - 'Quanh các hồ nước ngọt trong đất liền'
+    explain: 'Câu mở đầu văn bản nêu định nghĩa này.'
+  - skill: v10.info_reading
+    difficulty: 2
+    passage: rung_ngap_man
+    prompt: 'Bộ phận nào giúp cây đước đứng vững trước sóng?'
+    answer: 'Rễ chống mọc từ thân xuống bùn'
+    wrong:
+      - 'Rễ thở nhô lên khỏi mặt bùn'
+      - 'Lá to và dày'
+      - 'Thân cây rỗng'
+    explain: '"Cây đước có rễ chống mọc từ thân xuống bùn, giúp cây đứng vững trước sóng." Rễ thở là của cây mắm.'
+  - skill: v10.info_reading
+    difficulty: 2
+    passage: rung_ngap_man
+    prompt: 'Đoạn văn thứ ba được trình bày theo cách nào?'
+    answer: 'Liệt kê các lợi ích theo thứ tự'
+    wrong:
+      - 'So sánh hai loại rừng'
+      - 'Kể theo trình tự thời gian'
+      - 'Nêu nguyên nhân rồi đến kết quả'
+    explain: 'Đoạn văn dùng "Thứ nhất", "Thứ hai", "Thứ ba" để liệt kê ba lợi ích.'
+  - skill: v10.info_reading
+    difficulty: 3
+    passage: rung_ngap_man
+    prompt: 'Mục đích chính của văn bản là gì?'
+    answer: 'Cung cấp hiểu biết về rừng ngập mặn và nhắc nhở việc bảo vệ rừng'
+    wrong:
+      - 'Kể lại một chuyến đi tham quan rừng'
+      - 'Bày tỏ nỗi nhớ quê hương ven biển'
+      - 'Hướng dẫn cách nuôi tôm'
+    explain: 'Văn bản thông tin giới thiệu nơi phân bố, đặc điểm, lợi ích, rồi kết thúc bằng lời nhắc bảo vệ rừng.'
+  - skill: v10.info_reading
+    difficulty: 1
+    passage: ong_mat
+    prompt: 'Trong một đàn ong mật, loại ong nào đông nhất?'
+    answer: 'Ong thợ'
+    wrong:
+      - 'Ong chúa'
+      - 'Ong đực'
+      - 'Ba loại có số lượng bằng nhau'
+    explain: '"Ong thợ chiếm số lượng đông nhất."'
+  - skill: v10.info_reading
+    difficulty: 2
+    passage: ong_mat
+    prompt: '"Điệu nhảy" của ong thợ dùng để làm gì?'
+    answer: 'Báo cho các con ong khác hướng và khoảng cách đến vườn hoa'
+    wrong:
+      - 'Gọi ong chúa ra khỏi tổ'
+      - 'Đuổi kẻ thù ra xa'
+      - 'Báo hiệu trời sắp mưa'
+    explain: '"Qua hướng và tốc độ của điệu nhảy, những con ong khác biết được vườn hoa ở hướng nào và cách tổ bao xa."'
+  - skill: v10.info_reading
+    difficulty: 3
+    passage: ong_mat
+    prompt: 'Vì sao từ "điệu nhảy" trong văn bản được đặt trong dấu ngoặc kép?'
+    answer: 'Vì từ này được dùng theo nghĩa đặc biệt, không phải điệu nhảy thật của con người'
+    wrong:
+      - 'Vì đó là lời nói của nhân vật'
+      - 'Vì đó là tên một cuốn sách'
+      - 'Vì người viết muốn chế giễu loài ong'
+    explain: 'Dấu ngoặc kép đánh dấu từ ngữ dùng với nghĩa đặc biệt (cách di chuyển của ong được gọi ví von là điệu nhảy).'
+
+  # ---------------------------------------------------------------- v11.rhetoric_effect
+  - skill: v11.rhetoric_effect
+    difficulty: 1
+    prompt: 'Trong câu "Lòng mẹ bao la như biển cả", biện pháp so sánh có tác dụng gì?'
+    answer: 'Làm nổi bật tình yêu thương rộng lớn, vô tận của mẹ'
+    wrong:
+      - 'Tả màu xanh của biển'
+      - 'Cho thấy mẹ sống ở vùng biển'
+      - 'Nhấn mạnh sự nghiêm khắc của mẹ'
+    explain: 'Lấy cái cụ thể, rộng lớn (biển cả) để làm rõ cái trừu tượng (lòng mẹ).'
+  - skill: v11.rhetoric_effect
+    difficulty: 1
+    prompt: 'Trong câu "Ông mặt trời vươn vai thức dậy sau dãy núi", biện pháp nhân hoá có tác dụng gì?'
+    answer: 'Làm cho mặt trời trở nên gần gũi, sinh động như con người'
+    wrong:
+      - 'Cho biết chính xác giờ mặt trời mọc'
+      - 'Làm cho câu văn ngắn gọn hơn'
+      - 'Nhấn mạnh độ cao của dãy núi'
+    explain: 'Gọi "ông", gán hành động "vươn vai thức dậy" của người cho mặt trời.'
+  - skill: v11.rhetoric_effect
+    difficulty: 2
+    passage: qua_deo_ngang
+    prompt: 'Phép đối trong hai câu "Lom khom dưới núi, tiều vài chú, / Lác đác bên sông, chợ mấy nhà" có tác dụng gì?'
+    answer: 'Tạo sự cân đối, làm nổi bật cảnh thưa thớt, hoang vắng của núi đèo'
+    wrong:
+      - 'Làm cho cảnh vật đông vui hơn'
+      - 'Kể lại một sự việc theo thời gian'
+      - 'Bộc lộ trực tiếp niềm vui của nhà thơ'
+    explain: '"Lom khom" đối "lác đác", "dưới núi" đối "bên sông", "tiều vài chú" đối "chợ mấy nhà": cảnh cân đối mà vắng vẻ.'
+  - skill: v11.rhetoric_effect
+    difficulty: 2
+    prompt: 'Phép điệp ngữ trong câu "Học, học nữa, học mãi" có tác dụng gì?'
+    answer: 'Nhấn mạnh việc học phải liên tục, suốt đời'
+    wrong:
+      - 'Cho thấy người nói bị lặp từ'
+      - 'Kể các môn học khác nhau'
+      - 'Diễn tả sự mệt mỏi khi học'
+    explain: 'Từ "học" lặp lại ba lần với mức độ tăng dần ("nữa", "mãi").'
+  - skill: v11.rhetoric_effect
+    difficulty: 3
+    passage: thu_dieu
+    prompt: 'Câu thơ "Cá đâu đớp động dưới chân bèo" lấy động để tả tĩnh. Điều đó có tác dụng gì?'
+    answer: 'Âm thanh rất nhỏ cũng nghe thấy được, làm nổi bật sự yên tĩnh tuyệt đối của cảnh thu'
+    wrong:
+      - 'Cho thấy ao có rất nhiều cá'
+      - 'Làm cảnh thu trở nên ồn ào'
+      - 'Cho biết nhà thơ câu được nhiều cá'
+    explain: 'Một tiếng cá đớp mồi khẽ khàng cũng vang lên được, vì không gian quá tĩnh lặng.'
+  - skill: v11.rhetoric_effect
+    difficulty: 3
+    passage: banh_troi_nuoc
+    prompt: 'Thành ngữ "bảy nổi ba chìm" được vận dụng trong bài thơ có tác dụng gì?'
+    answer: 'Vừa tả chiếc bánh khi luộc, vừa gợi số phận long đong, chìm nổi của người phụ nữ'
+    wrong:
+      - 'Chỉ để tả cách luộc bánh'
+      - 'Kể số lần người phụ nữ đi xa'
+      - 'Nói về cảnh lũ lụt ở quê'
+    explain: 'Bài thơ có hai lớp nghĩa; thành ngữ "bảy nổi ba chìm" gắn được với cả hai.'

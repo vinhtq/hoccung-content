@@ -1,0 +1,275 @@
+# Word lists for the Tiếng Việt / Ngữ văn generators (first cut, 18/12/2026). Each list feeds one
+# or more skills in curriculum/literature.yaml; the backend (app/learning/gen_literature.py) builds
+# the questions and their answer choices from these entries, so one wrong entry makes many wrong
+# questions: teachers, please check the lists themselves, not only the samples in
+# review/literature.md.
+#
+# Rules for entries: one clear answer only. Leave out words that textbooks classify differently
+# (for example "chim chóc", "tươi tốt" as láy/ghép) unless the entry says which answer is taught.
+
+# v2.spelling: correct spelling and a common misspelling (the misspelling must not be a real word
+# that would also fit).
+spelling:
+  ch/tr:
+    - [trung thực, chung thực]
+    - [chăm chỉ, trăm chỉ]
+    - [trong veo, chong veo]
+    - [chậm chạp, trậm trạp]
+    - [trái cây, chái cây]
+    - [che chở, tre chở]
+    - [trầm trồ, chầm chồ]
+    - [chông chênh, trông trênh]
+  s/x:
+    - [sạch sẽ, xạch xẽ]
+    - [xinh xắn, sinh sắn]
+    - [sáng sủa, xáng xủa]
+    - [xanh xao, sanh sao]
+    - [sâu sắc, xâu xắc]
+    - [xôn xao, sôn sao]
+    - [sung sướng, xung xướng]
+    - [xào xạc, sào sạc]
+  r/d/gi:
+    - [rực rỡ, dực dỡ]
+    - [dịu dàng, rịu ràng]
+    - [giản dị, dản dị]
+    - [gian dối, dan dối]
+    - [rộn ràng, dộn dàng]
+    - [dõng dạc, giõng giạc]
+    - [rì rào, dì dào]
+    - [giữ gìn, dữ dìn]
+  l/n:
+    - [lo lắng, no nắng]
+    - [nóng nực, lóng lực]
+    - [long lanh, nong nanh]
+    - [nết na, lết la]
+    - [lấp lánh, nấp nánh]
+    - [nặng nề, lặng lề]
+    - [no nê, lo lê]
+    - [lung linh, nung ninh]
+  dấu hỏi/dấu ngã:
+    - [suy nghĩ, suy nghỉ]
+    - [kĩ lưỡng, kỉ lưỡng]
+    - [sẵn sàng, sẳn sàng]
+    - [dũng cảm, dủng cảm]
+    - [mỏi mệt, mõi mệt]
+    - [nghỉ ngơi, nghĩ ngơi]
+    - [bổ ích, bỗ ích]
+    - [vẽ tranh, vẻ tranh]
+
+# v2.word_types (lớp 2–3): từ chỉ sự vật, hoạt động, đặc điểm.
+word_types:
+  sự vật: [bàn, ghế, cây, dòng sông, mẹ, học sinh, quyển vở, con mèo, bông hoa, ngôi nhà, mặt trời, cái bút]
+  hoạt động: [chạy, đọc, viết, hát, nhảy, quét nhà, tưới cây, bơi, ngủ, vẽ, nấu cơm, học bài]
+  đặc điểm: [đỏ, cao, xanh, chăm chỉ, hiền lành, nhanh, ngọt, thơm, to, dũng cảm, mềm mại, sạch sẽ]
+
+# v4.sentence_purpose (lớp 4): câu kể, câu hỏi, câu cảm, câu khiến.
+sentence_purpose:
+  câu kể:
+    - Sáng nay, em đi học sớm.
+    - Mẹ em là giáo viên.
+    - Đàn cò trắng bay qua cánh đồng.
+    - Bạn Lan học rất giỏi.
+    - Mùa thu, lá vàng rơi đầy ngõ.
+    - Ông em thường đọc báo sau bữa sáng.
+  câu hỏi:
+    - Bạn đã làm bài tập chưa?
+    - Vì sao bầu trời có màu xanh?
+    - Ai là người vẽ bức tranh này?
+    - Bao giờ lớp mình đi tham quan?
+    - Bạn có thích đọc truyện không?
+    - Nhà bạn ở đâu?
+  câu cảm:
+    - Ôi, bông hoa đẹp quá!
+    - Chà, bạn Nam chạy nhanh thật!
+    - Trời ơi, mưa to quá!
+    - Ồ, hôm nay trời đẹp ghê!
+    - Thương quá, chú chim bị ướt hết rồi!
+    - Ôi chao, chiếc bánh thơm làm sao!
+  câu khiến:
+    - Em hãy đóng cửa sổ lại.
+    - Các bạn đừng nói chuyện trong giờ học.
+    - Mời bác vào nhà uống nước.
+    - Con đi rửa tay rồi ăn cơm nhé.
+    - Hãy giữ gìn vệ sinh chung!
+    - Cậu cho tớ mượn cái thước nhé.
+sentence_purpose_meaning:
+  câu kể: kể, tả hoặc giới thiệu về sự vật, sự việc
+  câu hỏi: hỏi về điều mình chưa biết
+  câu cảm: bộc lộ cảm xúc của người nói
+  câu khiến: nêu yêu cầu, đề nghị, mong muốn
+
+# v4.punctuation: a sentence with ___ where one punctuation mark goes, and that mark.
+punctuation:
+  - ["Vườn nhà em có cam___ bưởi và nhãn.", ","]
+  - ["Sáng nay___ em dậy sớm tập thể dục.", ","]
+  - ["Trên bàn có đủ thứ___ sách, vở, bút, thước.", ":"]
+  - ["Mẹ dặn em___ \"Con nhớ mang áo mưa nhé!\"", ":"]
+  - ["Bạn tên là gì___", "?"]
+  - ["Ôi, cảnh biển đẹp quá___", "!"]
+  - ["Hôm qua, em được điểm mười môn Toán___", "."]
+  - ["Vì trời mưa to___ trận đấu phải hoãn lại.", ","]
+  - ["Lan hỏi Nam___ \"Cậu đã đọc cuốn truyện này chưa?\"", ":"]
+  - ["Mùa xuân___ cây cối đâm chồi nảy lộc.", ","]
+  - ["Khi nào cậu về quê___", "?"]
+  - ["Chà, chiếc diều bay cao thật___", "!"]
+
+# v5.synonyms: groups of words with the same or nearly the same meaning.
+synonyms:
+  - [siêng năng, chăm chỉ, cần cù]
+  - [nhanh, mau, lẹ]
+  - [đẹp, xinh, xinh đẹp]
+  - [Tổ quốc, đất nước, non sông, giang sơn]
+  - [hiền, hiền lành, hiền hậu]
+  - [nhỏ, bé, tí hon]
+  - [dũng cảm, gan dạ, can đảm, anh dũng]
+  - [thông minh, sáng dạ, nhanh trí]
+  - [chết, mất, qua đời, hi sinh]
+  - [ăn, xơi, chén]
+  - [vui, vui vẻ, vui mừng]
+  - [to, lớn, to lớn]
+
+# v5.antonyms: a word and the words accepted as its antonym (typed answers accept any of them).
+antonyms:
+  - [cao, [thấp]]
+  - [to, [nhỏ, bé]]
+  - [nóng, [lạnh]]
+  - [nhanh, [chậm]]
+  - [vui, [buồn]]
+  - [dài, [ngắn]]
+  - [khó, [dễ]]
+  - [trẻ, [già]]
+  - [mạnh, [yếu]]
+  - [chăm chỉ, [lười biếng, lười nhác]]
+  - [thật thà, [gian dối, dối trá]]
+  - [rộng, [hẹp]]
+  - [sạch, [bẩn]]
+  - [giàu, [nghèo]]
+  - [đúng, [sai]]
+  - [mới, [cũ]]
+  - [đẹp, [xấu]]
+  - [đông, [vắng]]
+
+# v6.word_structure: từ đơn, từ ghép, từ láy. "traps" look like láy but are taught as ghép.
+word_structure:
+  từ đơn: [nhà, cây, sông, ăn, đi, đẹp, mưa, gió, núi, chạy]
+  từ ghép: [sách vở, nhà cửa, xe đạp, hoa hồng, quần áo, bàn ghế, máy bay, núi sông, cây cối, ông bà]
+  từ láy: [long lanh, xinh xắn, lấp lánh, rì rào, thăm thẳm, đo đỏ, lom khom, lác đác, mênh mông, ngoan ngoãn]
+  traps: [tươi tốt, mặt mũi, đi đứng, buôn bán, tốt tươi, mong muốn]
+
+# v6.rhetoric_basic / v7.rhetoric_advanced: example sentences, one device each.
+rhetoric:
+  so sánh:
+    - Mặt trăng tròn như cái đĩa bạc treo giữa trời.
+    - Những chùm hoa phượng đỏ rực như những đốm lửa.
+    - Lòng mẹ bao la như biển cả.
+    - Tiếng suối trong như tiếng hát xa.
+    - Hai mắt chú mèo tròn như hai hòn bi ve.
+  nhân hoá:
+    - Ông mặt trời vươn vai thức dậy sau dãy núi.
+    - Cây bàng đứng trầm ngâm bên góc sân trường.
+    - Chị gió vội vàng chạy qua cánh đồng.
+    - Những cánh hoa mỉm cười chào nắng sớm.
+    - Bác chim sẻ gọi cả xóm thức dậy.
+  ẩn dụ:
+    - Uống nước nhớ nguồn.
+    - Ăn quả nhớ kẻ trồng cây.
+    - Gần mực thì đen, gần đèn thì rạng.
+    - Thuyền về có nhớ bến chăng, / Bến thì một dạ khăng khăng đợi thuyền.
+  hoán dụ:
+    - Cả lớp im lặng lắng nghe cô giảng bài.
+    - Cả làng đổ ra đường đón đoàn bộ đội.
+    - Nhà ấy có năm miệng ăn.
+    - Có bàn tay chăm chỉ, đất cằn cũng nở hoa.
+  nói quá:
+    - Bài toán này khó đến mức nghĩ nát óc cũng không ra.
+    - Cô ấy đẹp nghiêng nước nghiêng thành.
+    - Lỗ mũi mười tám gánh lông.
+    - Tiếng cười của các bạn vang dội cả góc trời.
+  nói giảm nói tránh:
+    - Ông em đã đi xa mãi mãi.
+    - Bài viết của em còn chưa được hay lắm.
+    - Cụ ấy đã về với tổ tiên.
+    - Bạn ấy học chưa được chăm lắm.
+  điệp ngữ:
+    - Học, học nữa, học mãi.
+    - Em yêu biển, yêu những con sóng bạc đầu, yêu cả những cánh buồm nâu ngoài khơi.
+    - Mỗi sáng mẹ dậy sớm, mỗi trưa mẹ tất bật, mỗi tối mẹ lại thức khuya.
+    - Đi, đi mãi, đi cho đến ngày thành công.
+
+# v6.idioms: thành ngữ, meaning, and an example sentence with ___ where the idiom goes.
+idioms:
+  - ["Chân cứng đá mềm", "vượt qua mọi gian khổ, khó khăn (lời chúc khi lên đường)", "Chúc các anh lên đường ___, sớm trở về."]
+  - ["Đồng cam cộng khổ", "cùng nhau chia sẻ lúc sung sướng cũng như lúc khó khăn", "Hai người bạn ấy đã ___ suốt những năm tháng gian khó."]
+  - ["Một nắng hai sương", "làm lụng vất vả từ sáng sớm đến tối", "Bố mẹ em ___ ngoài đồng để nuôi các con ăn học."]
+  - ["Nước đổ đầu vịt", "nói mãi mà người nghe vẫn không tiếp thu", "Nhắc cậu ấy mãi mà như ___, chẳng thay đổi gì."]
+  - ["Ếch ngồi đáy giếng", "hiểu biết hạn hẹp mà lại tự cho là giỏi", "Đừng như ___, hãy chịu khó đọc sách để mở mang hiểu biết."]
+  - ["Đẽo cày giữa đường", "không có chính kiến, ai nói gì cũng làm theo", "Làm việc gì cũng phải có chủ kiến, đừng ___."]
+  - ["Cưỡi ngựa xem hoa", "làm việc qua loa, không tìm hiểu kĩ", "Đọc sách kiểu ___ thì chẳng nhớ được gì."]
+  - ["Thắt lưng buộc bụng", "chi tiêu dè sẻn, tiết kiệm trong lúc khó khăn", "Năm mất mùa, cả nhà phải ___."]
+  - ["Dời non lấp biển", "làm được những việc vô cùng lớn lao", "Đoàn kết một lòng thì có thể ___."]
+  - ["Ăn cháo đá bát", "vô ơn, phụ bạc người đã giúp đỡ mình", "Được giúp đỡ rồi quay lưng nói xấu người ta thì đúng là ___."]
+  - ["Mẹ tròn con vuông", "sinh nở bình an, mẹ và con đều khoẻ mạnh", "Cả nhà mừng vì cô em ___."]
+  - ["Mưa thuận gió hoà", "thời tiết thuận lợi cho mùa màng", "Năm nay ___, lúa trúng mùa."]
+
+# v7.proverbs: tục ngữ, its meaning, and its theme group. "/" marks a line break.
+proverbs:
+  - ["Tấc đất, tấc vàng.", "đất đai rất quý giá", "lao động sản xuất"]
+  - ["Nhất nước, nhì phân, tam cần, tứ giống.", "thứ tự quan trọng của các yếu tố trong trồng lúa", "lao động sản xuất"]
+  - ["Chuồn chuồn bay thấp thì mưa, / Bay cao thì nắng, bay vừa thì râm.", "kinh nghiệm dự báo thời tiết qua cách chuồn chuồn bay", "thiên nhiên"]
+  - ["Mau sao thì nắng, vắng sao thì mưa.", "trời nhiều sao thì nắng, ít sao thì mưa", "thiên nhiên"]
+  - ["Ráng mỡ gà, có nhà thì giữ.", "trời có ráng màu mỡ gà là dấu hiệu sắp có bão", "thiên nhiên"]
+  - ["Ăn quả nhớ kẻ trồng cây.", "biết ơn người đã tạo ra thành quả mà mình được hưởng", "con người và xã hội"]
+  - ["Có công mài sắt, có ngày nên kim.", "kiên trì, nhẫn nại thì việc khó mấy cũng thành công", "con người và xã hội"]
+  - ["Một cây làm chẳng nên non, / Ba cây chụm lại nên hòn núi cao.", "đoàn kết tạo nên sức mạnh", "con người và xã hội"]
+  - ["Đói cho sạch, rách cho thơm.", "dù nghèo khổ vẫn giữ phẩm chất trong sạch", "con người và xã hội"]
+  - ["Học thầy không tày học bạn.", "học hỏi từ bạn bè cũng rất quan trọng", "con người và xã hội"]
+  - ["Lá lành đùm lá rách.", "người khá giả đùm bọc, giúp đỡ người khó khăn", "con người và xã hội"]
+  - ["Không thầy đố mày làm nên.", "vai trò quan trọng của người thầy", "con người và xã hội"]
+
+# v8.sino_vietnamese: yếu tố Hán Việt, its meaning, and words that use it with that meaning.
+sino_vietnamese:
+  - [quốc, nước (đất nước), [quốc gia, quốc kì, ái quốc]]
+  - [gia, nhà, [gia đình, gia chủ, gia sản]]
+  - [sơn, núi, [sơn hà, giang sơn, sơn cước]]
+  - [giang, sông, [giang sơn, trường giang]]
+  - [hải, biển, [hải đảo, hải quân, hải cảng]]
+  - [nhân, người, [nhân loại, nhân dân, nhân vật]]
+  - [thủy, nước (chất lỏng), [thủy triều, thủy lợi, thủy điện]]
+  - [hỏa, lửa, [hỏa hoạn, hỏa lực, phòng hỏa]]
+  - [địa, đất, [địa lí, địa cầu, thổ địa]]
+  - [tiền, trước, [tiền đạo, tiền tuyến, tiền sử]]
+  - [hậu, sau, [hậu phương, hậu vệ, hậu quả]]
+  - [phi, bay, [phi công, phi cơ, phi hành]]
+  - [đại, lớn, [đại dương, đại lộ, vĩ đại]]
+  - [tiểu, nhỏ, [tiểu học, tiểu đội, tiểu đoàn]]
+  - [mẫu, mẹ, [phụ mẫu, mẫu tử, mẫu thân]]
+  - [nhật, ngày; mặt trời, [nhật kí, sinh nhật, nhật thực]]
+  - [nguyệt, tháng; mặt trăng, [nguyệt san, nguyệt thực]]
+  - [thư, sách, [thư viện, thư tịch]]
+# One yếu tố with different meanings in different words (difficulty 3).
+sino_homonyms:
+  - [thiên, [[thiên nhiên, trời], [thiên niên kỉ, nghìn], [thiên vị, nghiêng lệch về một bên]]]
+  - [tử, [[tử vong, chết], [phụ tử, con], [thiên tử, con]]]
+  - [phi, [[phi công, bay], [phi pháp, "không, trái với"]]]
+  - [đồng, [[đồng hương, cùng], [nhi đồng, trẻ em], [đồng thau, kim loại đồng]]]
+
+# v12.argument_methods: thao tác lập luận, with short examples.
+argument_methods:
+  giải thích:
+    - "\"Uống nước nhớ nguồn\" nghĩa là khi được hưởng thành quả, ta phải nhớ đến người đã làm ra nó."
+    - "Tự học là tự mình tìm tòi, suy nghĩ để hiểu và nắm vững kiến thức, không chờ ai nhắc nhở."
+  chứng minh:
+    - "Lòng yêu nước của nhân dân ta được thể hiện rõ qua những cuộc kháng chiến: từ cụ già đến em nhỏ đều góp sức mình."
+    - "Ai kiên trì đều có thể thành công: Thomas Edison đã thử hàng nghìn lần trước khi làm ra bóng đèn dùng được lâu."
+  phân tích:
+    - "Hình ảnh \"bảy nổi ba chìm\" gợi số phận long đong, bị xô đẩy của người phụ nữ trong xã hội cũ."
+    - "Đọc sách giúp ta hai điều: mở rộng hiểu biết về thế giới, và rèn khả năng suy nghĩ mạch lạc."
+  so sánh:
+    - "Nếu video ngắn cho ta thông tin nhanh nhưng rời rạc, thì sách cho ta kiến thức chậm hơn nhưng sâu và hệ thống."
+    - "Cũng viết về mùa thu, nhưng thơ Nguyễn Khuyến tĩnh lặng, còn nhiều bài thơ khác lại rộn ràng."
+  bác bỏ:
+    - "Có người cho rằng học giỏi chỉ cần thông minh. Nhưng thực tế, nhiều người thông minh mà lười học vẫn thất bại."
+    - "Nói rằng một người tiết kiệm nước chẳng thay đổi được gì là sai, bởi biển lớn cũng được làm nên từ những giọt nước nhỏ."
+  bình luận:
+    - "Thói quen dùng điện thoại quá nhiều là điều đáng lo ngại; nó không xấu tự thân, nhưng cần được dùng có giới hạn."
+    - "Câu tục ngữ \"Đói cho sạch, rách cho thơm\" đến nay vẫn còn nguyên giá trị, nhất là khi con người dễ bị cám dỗ bởi vật chất."

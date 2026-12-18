@@ -1,0 +1,234 @@
+# Reading passages for Ngữ văn practice (first cut, 18/12/2026).
+#
+# origin:
+#   bien_soan   written by Học cùng for practice (no copyright issue); teachers check the wording
+#   dan_gian    folk literature (ca dao, tục ngữ): public domain
+#   van_ban_goc a published text in the public domain (author died more than 50 years ago).
+#               Typed from memory of the school text: a teacher must check it against the
+#               textbook / an authoritative edition before release (marked in review/literature.md).
+#
+# form: poem (line breaks matter) | prose (paragraphs separated by a blank line).
+# mode: the main phương thức biểu đạt (tự sự, miêu tả, biểu cảm, nghị luận, thuyết minh), used by
+#       the skill v9.expression_modes. Poems used for v7.poem_form need nothing extra: the form is
+#       computed from the lines (number of lines, syllables per line).
+
+passages:
+  - id: banh_troi_nuoc
+    title: Bánh trôi nước
+    author: Hồ Xuân Hương
+    origin: van_ban_goc
+    form: poem
+    mode: biểu cảm
+    text: |
+      Thân em vừa trắng lại vừa tròn,
+      Bảy nổi ba chìm với nước non.
+      Rắn nát mặc dầu tay kẻ nặn,
+      Mà em vẫn giữ tấm lòng son.
+
+  - id: qua_deo_ngang
+    title: Qua Đèo Ngang
+    author: Bà Huyện Thanh Quan
+    origin: van_ban_goc
+    form: poem
+    mode: biểu cảm
+    text: |
+      Bước tới Đèo Ngang, bóng xế tà,
+      Cỏ cây chen đá, lá chen hoa.
+      Lom khom dưới núi, tiều vài chú,
+      Lác đác bên sông, chợ mấy nhà.
+      Nhớ nước đau lòng, con quốc quốc,
+      Thương nhà mỏi miệng, cái gia gia.
+      Dừng chân đứng lại, trời, non, nước,
+      Một mảnh tình riêng, ta với ta.
+
+  - id: ban_den_choi_nha
+    title: Bạn đến chơi nhà
+    author: Nguyễn Khuyến
+    origin: van_ban_goc
+    form: poem
+    mode: biểu cảm
+    text: |
+      Đã bấy lâu nay, bác tới nhà,
+      Trẻ thời đi vắng, chợ thời xa.
+      Ao sâu nước cả, khôn chài cá,
+      Vườn rộng rào thưa, khó đuổi gà.
+      Cải chửa ra cây, cà mới nụ,
+      Bầu vừa rụng rốn, mướp đương hoa.
+      Đầu trò tiếp khách, trầu không có,
+      Bác đến chơi đây, ta với ta.
+
+  - id: thu_dieu
+    title: Thu điếu (Câu cá mùa thu)
+    author: Nguyễn Khuyến
+    origin: van_ban_goc
+    form: poem
+    mode: miêu tả
+    text: |
+      Ao thu lạnh lẽo nước trong veo,
+      Một chiếc thuyền câu bé tẻo teo.
+      Sóng biếc theo làn hơi gợn tí,
+      Lá vàng trước gió khẽ đưa vèo.
+      Tầng mây lơ lửng trời xanh ngắt,
+      Ngõ trúc quanh co khách vắng teo.
+      Tựa gối, ôm cần lâu chẳng được,
+      Cá đâu đớp động dưới chân bèo.
+
+  - id: cong_cha
+    title: Công cha như núi Thái Sơn
+    author: Ca dao
+    origin: dan_gian
+    form: poem
+    mode: biểu cảm
+    text: |
+      Công cha như núi Thái Sơn,
+      Nghĩa mẹ như nước trong nguồn chảy ra.
+      Một lòng thờ mẹ kính cha,
+      Cho tròn chữ hiếu mới là đạo con.
+
+  - id: trong_dam
+    title: Trong đầm gì đẹp bằng sen
+    author: Ca dao
+    origin: dan_gian
+    form: poem
+    mode: miêu tả
+    text: |
+      Trong đầm gì đẹp bằng sen,
+      Lá xanh bông trắng lại chen nhị vàng.
+      Nhị vàng bông trắng lá xanh,
+      Gần bùn mà chẳng hôi tanh mùi bùn.
+
+  - id: mua_dau_mua
+    title: Mưa đầu mùa
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: poem
+    mode: miêu tả
+    text: |
+      Mây đen kéo về rồi,
+      Gió lùa qua ngõ nhỏ.
+      Lộp độp trên mái lá,
+      Mưa rơi xuống vườn xưa.
+      Cây cau ngẩng đầu đón,
+      Chị chuối vẫy tay chào.
+      Đất nằm im lặng thở,
+      Thơm mùi cỏ non tơ.
+
+  - id: buoi_sang
+    title: Buổi sáng
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: poem
+    mode: miêu tả
+    text: |
+      Ông mặt trời thức dậy,
+      Đánh thức cả xóm làng.
+      Chim chuyền cành ríu rít,
+      Lúa trải thảm vàng sang.
+
+  - id: but_chi
+    title: Cây bút chì
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: tự sự
+    text: |
+      Năm lớp sáu, tôi có một cây bút chì màu xanh mà bố mua cho trong ngày khai giảng. Tôi quý nó lắm, chỉ dùng để vẽ những bức tranh đẹp nhất.
+
+      Một hôm, Minh, bạn ngồi cạnh tôi, quên mang bút trong giờ kiểm tra. Minh lúng túng lục cặp, mặt đỏ bừng. Tôi nhìn cây bút chì xanh, rồi lại nhìn Minh. Cuối cùng, tôi bẻ đôi cây bút, chuốt lại một nửa và đưa cho bạn.
+
+      Hôm ấy về nhà, tôi kể lại cho bố nghe, lòng vẫn còn tiếc. Bố xoa đầu tôi và nói: "Cây bút ngắn đi một nửa, nhưng con thì vừa lớn thêm một chút đấy."
+
+      Đến bây giờ, nửa cây bút chì ấy vẫn nằm trong hộp bút của tôi. Mỗi lần nhìn thấy nó, tôi lại nhớ đến lời bố.
+
+  - id: ong_lao_trong_cay
+    title: Ông lão trồng cây
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: tự sự
+    text: |
+      Đầu làng có một ông lão đã ngoài tám mươi tuổi. Sáng nào ông cũng chống gậy ra bãi đất trống, cặm cụi đào hố, trồng những cây mít non.
+
+      Một cậu bé đi ngang qua, tò mò hỏi: "Ông ơi, cây mít phải mười năm nữa mới có quả. Lúc ấy ông còn ăn được không ạ?"
+
+      Ông lão cười hiền: "Cây mít ông đang ăn hôm nay là do ông nội ông trồng. Ông trồng cây này cho các cháu, cũng như ông nội ông đã trồng cho ông."
+
+      Cậu bé đứng lặng hồi lâu. Chiều hôm ấy, cậu xách xô nước ra tưới cho những cây mít non cùng ông.
+
+  - id: doc_sach
+    title: Đọc sách mỗi ngày
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: nghị luận
+    text: |
+      Trong thời đại mà điện thoại có thể trả lời mọi câu hỏi chỉ trong vài giây, nhiều người cho rằng đọc sách không còn cần thiết. Thật ra, đọc sách mỗi ngày vẫn là một thói quen quý giá đối với mỗi người, nhất là với tuổi trẻ.
+
+      Trước hết, sách mở rộng hiểu biết của chúng ta. Một cuốn sách lịch sử đưa ta trở về hàng nghìn năm trước; một cuốn sách khoa học giúp ta hiểu vì sao cầu vồng xuất hiện sau cơn mưa. Những điều ấy không chỉ là thông tin rời rạc mà được sắp xếp mạch lạc, giúp ta hiểu sâu và nhớ lâu.
+
+      Không chỉ vậy, đọc sách còn rèn luyện khả năng tập trung. Khác với việc lướt qua những đoạn video ngắn, đọc một cuốn sách đòi hỏi ta theo dõi một mạch suy nghĩ dài. Nhiều nghiên cứu cho thấy người có thói quen đọc sách thường ghi nhớ tốt hơn và diễn đạt mạch lạc hơn.
+
+      Tuy nhiên, đọc sách không có nghĩa là đọc thật nhiều mà không chọn lọc. Mỗi ngày chỉ cần hai mươi phút với một cuốn sách hay, đọc chậm và suy ngẫm, cũng đủ để mỗi người lớn lên từng chút một.
+
+  - id: tiet_kiem_nuoc
+    title: Hãy tiết kiệm nước
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: nghị luận
+    text: |
+      Nhiều người nghĩ rằng nước là thứ vô tận, mở vòi ra là có. Nhưng sự thật không như vậy: nước ngọt mà con người có thể sử dụng chỉ chiếm một phần rất nhỏ trong tổng lượng nước trên Trái Đất. Vì thế, tiết kiệm nước là trách nhiệm của mỗi chúng ta.
+
+      Tiết kiệm nước trước hết là để bảo vệ nguồn sống chung. Ở nhiều vùng, người dân phải đi bộ hàng giờ mới lấy được một can nước sạch. Mỗi lít nước ta lãng phí là một lít nước người khác có thể đang thiếu.
+
+      Hơn nữa, tiết kiệm nước không hề khó. Khoá vòi khi đánh răng, sửa ngay vòi nước bị rỉ, dùng nước vo gạo để tưới cây: những việc nhỏ ấy, nếu ai cũng làm, sẽ giữ lại được một lượng nước rất lớn.
+
+      Có người cho rằng một gia đình tiết kiệm thì chẳng thay đổi được gì. Nhưng biển lớn cũng được làm nên từ những giọt nước nhỏ. Hãy bắt đầu từ chính mình, ngay hôm nay.
+
+  - id: rung_ngap_man
+    title: Rừng ngập mặn
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: thuyết minh
+    text: |
+      Rừng ngập mặn là kiểu rừng mọc ở vùng đất ven biển, nơi nước mặn và nước ngọt gặp nhau và thuỷ triều lên xuống mỗi ngày. Ở Việt Nam, rừng ngập mặn có nhiều ở Cà Mau, Cần Giờ (Thành phố Hồ Chí Minh) và ven biển các tỉnh phía Bắc.
+
+      Các loài cây ngập mặn như đước, mắm, bần có những đặc điểm riêng để sống được trong môi trường khắc nghiệt. Cây đước có rễ chống mọc từ thân xuống bùn, giúp cây đứng vững trước sóng. Cây mắm có rễ thở nhô lên khỏi mặt bùn để lấy không khí.
+
+      Rừng ngập mặn mang lại nhiều lợi ích. Thứ nhất, rừng như một bức tường xanh chắn sóng, giảm sức tàn phá của bão và chống xói lở bờ biển. Thứ hai, đây là nơi sinh sống và sinh sản của nhiều loài tôm, cua, cá và chim. Thứ ba, rừng giữ lại phù sa, giúp bồi đắp đất mới ra phía biển.
+
+      Tuy vậy, diện tích rừng ngập mặn đang bị thu hẹp do việc phá rừng để nuôi tôm và xây dựng. Bảo vệ và trồng lại rừng ngập mặn là cách để bảo vệ chính cuộc sống của người dân ven biển.
+
+  - id: ong_mat
+    title: Loài ong mật
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: thuyết minh
+    text: |
+      Ong mật sống thành đàn, mỗi đàn có thể lên tới hàng chục nghìn con. Trong một đàn thường có ba loại ong: ong chúa, ong thợ và ong đực.
+
+      Ong chúa là con ong duy nhất đẻ trứng trong đàn. Ong thợ chiếm số lượng đông nhất; chúng làm hầu hết mọi việc như xây tổ, nuôi ấu trùng, bảo vệ tổ và đi lấy mật hoa. Ong đực có nhiệm vụ giao phối với ong chúa.
+
+      Khi tìm thấy một vườn hoa nhiều mật, ong thợ bay về tổ và thực hiện một "điệu nhảy" đặc biệt. Qua hướng và tốc độ của điệu nhảy, những con ong khác biết được vườn hoa ở hướng nào và cách tổ bao xa.
+
+      Ong mật không chỉ làm ra mật mà còn giúp thụ phấn cho cây trồng. Nhờ ong, nhiều loại cây ăn quả cho năng suất cao hơn.
+
+  - id: canh_dong
+    title: Cánh đồng buổi sớm
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: miêu tả
+    text: |
+      Mặt trời vừa nhô lên sau lũy tre làng, rải những tia nắng vàng nhạt xuống cánh đồng. Lúa đang thì con gái, xanh mướt một màu, lá lúa còn đọng những giọt sương long lanh như hạt ngọc. Gió nhẹ thổi qua, cả cánh đồng gợn lên như sóng. Xa xa, mấy cánh cò trắng chấp chới bay, thong thả đáp xuống bờ ruộng.
+
+  - id: thu_gui_ba
+    title: Gửi bà
+    author: Học cùng biên soạn
+    origin: bien_soan
+    form: prose
+    mode: biểu cảm
+    text: |
+      Bà ơi, đã ba tháng cháu chưa được về quê. Cháu nhớ bà nhiều lắm! Cháu nhớ những buổi trưa hè nằm trên chiếc võng tre, nghe bà kể chuyện cổ tích. Cháu nhớ cả mùi nồi cơm bà nấu bằng rơm, thơm đến lạ. Ở thành phố, chẳng có ai quạt cho cháu ngủ như bà. Cháu mong mau đến hè để được chạy ào vào lòng bà.

@@ -1,0 +1,109 @@
+# Ngữ văn skill graph (Tiếng Việt lớp 2–5, Ngữ văn lớp 6–12), following GDPT 2018 (first cut,
+# 18/12/2026). Only the parts a machine can grade reliably: Tiếng Việt knowledge (chính tả, từ, câu,
+# dấu câu, biện pháp tu từ, thành ngữ, tục ngữ, Hán Việt) and reading comprehension with chosen
+# answers. Writing (viết đoạn, viết bài) gets AI feedback against a checklist in a later step and
+# is not part of mastery.
+#
+# Where the questions come from (backend app/learning/gen_literature.py):
+#   - word-list skills build questions from literature/wordlists.yaml;
+#   - v7.poem_form and v9.expression_modes use literature/passages.yaml (the poem form is computed
+#     from the lines; the expression mode is the passage's `mode`);
+#   - reading skills (v6.narrative_reading, v8.poem_reading, v9.argument_reading,
+#     v10.info_reading, v11.rhetoric_effect) use the hand-written questions in literature/bank.yaml.
+#
+# Skill codes are permanent (mastery is stored by code): to rename, change `name` and keep `code`.
+# Teacher review: review/literature.md. `math_basis` is empty for every skill.
+
+subject: literature
+skills:
+  # ---- Lớp 2–5 (Tiếng Việt)
+  - code: v2.spelling
+    grade: 2
+    name: Chính tả (ch/tr, s/x, r/d/gi, l/n, dấu hỏi/dấu ngã)
+    prereqs: []
+  - code: v2.word_types
+    grade: 2
+    name: Từ chỉ sự vật, hoạt động, đặc điểm
+    prereqs: []
+  - code: v4.sentence_purpose
+    grade: 4
+    name: Câu kể, câu hỏi, câu cảm, câu khiến
+    prereqs: [v2.word_types]
+  - code: v4.punctuation
+    grade: 4
+    name: Dấu câu (dấu chấm, phẩy, hỏi, chấm than, hai chấm)
+    prereqs: [v4.sentence_purpose]
+  - code: v5.synonyms
+    grade: 5
+    name: Từ đồng nghĩa
+    prereqs: [v2.word_types]
+  - code: v5.antonyms
+    grade: 5
+    name: Từ trái nghĩa
+    prereqs: [v2.word_types]
+
+  # ---- Lớp 6
+  - code: v6.word_structure
+    grade: 6
+    name: Từ đơn, từ ghép, từ láy
+    prereqs: []
+  - code: v6.rhetoric_basic
+    grade: 6
+    name: Biện pháp tu từ so sánh, nhân hoá, ẩn dụ
+    prereqs: []
+  - code: v6.idioms
+    grade: 6
+    name: Thành ngữ
+    prereqs: [v5.synonyms]
+  - code: v6.narrative_reading
+    grade: 6
+    name: Đọc hiểu truyện (ngôi kể, nhân vật, chi tiết, ý nghĩa)
+    prereqs: []
+
+  # ---- Lớp 7
+  - code: v7.proverbs
+    grade: 7
+    name: Tục ngữ
+    prereqs: [v6.idioms]
+  - code: v7.poem_form
+    grade: 7
+    name: Nhận biết thể thơ
+    prereqs: []
+  - code: v7.rhetoric_advanced
+    grade: 7
+    name: Biện pháp tu từ hoán dụ, nói quá, nói giảm nói tránh, điệp ngữ
+    prereqs: [v6.rhetoric_basic]
+
+  # ---- Lớp 8
+  - code: v8.sino_vietnamese
+    grade: 8
+    name: Yếu tố Hán Việt và nghĩa của từ Hán Việt
+    prereqs: [v6.word_structure]
+  - code: v8.poem_reading
+    grade: 8
+    name: Đọc hiểu thơ (thơ Đường luật, ca dao)
+    prereqs: [v7.poem_form, v6.rhetoric_basic]
+
+  # ---- Lớp 9
+  - code: v9.argument_reading
+    grade: 9
+    name: Đọc hiểu văn bản nghị luận (vấn đề, luận điểm, lí lẽ, bằng chứng)
+    prereqs: []
+  - code: v9.expression_modes
+    grade: 9
+    name: Phương thức biểu đạt chính của văn bản
+    prereqs: []
+
+  # ---- Lớp 10–12
+  - code: v10.info_reading
+    grade: 10
+    name: Đọc hiểu văn bản thông tin
+    prereqs: [v9.expression_modes]
+  - code: v11.rhetoric_effect
+    grade: 11
+    name: Tác dụng của biện pháp tu từ
+    prereqs: [v7.rhetoric_advanced, v8.poem_reading]
+  - code: v12.argument_methods
+    grade: 12
+    name: Thao tác lập luận (giải thích, chứng minh, phân tích, so sánh, bác bỏ, bình luận)
+    prereqs: [v9.argument_reading]
