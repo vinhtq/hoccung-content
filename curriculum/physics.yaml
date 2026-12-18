@@ -1,0 +1,188 @@
+# Physics skill graph, grades 6–12, following the GDPT 2018 programme (first cut, 17/12/2026):
+# the physics strand of Khoa học tự nhiên 6–9, then Vật lí 10–12.
+#
+# Each skill has a generator with the same code in hoccung-backend app/learning/gen_physics.py
+# (the backend refuses to start if one is missing). Answers are quantities with units, graded
+# with Pint: any unit of the same kind is accepted (45 km/h for 12,5 m/s), a wrong kind of unit
+# or a missed conversion gets its own feedback. Conventions: g = 10 m/s² unless a question says
+# otherwise; decimal comma; powers of ten written 2,5.10^3.
+#
+# A working subset of the programme, not the whole of it. Skill codes are permanent (mastery is
+# stored by code): to rename, change `name` and keep `code`. Teacher review: review/physics.md.
+#
+# `prereqs` are physics skills only; `math_basis` names the maths skills a topic leans on (shown
+# to teachers and the tutor, not used to pick questions).
+
+subject: physics
+skills:
+  # ---- Lớp 6 (KHTN 6)
+  - code: p6.length_units
+    grade: 6
+    name: Đo chiều dài, đổi đơn vị độ dài
+    prereqs: []
+    math_basis: [m5.decimal_mul_div]
+  - code: p6.mass_time_units
+    grade: 6
+    name: Đổi đơn vị khối lượng và thời gian
+    prereqs: []
+    math_basis: [m5.decimal_mul_div]
+  - code: p6.temperature_scales
+    grade: 6
+    name: Thang nhiệt độ Celsius và Fahrenheit
+    prereqs: []
+    math_basis: [m5.decimal_mul_div]
+  - code: p6.weight_mass
+    grade: 6
+    name: Khối lượng và trọng lượng (P = 10m)
+    prereqs: [p6.mass_time_units]
+
+  # ---- Lớp 7 (KHTN 7)
+  - code: p7.speed
+    grade: 7
+    name: Tốc độ chuyển động (v = s/t)
+    prereqs: [p6.length_units, p6.mass_time_units]
+  - code: p7.speed_units
+    grade: 7
+    name: Đổi đơn vị tốc độ (km/h và m/s)
+    prereqs: [p7.speed]
+  - code: p7.distance_time
+    grade: 7
+    name: Tính quãng đường, thời gian khi biết tốc độ
+    prereqs: [p7.speed]
+  - code: p7.sound_echo
+    grade: 7
+    name: Âm phản xạ, tính khoảng cách bằng tiếng vang
+    prereqs: [p7.distance_time]
+
+  # ---- Lớp 8 (KHTN 8)
+  - code: p8.density
+    grade: 8
+    name: Khối lượng riêng (D = m/V)
+    prereqs: [p6.mass_time_units]
+  - code: p8.pressure
+    grade: 8
+    name: Áp suất trên bề mặt (p = F/S)
+    prereqs: [p6.weight_mass]
+  - code: p8.liquid_pressure
+    grade: 8
+    name: Áp suất chất lỏng (p = d·h)
+    prereqs: [p8.pressure, p8.density]
+  - code: p8.buoyancy
+    grade: 8
+    name: Lực đẩy Archimedes (F = d·V)
+    prereqs: [p8.liquid_pressure]
+  - code: p8.lever
+    grade: 8
+    name: Đòn bẩy, moment lực
+    prereqs: [p6.weight_mass]
+
+  # ---- Lớp 9 (KHTN 9)
+  - code: p9.work_power
+    grade: 9
+    name: Công và công suất cơ học
+    prereqs: [p8.pressure, p7.speed]
+  - code: p9.mechanical_energy
+    grade: 9
+    name: Động năng, thế năng, cơ năng
+    prereqs: [p9.work_power]
+  - code: p9.ohm_law
+    grade: 9
+    name: Định luật Ohm (I = U/R)
+    prereqs: []
+    math_basis: [m7.proportion]
+  - code: p9.resistors
+    grade: 9
+    name: "Đoạn mạch nối tiếp, song song: điện trở tương đương"
+    prereqs: [p9.ohm_law]
+  - code: p9.electric_energy
+    grade: 9
+    name: Công suất điện, năng lượng điện (kWh, tiền điện)
+    prereqs: [p9.ohm_law]
+  - code: p9.thin_lens
+    grade: 9
+    name: "Thấu kính hội tụ: vị trí và độ cao của ảnh"
+    prereqs: [p6.length_units]
+    math_basis: [m8.linear_equation, m4.fraction_add_sub]
+
+  # ---- Lớp 10 (Vật lí 10)
+  - code: p10.uniform_acceleration
+    grade: 10
+    name: Chuyển động thẳng biến đổi đều
+    prereqs: [p7.speed_units]
+  - code: p10.free_fall
+    grade: 10
+    name: Rơi tự do
+    prereqs: [p10.uniform_acceleration]
+  - code: p10.newton_second_law
+    grade: 10
+    name: Định luật 2 Newton (F = m·a)
+    prereqs: [p10.uniform_acceleration]
+  - code: p10.friction
+    grade: 10
+    name: Lực ma sát trượt
+    prereqs: [p10.newton_second_law]
+  - code: p10.momentum
+    grade: 10
+    name: Động lượng, định luật bảo toàn động lượng
+    prereqs: [p10.newton_second_law]
+  - code: p10.energy_conservation
+    grade: 10
+    name: Định luật bảo toàn cơ năng
+    prereqs: [p9.mechanical_energy, p10.free_fall]
+  - code: p10.circular_motion
+    grade: 10
+    name: Chuyển động tròn đều, gia tốc hướng tâm
+    prereqs: [p10.uniform_acceleration]
+
+  # ---- Lớp 11 (Vật lí 11)
+  - code: p11.harmonic_oscillation
+    grade: 11
+    name: "Dao động điều hòa: chu kì, tần số, tần số góc"
+    prereqs: [p10.circular_motion]
+  - code: p11.spring_pendulum
+    grade: 11
+    name: Con lắc lò xo, con lắc đơn
+    prereqs: [p11.harmonic_oscillation]
+  - code: p11.waves
+    grade: 11
+    name: "Sóng: bước sóng, tốc độ truyền sóng (v = λf)"
+    prereqs: [p11.harmonic_oscillation]
+  - code: p11.coulomb
+    grade: 11
+    name: Định luật Coulomb
+    prereqs: [p10.newton_second_law]
+  - code: p11.electric_field
+    grade: 11
+    name: Điện trường của điện tích điểm
+    prereqs: [p11.coulomb]
+  - code: p11.capacitor
+    grade: 11
+    name: "Tụ điện: điện tích, năng lượng"
+    prereqs: [p11.electric_field]
+  - code: p11.emf_circuit
+    grade: 11
+    name: Định luật Ohm cho toàn mạch (nguồn có điện trở trong)
+    prereqs: [p9.resistors]
+
+  # ---- Lớp 12 (Vật lí 12)
+  - code: p12.heat
+    grade: 12
+    name: Nhiệt lượng, nhiệt dung riêng (Q = mcΔt)
+    prereqs: [p6.temperature_scales]
+  - code: p12.ideal_gas
+    grade: 12
+    name: Phương trình trạng thái khí lí tưởng
+    prereqs: [p12.heat]
+  - code: p12.magnetic_force
+    grade: 12
+    name: Lực từ tác dụng lên đoạn dây dẫn
+    prereqs: [p9.ohm_law]
+  - code: p12.induction
+    grade: 12
+    name: Từ thông, suất điện động cảm ứng
+    prereqs: [p12.magnetic_force]
+  - code: p12.radioactive_decay
+    grade: 12
+    name: Định luật phóng xạ, chu kì bán rã
+    prereqs: [p6.mass_time_units]
+    math_basis: [m11.exp_log]
