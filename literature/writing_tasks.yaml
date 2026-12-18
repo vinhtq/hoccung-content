@@ -1,0 +1,190 @@
+# Ngữ văn writing practice (luyện viết). The learner writes; Học cùng gives feedback against the
+# checklist of the task's type and never writes the text for them. Writing does not count toward
+# skill mastery. First draft, AI-assisted, waiting for teachers to review.
+#
+# checklists: the four points every piece is checked on (ý, bố cục, dẫn chứng, diễn đạt); the
+#   name and the question change with the kind of writing.
+# tasks: grade range, form (doan_van = one paragraph, bai_van = mở bài, thân bài, kết bài),
+#   type (a checklist), words [min, max] (Vietnamese words are counted by syllable, like
+#   "khoảng 200 chữ" in textbooks), optional passage (an id from passages.yaml).
+
+checklists:
+  ke_chuyen:
+    - {id: y, name: "Nội dung", ask: "Câu chuyện có đúng yêu cầu của đề và có đủ mở đầu, diễn biến, kết thúc không?"}
+    - {id: bo_cuc, name: "Trình tự", ask: "Các sự việc có được kể theo thứ tự hợp lí, có từ ngữ nối (đầu tiên, sau đó, cuối cùng…) không?"}
+    - {id: dan_chung, name: "Chi tiết", ask: "Có chi tiết cụ thể về lời nói, hành động, cảm xúc của nhân vật không?"}
+    - {id: dien_dat, name: "Diễn đạt", ask: "Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?"}
+  mieu_ta:
+    - {id: y, name: "Nội dung", ask: "Bài có tả đúng đối tượng đề yêu cầu và nêu được đặc điểm nổi bật không?"}
+    - {id: bo_cuc, name: "Trình tự tả", ask: "Bài có tả theo một trình tự hợp lí (từ bao quát đến chi tiết, theo không gian hoặc thời gian) không?"}
+    - {id: dan_chung, name: "Hình ảnh", ask: "Có hình ảnh cụ thể, cảm nhận bằng nhiều giác quan, có so sánh hoặc nhân hoá không?"}
+    - {id: dien_dat, name: "Diễn đạt", ask: "Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?"}
+  bieu_cam:
+    - {id: y, name: "Cảm xúc", ask: "Bài có nêu rõ tình cảm, suy nghĩ của người viết về đối tượng không?"}
+    - {id: bo_cuc, name: "Bố cục", ask: "Bài có đủ mở bài, thân bài, kết bài và cảm xúc phát triển mạch lạc không?"}
+    - {id: dan_chung, name: "Kỉ niệm, chi tiết", ask: "Cảm xúc có gắn với kỉ niệm, việc làm, chi tiết cụ thể không?"}
+    - {id: dien_dat, name: "Diễn đạt", ask: "Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?"}
+  thuyet_minh:
+    - {id: y, name: "Thông tin", ask: "Bài có giới thiệu đủ những ý chính về đối tượng (đặc điểm, cấu tạo, công dụng…) không?"}
+    - {id: bo_cuc, name: "Trình tự", ask: "Các ý có được sắp xếp theo một trình tự rõ ràng không?"}
+    - {id: dan_chung, name: "Cách thuyết minh", ask: "Có dùng định nghĩa, ví dụ, số liệu, so sánh hoặc phân loại để làm rõ không?"}
+    - {id: dien_dat, name: "Diễn đạt", ask: "Lời văn có khách quan, rõ ràng, đúng ngữ pháp và chính tả không?"}
+  nghi_luan_xa_hoi:
+    - {id: y, name: "Luận điểm", ask: "Bài có nêu rõ ý kiến của người viết về vấn đề, đúng hướng của đề không?"}
+    - {id: bo_cuc, name: "Lập luận", ask: "Có câu nêu vấn đề, các lí lẽ nối với nhau chặt chẽ và có câu (đoạn) kết không?"}
+    - {id: dan_chung, name: "Lí lẽ và dẫn chứng", ask: "Có lí lẽ thuyết phục và dẫn chứng cụ thể, gần gũi để làm rõ ý kiến không?"}
+    - {id: dien_dat, name: "Diễn đạt", ask: "Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?"}
+  cam_nhan_van_ban:
+    - {id: y, name: "Cảm nhận", ask: "Bài có nêu rõ cảm nhận, đánh giá chính về nội dung và nghệ thuật của văn bản không?"}
+    - {id: bo_cuc, name: "Bố cục", ask: "Có câu (đoạn) mở nêu văn bản và ý chính, phần giữa phân tích, và câu (đoạn) kết không?"}
+    - {id: dan_chung, name: "Dẫn chứng từ văn bản", ask: "Có trích từ ngữ, hình ảnh, câu văn hoặc câu thơ trong văn bản để làm rõ cảm nhận không?"}
+    - {id: dien_dat, name: "Diễn đạt", ask: "Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?"}
+
+tasks:
+  - id: w2.giup_do
+    grades: [2, 3]
+    form: doan_van
+    type: ke_chuyen
+    title: "Kể một việc em giúp người thân"
+    prompt: "Viết 4–5 câu kể về một việc em đã làm để giúp đỡ người thân trong gia đình."
+    words: [30, 90]
+
+  - id: w2.do_choi
+    grades: [2, 3]
+    form: doan_van
+    type: mieu_ta
+    title: "Tả đồ chơi em thích"
+    prompt: "Viết 4–5 câu tả một đồ chơi mà em yêu thích."
+    words: [30, 90]
+
+  - id: w3.con_vat
+    grades: [3, 5]
+    form: doan_van
+    type: mieu_ta
+    title: "Tả con vật nuôi"
+    prompt: "Viết đoạn văn (6–8 câu) tả một con vật nuôi trong nhà em hoặc nhà người quen."
+    words: [60, 160]
+
+  - id: w4.duoc_khen
+    grades: [3, 5]
+    form: doan_van
+    type: ke_chuyen
+    title: "Một lần em được khen"
+    prompt: "Viết đoạn văn kể lại một lần em được thầy cô hoặc bố mẹ khen. Nhớ kể việc em đã làm và cảm xúc của em."
+    words: [60, 160]
+
+  - id: w5.ngoi_truong
+    grades: [4, 5]
+    form: bai_van
+    type: mieu_ta
+    title: "Tả ngôi trường buổi sáng"
+    prompt: "Viết bài văn tả cảnh ngôi trường của em vào một buổi sáng trước giờ vào lớp."
+    words: [150, 380]
+
+  - id: w5.nguoi_than
+    grades: [4, 5]
+    form: bai_van
+    type: mieu_ta
+    title: "Tả một người thân"
+    prompt: "Viết bài văn tả một người thân trong gia đình em (ông, bà, bố, mẹ, anh, chị…)."
+    words: [150, 380]
+
+  - id: w6.trai_nghiem
+    grades: [6, 7]
+    form: bai_van
+    type: ke_chuyen
+    title: "Kể một trải nghiệm đáng nhớ"
+    prompt: "Viết bài văn kể lại một trải nghiệm đáng nhớ của em. Bài viết cần nêu được điều em rút ra sau trải nghiệm đó."
+    words: [300, 650]
+
+  - id: w6.ong_lao
+    grades: [6, 7]
+    form: doan_van
+    type: cam_nhan_van_ban
+    title: "Suy nghĩ về nhân vật ông lão"
+    prompt: "Đọc truyện bên trên. Viết đoạn văn (khoảng 150 chữ) nêu suy nghĩ của em về nhân vật ông lão."
+    words: [110, 220]
+    passage: ong_lao_trong_cay
+
+  - id: w6.mua_dau_mua
+    grades: [6, 7]
+    form: doan_van
+    type: cam_nhan_van_ban
+    title: "Cảm xúc về bài thơ «Mưa đầu mùa»"
+    prompt: "Đọc bài thơ bên trên. Viết đoạn văn (khoảng 150 chữ) ghi lại cảm xúc của em về bài thơ, có trích ít nhất một câu thơ."
+    words: [110, 220]
+    passage: mua_dau_mua
+
+  - id: w7.nguoi_yeu_quy
+    grades: [7, 8]
+    form: bai_van
+    type: bieu_cam
+    title: "Biểu cảm về một người em yêu quý"
+    prompt: "Viết bài văn biểu cảm về một người mà em yêu quý."
+    words: [300, 650]
+
+  - id: w7.dien_thoai
+    grades: [7, 9]
+    form: doan_van
+    type: nghi_luan_xa_hoi
+    title: "Học sinh và điện thoại"
+    prompt: "Viết đoạn văn (khoảng 150–200 chữ) trình bày ý kiến của em về việc học sinh dùng điện thoại thông minh."
+    words: [130, 260]
+
+  - id: w8.do_dung
+    grades: [6, 9]
+    form: doan_van
+    type: thuyet_minh
+    title: "Thuyết minh một đồ dùng học tập"
+    prompt: "Viết đoạn văn (khoảng 150–200 chữ) thuyết minh về một đồ dùng học tập quen thuộc (cây bút, chiếc cặp, cuốn vở…)."
+    words: [130, 260]
+
+  - id: w8.banh_troi
+    grades: [8, 9]
+    form: doan_van
+    type: cam_nhan_van_ban
+    title: "Cảm nhận bài thơ «Bánh trôi nước»"
+    prompt: "Viết đoạn văn (khoảng 200 chữ) nêu cảm nhận của em về hình ảnh người phụ nữ trong bài thơ «Bánh trôi nước»."
+    words: [150, 260]
+    passage: banh_troi_nuoc
+
+  - id: w9.biet_on
+    grades: [9, 10]
+    form: bai_van
+    type: nghi_luan_xa_hoi
+    title: "Ý nghĩa của lòng biết ơn"
+    prompt: "Viết bài văn nghị luận (khoảng 400–600 chữ) bàn về ý nghĩa của lòng biết ơn trong cuộc sống."
+    words: [350, 750]
+
+  - id: w10.lang_nghe
+    grades: [10, 12]
+    form: doan_van
+    type: nghi_luan_xa_hoi
+    title: "Biết lắng nghe"
+    prompt: "Viết đoạn văn nghị luận (khoảng 200 chữ) bàn về ý nghĩa của việc biết lắng nghe trong cuộc sống."
+    words: [160, 260]
+
+  - id: w11.that_bai
+    grades: [10, 12]
+    form: doan_van
+    type: nghi_luan_xa_hoi
+    title: "Đối diện với thất bại"
+    prompt: "Viết đoạn văn nghị luận (khoảng 200 chữ) trình bày suy nghĩ của em về cách người trẻ đối diện với thất bại."
+    words: [160, 260]
+
+  - id: w11.thu_dieu
+    grades: [10, 12]
+    form: doan_van
+    type: cam_nhan_van_ban
+    title: "Bức tranh mùa thu trong «Thu điếu»"
+    prompt: "Viết đoạn văn (khoảng 200 chữ) phân tích bức tranh mùa thu làng quê trong bài thơ «Thu điếu»."
+    words: [160, 260]
+    passage: thu_dieu
+
+  - id: w12.moi_truong
+    grades: [11, 12]
+    form: bai_van
+    type: nghi_luan_xa_hoi
+    title: "Người trẻ và môi trường"
+    prompt: "Viết bài văn nghị luận (khoảng 600 chữ) bàn về trách nhiệm của người trẻ đối với môi trường sống."
+    words: [500, 950]

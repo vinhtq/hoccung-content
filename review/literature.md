@@ -31,8 +31,10 @@ Ghi nhận xét vào file **literature.csv** (cột «Nhận xét: Đạt / Sử
 - **Chấm:** câu trắc nghiệm có 4 phương án (một số câu 2–3 phương án), thứ tự phương án được xáo. Câu tự viết
   (ví dụ viết từ trái nghĩa) chấp nhận mọi đáp án trong danh sách, không phân biệt chữ hoa, dấu câu; viết đúng
   từ nhưng sai dấu thanh được nửa điểm và được nhắc chính tả.
-- **Viết đoạn, viết bài:** chưa có trong phần luyện tập này (sẽ có nhận xét theo tiêu chí, không chấm điểm
-  mức độ nắm vững).
+- **Luyện viết (viết đoạn, viết bài):** học sinh tự viết theo đề ở cuối file này; AI nhận xét theo 4 điểm của
+  bảng kiểm (ý, bố cục, dẫn chứng, diễn đạt) với ba mức Đạt / Gần đạt / Chưa đạt, kèm câu hỏi gợi ý và tối đa
+  5 lỗi chính tả. AI được dặn không viết hộ, không đưa đoạn mẫu; nhận xét không phải điểm số và không tính vào
+  mức độ nắm vững kỹ năng. Xin thầy cô xem đề, khoảng số chữ và câu hỏi của từng bảng kiểm.
 
 ## Văn bản đọc hiểu
 
@@ -487,3 +489,72 @@ Mã `v12.argument_methods` · Cần trước: Đọc hiểu văn bản nghị lu
 | 2 · cơ bản | Đoạn nào sử dụng thao tác lập luận so sánh? A. Tự học là tự mình tìm tòi, suy nghĩ để hiểu và nắm vững kiến thức, không chờ ai nhắc nhở.  B. Đọc sách giúp ta hai điều: mở rộng hiểu biết về thế giới, và rèn khả năng suy nghĩ mạch lạc.  C. Cũng viết về mùa thu, nhưng thơ Nguyễn Khuyến tĩnh lặng, còn nhiều bài thơ khác lại rộn ràng.  D. Lòng yêu nước của nhân dân ta được thể hiện rõ qua những cuộc kháng chiến: từ cụ già đến em nhỏ đều góp sức mình. | Cũng viết về mùa thu, nhưng thơ Nguyễn Khuyến tĩnh lặng, còn nhiều bài thơ khác lại rộn ràng. | Đoạn «Cũng viết về mùa thu, nhưng thơ Nguyễn Khuyến tĩnh lặng, còn nhiều bài thơ khác lại rộn ràng.» dùng thao tác so sánh. |
 | 3 · nâng cao | Đoạn văn sau chủ yếu sử dụng thao tác lập luận nào? «Câu tục ngữ "Đói cho sạch, rách cho thơm" đến nay vẫn còn nguyên giá trị, nhất là khi con người dễ bị cám dỗ bởi vật chất.» A. Bình luận  B. Giải thích  C. So sánh  D. Chứng minh | Bình luận | Thao tác bình luận. |
 | 3 · nâng cao | Đoạn văn sau chủ yếu sử dụng thao tác lập luận nào? «Có người cho rằng học giỏi chỉ cần thông minh. Nhưng thực tế, nhiều người thông minh mà lười học vẫn thất bại.» A. Chứng minh  B. Phân tích  C. Bình luận  D. Bác bỏ | Bác bỏ | Thao tác bác bỏ. |
+
+## Luyện viết
+
+### Bảng kiểm (AI nhận xét theo các câu hỏi này)
+
+**ke_chuyen**
+
+1. Nội dung: Câu chuyện có đúng yêu cầu của đề và có đủ mở đầu, diễn biến, kết thúc không?
+2. Trình tự: Các sự việc có được kể theo thứ tự hợp lí, có từ ngữ nối (đầu tiên, sau đó, cuối cùng…) không?
+3. Chi tiết: Có chi tiết cụ thể về lời nói, hành động, cảm xúc của nhân vật không?
+4. Diễn đạt: Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?
+
+**mieu_ta**
+
+1. Nội dung: Bài có tả đúng đối tượng đề yêu cầu và nêu được đặc điểm nổi bật không?
+2. Trình tự tả: Bài có tả theo một trình tự hợp lí (từ bao quát đến chi tiết, theo không gian hoặc thời gian) không?
+3. Hình ảnh: Có hình ảnh cụ thể, cảm nhận bằng nhiều giác quan, có so sánh hoặc nhân hoá không?
+4. Diễn đạt: Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?
+
+**bieu_cam**
+
+1. Cảm xúc: Bài có nêu rõ tình cảm, suy nghĩ của người viết về đối tượng không?
+2. Bố cục: Bài có đủ mở bài, thân bài, kết bài và cảm xúc phát triển mạch lạc không?
+3. Kỉ niệm, chi tiết: Cảm xúc có gắn với kỉ niệm, việc làm, chi tiết cụ thể không?
+4. Diễn đạt: Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?
+
+**thuyet_minh**
+
+1. Thông tin: Bài có giới thiệu đủ những ý chính về đối tượng (đặc điểm, cấu tạo, công dụng…) không?
+2. Trình tự: Các ý có được sắp xếp theo một trình tự rõ ràng không?
+3. Cách thuyết minh: Có dùng định nghĩa, ví dụ, số liệu, so sánh hoặc phân loại để làm rõ không?
+4. Diễn đạt: Lời văn có khách quan, rõ ràng, đúng ngữ pháp và chính tả không?
+
+**nghi_luan_xa_hoi**
+
+1. Luận điểm: Bài có nêu rõ ý kiến của người viết về vấn đề, đúng hướng của đề không?
+2. Lập luận: Có câu nêu vấn đề, các lí lẽ nối với nhau chặt chẽ và có câu (đoạn) kết không?
+3. Lí lẽ và dẫn chứng: Có lí lẽ thuyết phục và dẫn chứng cụ thể, gần gũi để làm rõ ý kiến không?
+4. Diễn đạt: Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?
+
+**cam_nhan_van_ban**
+
+1. Cảm nhận: Bài có nêu rõ cảm nhận, đánh giá chính về nội dung và nghệ thuật của văn bản không?
+2. Bố cục: Có câu (đoạn) mở nêu văn bản và ý chính, phần giữa phân tích, và câu (đoạn) kết không?
+3. Dẫn chứng từ văn bản: Có trích từ ngữ, hình ảnh, câu văn hoặc câu thơ trong văn bản để làm rõ cảm nhận không?
+4. Diễn đạt: Câu có đúng ngữ pháp, dùng từ chính xác, viết đúng chính tả và dấu câu không?
+
+### Đề viết
+
+| Lớp | Dạng | Bảng kiểm | Số chữ | Đề | Văn bản |
+|---|---|---|---|---|---|
+| 2–3 | Đoạn văn | ke_chuyen | 30–90 | Viết 4–5 câu kể về một việc em đã làm để giúp đỡ người thân trong gia đình. |  |
+| 2–3 | Đoạn văn | mieu_ta | 30–90 | Viết 4–5 câu tả một đồ chơi mà em yêu thích. |  |
+| 3–5 | Đoạn văn | mieu_ta | 60–160 | Viết đoạn văn (6–8 câu) tả một con vật nuôi trong nhà em hoặc nhà người quen. |  |
+| 3–5 | Đoạn văn | ke_chuyen | 60–160 | Viết đoạn văn kể lại một lần em được thầy cô hoặc bố mẹ khen. Nhớ kể việc em đã làm và cảm xúc của em. |  |
+| 4–5 | Bài văn | mieu_ta | 150–380 | Viết bài văn tả cảnh ngôi trường của em vào một buổi sáng trước giờ vào lớp. |  |
+| 4–5 | Bài văn | mieu_ta | 150–380 | Viết bài văn tả một người thân trong gia đình em (ông, bà, bố, mẹ, anh, chị…). |  |
+| 6–7 | Bài văn | ke_chuyen | 300–650 | Viết bài văn kể lại một trải nghiệm đáng nhớ của em. Bài viết cần nêu được điều em rút ra sau trải nghiệm đó. |  |
+| 6–7 | Đoạn văn | cam_nhan_van_ban | 110–220 | Đọc truyện bên trên. Viết đoạn văn (khoảng 150 chữ) nêu suy nghĩ của em về nhân vật ông lão. | ong_lao_trong_cay |
+| 6–7 | Đoạn văn | cam_nhan_van_ban | 110–220 | Đọc bài thơ bên trên. Viết đoạn văn (khoảng 150 chữ) ghi lại cảm xúc của em về bài thơ, có trích ít nhất một câu thơ. | mua_dau_mua |
+| 7–8 | Bài văn | bieu_cam | 300–650 | Viết bài văn biểu cảm về một người mà em yêu quý. |  |
+| 7–9 | Đoạn văn | nghi_luan_xa_hoi | 130–260 | Viết đoạn văn (khoảng 150–200 chữ) trình bày ý kiến của em về việc học sinh dùng điện thoại thông minh. |  |
+| 6–9 | Đoạn văn | thuyet_minh | 130–260 | Viết đoạn văn (khoảng 150–200 chữ) thuyết minh về một đồ dùng học tập quen thuộc (cây bút, chiếc cặp, cuốn vở…). |  |
+| 8–9 | Đoạn văn | cam_nhan_van_ban | 150–260 | Viết đoạn văn (khoảng 200 chữ) nêu cảm nhận của em về hình ảnh người phụ nữ trong bài thơ «Bánh trôi nước». | banh_troi_nuoc |
+| 9–10 | Bài văn | nghi_luan_xa_hoi | 350–750 | Viết bài văn nghị luận (khoảng 400–600 chữ) bàn về ý nghĩa của lòng biết ơn trong cuộc sống. |  |
+| 10–12 | Đoạn văn | nghi_luan_xa_hoi | 160–260 | Viết đoạn văn nghị luận (khoảng 200 chữ) bàn về ý nghĩa của việc biết lắng nghe trong cuộc sống. |  |
+| 10–12 | Đoạn văn | nghi_luan_xa_hoi | 160–260 | Viết đoạn văn nghị luận (khoảng 200 chữ) trình bày suy nghĩ của em về cách người trẻ đối diện với thất bại. |  |
+| 10–12 | Đoạn văn | cam_nhan_van_ban | 160–260 | Viết đoạn văn (khoảng 200 chữ) phân tích bức tranh mùa thu làng quê trong bài thơ «Thu điếu». | thu_dieu |
+| 11–12 | Bài văn | nghi_luan_xa_hoi | 500–950 | Viết bài văn nghị luận (khoảng 600 chữ) bàn về trách nhiệm của người trẻ đối với môi trường sống. |  |
