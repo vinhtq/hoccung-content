@@ -1,6 +1,6 @@
 # Học cùng · Toán: kỹ năng và câu hỏi mẫu để thầy cô xem lại
 
-Tạo tự động ngày 17/12/2026 từ mã nguồn (hoccung-backend, `review_export`). 56 kỹ năng, lớp 1–12, 2 câu mẫu cho mỗi độ khó. Đừng sửa file này trực tiếp: góp ý vào file CSV đi kèm.
+Tạo tự động ngày 18/12/2026 từ mã nguồn (hoccung-backend, `review_export`). 56 kỹ năng, lớp 1–12, 2 câu mẫu cho mỗi độ khó. Đừng sửa file này trực tiếp: góp ý vào file CSV đi kèm.
 
 ## Thầy cô xem giúp
 
@@ -45,12 +45,12 @@ Mã `m1.compare_100`
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
-| 1 · làm quen | Chọn dấu thích hợp: $7 \;\square\; 18$ | 0 |  |
-| 1 · làm quen | Chọn dấu thích hợp: $12 \;\square\; 9$ | 1 |  |
-| 2 · cơ bản | Chọn dấu thích hợp: $9 \;\square\; 81$ | 0 |  |
-| 2 · cơ bản | Chọn dấu thích hợp: $64 \;\square\; 90$ | 0 |  |
-| 3 · nâng cao | Chọn dấu thích hợp: $84 \;\square\; 89$ | 0 |  |
-| 3 · nâng cao | Chọn dấu thích hợp: $80 \;\square\; 80$ | 2 |  |
+| 1 · làm quen | Chọn dấu thích hợp: $7 \;\square\; 18$ A. <  B. >  C. = | < |  |
+| 1 · làm quen | Chọn dấu thích hợp: $12 \;\square\; 9$ A. <  B. >  C. = | > |  |
+| 2 · cơ bản | Chọn dấu thích hợp: $9 \;\square\; 81$ A. <  B. >  C. = | < |  |
+| 2 · cơ bản | Chọn dấu thích hợp: $64 \;\square\; 90$ A. <  B. >  C. = | < |  |
+| 3 · nâng cao | Chọn dấu thích hợp: $84 \;\square\; 89$ A. <  B. >  C. = | < |  |
+| 3 · nâng cao | Chọn dấu thích hợp: $80 \;\square\; 80$ A. <  B. >  C. = | = |  |
 
 ### Cộng, trừ không nhớ trong phạm vi 100
 

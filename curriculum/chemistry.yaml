@@ -1,0 +1,242 @@
+# Chemistry skill graph, grades 7–12, following the GDPT 2018 programme (first cut, 18/12/2026):
+# the chemistry strand of Khoa học tự nhiên 7–9, then Hoá học 10–12.
+#
+# Each skill has a generator with the same code in hoccung-backend app/learning/gen_chemistry.py
+# (the backend refuses to start if one is missing). Most answers are quantities with units
+# (g, mol, L, M, %, kJ…), graded with Pint like physics: 500 mL is right for 0,5 L, a wrong kind
+# of unit gets its own feedback. Others are numbers (pH, hoá trị, số oxi hoá, tổng hệ số) or a
+# choice between formulas.
+#
+# Conventions used in the questions (new textbooks): nguyên tử khối rounded (Cl = 35,5),
+# N_A = 6,022.10^23, 1 mol khí ở điều kiện chuẩn (25 °C, 1 bar) chiếm 24,79 L, không khí chứa
+# 20 % thể tích oxygen, F = 96 500 C/mol. Every question lists the atomic masses it needs.
+#
+# A working subset of the programme, not the whole of it. Skill codes are permanent (mastery is
+# stored by code): to rename, change `name` and keep `code`. Teacher review: review/chemistry.md.
+#
+# `prereqs` are chemistry skills only; `math_basis` names the maths skills a topic leans on (shown
+# to teachers and the tutor, not used to pick questions).
+
+subject: chemistry
+skills:
+  # ---- Lớp 7 (KHTN 7)
+  - code: c7.atom_structure
+    grade: 7
+    name: Cấu tạo nguyên tử (proton, neutron, electron)
+    prereqs: []
+    math_basis: [m6.integer_ops]
+  - code: c7.molecular_mass
+    grade: 7
+    name: Khối lượng phân tử (amu)
+    prereqs: [c7.atom_structure]
+    math_basis: [m5.decimal_mul_div]
+  - code: c7.valence
+    grade: 7
+    name: Tính hoá trị của nguyên tố trong hợp chất
+    prereqs: []
+    math_basis: [m6.gcd_lcm]
+  - code: c7.formula_from_valence
+    grade: 7
+    name: Lập công thức hoá học theo hoá trị
+    prereqs: [c7.valence]
+    math_basis: [m6.gcd_lcm]
+  - code: c7.percent_by_mass
+    grade: 7
+    name: Phần trăm khối lượng nguyên tố trong hợp chất
+    prereqs: [c7.molecular_mass]
+    math_basis: [m5.percent]
+
+  # ---- Lớp 8 (KHTN 8)
+  - code: c8.mole_mass
+    grade: 8
+    name: "Mol và khối lượng mol (n = m/M)"
+    prereqs: [c7.molecular_mass]
+    math_basis: [m7.proportion]
+  - code: c8.mole_particles
+    grade: 8
+    name: Số mol và số nguyên tử, phân tử (hằng số Avogadro)
+    prereqs: [c8.mole_mass]
+    math_basis: [m6.powers]
+  - code: c8.gas_volume
+    grade: 8
+    name: Thể tích chất khí ở điều kiện chuẩn (24,79 L/mol)
+    prereqs: [c8.mole_mass]
+    math_basis: [m5.decimal_mul_div]
+  - code: c8.gas_density
+    grade: 8
+    name: Tỉ khối của chất khí
+    prereqs: [c8.mole_mass]
+    math_basis: [m7.proportion]
+  - code: c8.conservation_of_mass
+    grade: 8
+    name: Định luật bảo toàn khối lượng
+    prereqs: []
+    math_basis: [m8.linear_equation]
+  - code: c8.balance_equation
+    grade: 8
+    name: Lập và cân bằng phương trình hoá học
+    prereqs: [c7.formula_from_valence]
+    math_basis: [m6.gcd_lcm]
+  - code: c8.stoich_mass
+    grade: 8
+    name: Tính khối lượng chất theo phương trình hoá học
+    prereqs: [c8.mole_mass, c8.balance_equation]
+    math_basis: [m7.proportion]
+  - code: c8.stoich_gas
+    grade: 8
+    name: Tính thể tích chất khí theo phương trình hoá học
+    prereqs: [c8.stoich_mass, c8.gas_volume]
+    math_basis: [m7.proportion]
+  - code: c8.limiting_reagent
+    grade: 8
+    name: Bài toán chất dư (chất phản ứng hết, chất còn dư)
+    prereqs: [c8.stoich_mass]
+    math_basis: [m7.proportion]
+  - code: c8.reaction_yield
+    grade: 8
+    name: Hiệu suất phản ứng
+    prereqs: [c8.stoich_mass]
+    math_basis: [m5.percent]
+  - code: c8.solubility
+    grade: 8
+    name: Độ tan của chất trong nước
+    prereqs: []
+    math_basis: [m7.proportion]
+  - code: c8.mass_concentration
+    grade: 8
+    name: Nồng độ phần trăm (C%)
+    prereqs: []
+    math_basis: [m5.percent]
+  - code: c8.molar_concentration
+    grade: 8
+    name: "Nồng độ mol (CM = n/V)"
+    prereqs: [c8.mole_mass]
+    math_basis: [m7.proportion]
+  - code: c8.dilution_mixing
+    grade: 8
+    name: Pha loãng và trộn dung dịch
+    prereqs: [c8.mass_concentration, c8.molar_concentration]
+    math_basis: [m8.linear_equation]
+
+  # ---- Lớp 9 (KHTN 9)
+  - code: c9.metal_acid
+    grade: 9
+    name: Kim loại tác dụng với acid
+    prereqs: [c8.stoich_gas]
+    math_basis: [m7.proportion]
+  - code: c9.mixture_percent
+    grade: 9
+    name: Thành phần phần trăm hỗn hợp kim loại
+    prereqs: [c9.metal_acid]
+    math_basis: [m9.linear_system, m5.percent]
+  - code: c9.alcohol_degree
+    grade: 9
+    name: Độ cồn (độ rượu)
+    prereqs: []
+    math_basis: [m5.percent]
+  - code: c9.hydrocarbon_combustion
+    grade: 9
+    name: Đốt cháy hydrocarbon (methane, ethylene, acetylene)
+    prereqs: [c8.stoich_gas]
+    math_basis: [m7.proportion]
+
+  # ---- Lớp 10 (Hoá học 10)
+  - code: c10.isotope_average
+    grade: 10
+    name: Đồng vị và nguyên tử khối trung bình
+    prereqs: [c7.atom_structure]
+    math_basis: [m4.average, m5.percent]
+  - code: c10.electron_shells
+    grade: 10
+    name: Cấu hình electron, vị trí trong bảng tuần hoàn (Z ≤ 20)
+    prereqs: [c7.atom_structure]
+    math_basis: []
+  - code: c10.oxidation_number
+    grade: 10
+    name: Số oxi hoá
+    prereqs: [c7.valence]
+    math_basis: [m6.integer_ops]
+  - code: c10.redox_balance
+    grade: 10
+    name: Cân bằng phản ứng oxi hoá – khử
+    prereqs: [c10.oxidation_number, c8.balance_equation]
+    math_basis: [m6.gcd_lcm]
+  - code: c10.enthalpy_formation
+    grade: 10
+    name: Biến thiên enthalpy theo enthalpy tạo thành
+    prereqs: [c8.mole_mass]
+    math_basis: [m6.integer_ops]
+  - code: c10.bond_energy
+    grade: 10
+    name: Biến thiên enthalpy theo năng lượng liên kết
+    prereqs: [c10.enthalpy_formation]
+    math_basis: [m6.integer_ops]
+  - code: c10.reaction_rate
+    grade: 10
+    name: Tốc độ trung bình của phản ứng
+    prereqs: [c8.molar_concentration]
+    math_basis: [m7.proportion]
+  - code: c10.temperature_coefficient
+    grade: 10
+    name: Hệ số nhiệt độ Van't Hoff
+    prereqs: [c10.reaction_rate]
+    math_basis: [m6.powers]
+
+  # ---- Lớp 11 (Hoá học 11)
+  - code: c11.equilibrium_constant
+    grade: 11
+    name: Hằng số cân bằng KC
+    prereqs: [c8.molar_concentration]
+    math_basis: [m6.powers]
+  - code: c11.ph
+    grade: 11
+    name: pH của dung dịch acid, base mạnh
+    prereqs: [c8.molar_concentration]
+    math_basis: [m11.exp_log]
+  - code: c11.molecular_formula
+    grade: 11
+    name: Lập công thức phân tử hợp chất hữu cơ
+    prereqs: [c7.percent_by_mass, c8.gas_density]
+    math_basis: [m7.proportion]
+  - code: c11.alkane_combustion
+    grade: 11
+    name: Đốt cháy alkane
+    prereqs: [c9.hydrocarbon_combustion]
+    math_basis: [m8.linear_equation]
+  - code: c11.alcohol_sodium
+    grade: 11
+    name: Alcohol tác dụng với sodium
+    prereqs: [c8.stoich_gas]
+    math_basis: [m7.proportion]
+
+  # ---- Lớp 12 (Hoá học 12)
+  - code: c12.ester_saponification
+    grade: 12
+    name: Thuỷ phân ester, xà phòng hoá chất béo
+    prereqs: [c8.stoich_mass]
+    math_basis: [m7.proportion]
+  - code: c12.glucose_fermentation
+    grade: 12
+    name: Lên men glucose
+    prereqs: [c8.reaction_yield]
+    math_basis: [m5.percent]
+  - code: c12.amine_salt
+    grade: 12
+    name: Amine tác dụng với acid
+    prereqs: [c8.conservation_of_mass]
+    math_basis: [m7.proportion]
+  - code: c12.polymer_degree
+    grade: 12
+    name: Hệ số polymer hoá
+    prereqs: [c8.mole_mass]
+    math_basis: [m5.decimal_mul_div]
+  - code: c12.cell_emf
+    grade: 12
+    name: Sức điện động chuẩn của pin điện hoá
+    prereqs: [c10.redox_balance]
+    math_basis: [m6.integer_ops]
+  - code: c12.electrolysis
+    grade: 12
+    name: Điện phân (định luật Faraday)
+    prereqs: [c12.cell_emf, c8.mole_mass]
+    math_basis: [m7.proportion]

@@ -4,7 +4,7 @@ Content the hoccung-backend reads at start-up. No code lives here.
 
 | Path | What it holds |
 |---|---|
-| `curriculum/<subject>.yaml` | Skill graph per subject, following GDPT 2018: code, grade, name, prerequisites. Ready: `math.yaml` (lớp 1–12), `physics.yaml` (lớp 6–12) |
+| `curriculum/<subject>.yaml` | Skill graph per subject, following GDPT 2018: code, grade, name, prerequisites. Ready: `math.yaml` (lớp 1–12), `physics.yaml` (lớp 6–12), `chemistry.yaml` (lớp 7–12) |
 | `review/<subject>.md`, `review/<subject>.csv` | **For teachers to review**: every skill with two sample questions per difficulty, answer keys, formulas and the rules the app follows. Read the `.md`; write verdicts in the `.csv` (opens in Excel / Google Sheets, columns «Nhận xét» and «Góp ý»). Generated: `uv run python -m app.learning.review_export` in the backend, re-run after changing a skill or generator |
 | `evals/math-300.jsonl` | Frozen maths eval set: 300 questions over every skill and difficulty, keys from SymPy. Rebuild only on purpose (`python -m app.evals.math_eval build` in the backend), since results are compared over time |
 | `items/` | (later) reviewed question bank |
@@ -12,8 +12,8 @@ Content the hoccung-backend reads at start-up. No code lives here.
 
 ## Rules
 
-- Every skill in `curriculum/<subject>.yaml` needs a question generator with the same code in the backend (`app/learning/generators.py` for maths, `gen_physics.py` for physics). The backend checks this at start-up and refuses to run if one is missing, a prerequisite is unknown, or prerequisites form a cycle.
-- Skill codes start with the subject letter (`m…` maths, `p…` physics) and are unique across subjects. `prereqs` stay within the subject; physics lists the maths it leans on in `math_basis`.
+- Every skill in `curriculum/<subject>.yaml` needs a question generator with the same code in the backend (`app/learning/generators.py` for maths, `gen_physics.py` for physics, `gen_chemistry.py` for chemistry). The backend checks this at start-up and refuses to run if one is missing, a prerequisite is unknown, or prerequisites form a cycle.
+- Skill codes start with the subject letter (`m…` maths, `p…` physics, `c…` chemistry) and are unique across subjects. `prereqs` stay within the subject; physics and chemistry list the maths they lean on in `math_basis`.
 - Skill codes are permanent: learners' mastery is stored by code. To rename a skill, change `name` and keep `code`.
 - Only openly licensed or self-written material (plan §10).
 
