@@ -9,6 +9,10 @@ Tạo tự động ngày 20/12/2026 từ mã nguồn (hoccung-backend, `review_e
 2. Kỹ năng nền (điều kiện trước) có hợp lý không?
 3. Câu hỏi mẫu: đề có rõ, đúng thuật ngữ sách giáo khoa, số liệu có thực tế không? Đáp án có đúng không?
 4. Độ khó 1–2–3 có tăng dần hợp lý không?
+5. «Vững sau ít nhất N câu»: học sinh được coi là vững một kỹ năng khi làm đúng từ 80% số câu gần
+   nhất (lần làm đầu tiên của mỗi câu), và đã làm ít nhất N câu. N hiện theo lớp (lớp 1–3: 5,
+   lớp 4–5: 6, lớp 6–9: 8, lớp 10–12: 10). Kỹ năng nào cần nhiều hoặc ít câu hơn, thầy cô ghi
+   số câu vào cột Góp ý.
 
 Ghi nhận xét vào file **literature.csv** (cột «Nhận xét: Đạt / Sửa / Bỏ» và «Góp ý»), mở bằng Excel hoặc Google Sheets.
 
@@ -215,7 +219,7 @@ Mã `thu_gui_ba` · Nguồn: Học cùng biên soạn
 
 ### Chính tả (ch/tr, s/x, r/d/gi, l/n, dấu hỏi/dấu ngã)
 
-Mã `v2.spelling` · Học kì 1
+Mã `v2.spelling` · Học kì 1 · Vững sau ít nhất 5 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -228,7 +232,7 @@ Mã `v2.spelling` · Học kì 1
 
 ### Từ chỉ sự vật, hoạt động, đặc điểm
 
-Mã `v2.word_types` · Học kì 1
+Mã `v2.word_types` · Học kì 1 · Vững sau ít nhất 5 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -243,7 +247,7 @@ Mã `v2.word_types` · Học kì 1
 
 ### Câu kể, câu hỏi, câu cảm, câu khiến
 
-Mã `v4.sentence_purpose` · Học kì 1 · Cần trước: Từ chỉ sự vật, hoạt động, đặc điểm
+Mã `v4.sentence_purpose` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Từ chỉ sự vật, hoạt động, đặc điểm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -256,7 +260,7 @@ Mã `v4.sentence_purpose` · Học kì 1 · Cần trước: Từ chỉ sự vậ
 
 ### Dấu câu (dấu chấm, phẩy, hỏi, chấm than, hai chấm)
 
-Mã `v4.punctuation` · Học kì 1 · Cần trước: Câu kể, câu hỏi, câu cảm, câu khiến
+Mã `v4.punctuation` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Câu kể, câu hỏi, câu cảm, câu khiến
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -271,7 +275,7 @@ Mã `v4.punctuation` · Học kì 1 · Cần trước: Câu kể, câu hỏi, c�
 
 ### Từ đồng nghĩa
 
-Mã `v5.synonyms` · Học kì 1 · Cần trước: Từ chỉ sự vật, hoạt động, đặc điểm
+Mã `v5.synonyms` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Từ chỉ sự vật, hoạt động, đặc điểm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -284,7 +288,7 @@ Mã `v5.synonyms` · Học kì 1 · Cần trước: Từ chỉ sự vật, hoạ
 
 ### Từ trái nghĩa
 
-Mã `v5.antonyms` · Học kì 1 · Cần trước: Từ chỉ sự vật, hoạt động, đặc điểm
+Mã `v5.antonyms` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Từ chỉ sự vật, hoạt động, đặc điểm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -299,7 +303,7 @@ Mã `v5.antonyms` · Học kì 1 · Cần trước: Từ chỉ sự vật, hoạ
 
 ### Từ đơn, từ ghép, từ láy
 
-Mã `v6.word_structure` · Học kì 1
+Mã `v6.word_structure` · Học kì 1 · Vững sau ít nhất 8 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -312,7 +316,7 @@ Mã `v6.word_structure` · Học kì 1
 
 ### Biện pháp tu từ so sánh, nhân hoá, ẩn dụ
 
-Mã `v6.rhetoric_basic` · Học kì 1
+Mã `v6.rhetoric_basic` · Học kì 1 · Vững sau ít nhất 8 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -325,7 +329,7 @@ Mã `v6.rhetoric_basic` · Học kì 1
 
 ### Thành ngữ
 
-Mã `v6.idioms` · Học kì 1 · Cần trước: Từ đồng nghĩa
+Mã `v6.idioms` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Từ đồng nghĩa
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -338,7 +342,7 @@ Mã `v6.idioms` · Học kì 1 · Cần trước: Từ đồng nghĩa
 
 ### Đọc hiểu truyện (ngôi kể, nhân vật, chi tiết, ý nghĩa)
 
-Mã `v6.narrative_reading` · Học kì 1
+Mã `v6.narrative_reading` · Học kì 1 · Vững sau ít nhất 8 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -353,7 +357,7 @@ Mã `v6.narrative_reading` · Học kì 1
 
 ### Tục ngữ
 
-Mã `v7.proverbs` · Học kì 2 · Cần trước: Thành ngữ
+Mã `v7.proverbs` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Thành ngữ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -366,7 +370,7 @@ Mã `v7.proverbs` · Học kì 2 · Cần trước: Thành ngữ
 
 ### Nhận biết thể thơ
 
-Mã `v7.poem_form` · Học kì 1
+Mã `v7.poem_form` · Học kì 1 · Vững sau ít nhất 8 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -379,7 +383,7 @@ Mã `v7.poem_form` · Học kì 1
 
 ### Biện pháp tu từ hoán dụ, nói quá, nói giảm nói tránh, điệp ngữ
 
-Mã `v7.rhetoric_advanced` · Học kì 1 · Cần trước: Biện pháp tu từ so sánh, nhân hoá, ẩn dụ
+Mã `v7.rhetoric_advanced` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Biện pháp tu từ so sánh, nhân hoá, ẩn dụ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -394,7 +398,7 @@ Mã `v7.rhetoric_advanced` · Học kì 1 · Cần trước: Biện pháp tu t�
 
 ### Yếu tố Hán Việt và nghĩa của từ Hán Việt
 
-Mã `v8.sino_vietnamese` · Học kì 1 · Cần trước: Từ đơn, từ ghép, từ láy
+Mã `v8.sino_vietnamese` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Từ đơn, từ ghép, từ láy
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -407,7 +411,7 @@ Mã `v8.sino_vietnamese` · Học kì 1 · Cần trước: Từ đơn, từ ghé
 
 ### Đọc hiểu thơ (thơ Đường luật, ca dao)
 
-Mã `v8.poem_reading` · Học kì 1 · Cần trước: Nhận biết thể thơ, Biện pháp tu từ so sánh, nhân hoá, ẩn dụ
+Mã `v8.poem_reading` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Nhận biết thể thơ, Biện pháp tu từ so sánh, nhân hoá, ẩn dụ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -422,7 +426,7 @@ Mã `v8.poem_reading` · Học kì 1 · Cần trước: Nhận biết thể thơ
 
 ### Đọc hiểu văn bản nghị luận (vấn đề, luận điểm, lí lẽ, bằng chứng)
 
-Mã `v9.argument_reading` · Học kì 1
+Mã `v9.argument_reading` · Học kì 1 · Vững sau ít nhất 8 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -435,7 +439,7 @@ Mã `v9.argument_reading` · Học kì 1
 
 ### Phương thức biểu đạt chính của văn bản
 
-Mã `v9.expression_modes` · Học kì 1
+Mã `v9.expression_modes` · Học kì 1 · Vững sau ít nhất 8 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -450,7 +454,7 @@ Mã `v9.expression_modes` · Học kì 1
 
 ### Đọc hiểu văn bản thông tin
 
-Mã `v10.info_reading` · Học kì 1 · Cần trước: Phương thức biểu đạt chính của văn bản
+Mã `v10.info_reading` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Phương thức biểu đạt chính của văn bản
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -465,7 +469,7 @@ Mã `v10.info_reading` · Học kì 1 · Cần trước: Phương thức biểu 
 
 ### Tác dụng của biện pháp tu từ
 
-Mã `v11.rhetoric_effect` · Học kì 1 · Cần trước: Biện pháp tu từ hoán dụ, nói quá, nói giảm nói tránh, điệp ngữ, Đọc hiểu thơ (thơ Đường luật, ca dao)
+Mã `v11.rhetoric_effect` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Biện pháp tu từ hoán dụ, nói quá, nói giảm nói tránh, điệp ngữ, Đọc hiểu thơ (thơ Đường luật, ca dao)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -480,7 +484,7 @@ Mã `v11.rhetoric_effect` · Học kì 1 · Cần trước: Biện pháp tu từ
 
 ### Thao tác lập luận (giải thích, chứng minh, phân tích, so sánh, bác bỏ, bình luận)
 
-Mã `v12.argument_methods` · Học kì 1 · Cần trước: Đọc hiểu văn bản nghị luận (vấn đề, luận điểm, lí lẽ, bằng chứng)
+Mã `v12.argument_methods` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Đọc hiểu văn bản nghị luận (vấn đề, luận điểm, lí lẽ, bằng chứng)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|

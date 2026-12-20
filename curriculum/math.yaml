@@ -11,6 +11,8 @@
 # `term: 2` marks a topic taught in semester 2 (học kì 2, from mid-January); without it a topic
 # is semester 1. Practice and homework leave semester-2 topics of the learner's own grade out
 # until semester 2 starts. Teachers: please check the semester of each topic.
+# `strong_after: N` (optional): answers needed before a topic counts as "vững" (80% right). Without
+# it: grades 1–3: 5, 4–5: 6, 6–9: 8, 10–12: 10.
 
 subject: math
 skills:
@@ -30,21 +32,56 @@ skills:
     name: Cộng, trừ không nhớ trong phạm vi 100
     prereqs: [m1.add_sub_10]
 
-  # ---- Lớp 2
+  # ---- Lớp 2 (học kì 1, then học kì 2)
+  - code: m2.add_sub_20_carry
+    grade: 2
+    name: Phép cộng, phép trừ (qua 10) trong phạm vi 20
+    prereqs: [m1.add_sub_10]
   - code: m2.add_sub_100_carry
     grade: 2
     name: Cộng, trừ có nhớ trong phạm vi 100
-    prereqs: [m1.add_sub_100_no_carry]
+    prereqs: [m1.add_sub_100_no_carry, m2.add_sub_20_carry]
+  - code: m2.more_less
+    grade: 2
+    name: Bài toán về nhiều hơn, ít hơn
+    prereqs: [m2.add_sub_20_carry]
+  - code: m2.kg_litre
+    grade: 2
+    name: Ki-lô-gam, lít
+    prereqs: [m2.add_sub_20_carry]
+  - code: m2.broken_line
+    grade: 2
+    name: Đường gấp khúc, độ dài đường gấp khúc
+    prereqs: [m2.add_sub_100_carry]
+  - code: m2.clock
+    grade: 2
+    name: Ngày – giờ, giờ – phút, xem đồng hồ
+    prereqs: []
   - code: m2.mul_div_2_5
     grade: 2
     term: 2
     name: Phép nhân, phép chia (bảng 2, bảng 5)
     prereqs: [m1.add_sub_100_no_carry]
+  - code: m2.numbers_1000
+    grade: 2
+    term: 2
+    name: Các số trong phạm vi 1000 (trăm, chục, đơn vị)
+    prereqs: [m1.compare_100]
   - code: m2.add_sub_1000
     grade: 2
     term: 2
     name: Cộng, trừ trong phạm vi 1000
+    prereqs: [m2.add_sub_100_carry, m2.numbers_1000]
+  - code: m2.length_units
+    grade: 2
+    term: 2
+    name: Đơn vị đo độ dài (cm, dm, m, km)
     prereqs: [m2.add_sub_100_carry]
+  - code: m2.money
+    grade: 2
+    term: 2
+    name: Tiền Việt Nam
+    prereqs: [m2.add_sub_1000]
 
   # ---- Lớp 3
   - code: m3.mul_div_tables

@@ -1,6 +1,6 @@
 # Học cùng · Toán: kỹ năng và câu hỏi mẫu để thầy cô xem lại
 
-Tạo tự động ngày 20/12/2026 từ mã nguồn (hoccung-backend, `review_export`). 56 kỹ năng, lớp 1–12, 2 câu mẫu cho mỗi độ khó. Đừng sửa file này trực tiếp: góp ý vào file CSV đi kèm.
+Tạo tự động ngày 20/12/2026 từ mã nguồn (hoccung-backend, `review_export`). 64 kỹ năng, lớp 1–12, 2 câu mẫu cho mỗi độ khó. Đừng sửa file này trực tiếp: góp ý vào file CSV đi kèm.
 
 ## Thầy cô xem giúp
 
@@ -9,6 +9,10 @@ Tạo tự động ngày 20/12/2026 từ mã nguồn (hoccung-backend, `review_e
 2. Kỹ năng nền (điều kiện trước) có hợp lý không?
 3. Câu hỏi mẫu: đề có rõ, đúng thuật ngữ sách giáo khoa, số liệu có thực tế không? Đáp án có đúng không?
 4. Độ khó 1–2–3 có tăng dần hợp lý không?
+5. «Vững sau ít nhất N câu»: học sinh được coi là vững một kỹ năng khi làm đúng từ 80% số câu gần
+   nhất (lần làm đầu tiên của mỗi câu), và đã làm ít nhất N câu. N hiện theo lớp (lớp 1–3: 5,
+   lớp 4–5: 6, lớp 6–9: 8, lớp 10–12: 10). Kỹ năng nào cần nhiều hoặc ít câu hơn, thầy cô ghi
+   số câu vào cột Góp ý.
 
 Ghi nhận xét vào file **math.csv** (cột «Nhận xét: Đạt / Sửa / Bỏ» và «Góp ý»), mở bằng Excel hoặc Google Sheets.
 
@@ -29,7 +33,7 @@ Ghi nhận xét vào file **math.csv** (cột «Nhận xét: Đạt / Sửa / B�
 
 ### Cộng, trừ trong phạm vi 10
 
-Mã `m1.add_sub_10` · Học kì 1
+Mã `m1.add_sub_10` · Học kì 1 · Vững sau ít nhất 5 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -42,7 +46,7 @@ Mã `m1.add_sub_10` · Học kì 1
 
 ### So sánh các số trong phạm vi 100
 
-Mã `m1.compare_100` · Học kì 2
+Mã `m1.compare_100` · Học kì 2 · Vững sau ít nhất 5 câu
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -55,7 +59,7 @@ Mã `m1.compare_100` · Học kì 2
 
 ### Cộng, trừ không nhớ trong phạm vi 100
 
-Mã `m1.add_sub_100_no_carry` · Học kì 2 · Cần trước: Cộng, trừ trong phạm vi 10
+Mã `m1.add_sub_100_no_carry` · Học kì 2 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ trong phạm vi 10
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -68,9 +72,22 @@ Mã `m1.add_sub_100_no_carry` · Học kì 2 · Cần trước: Cộng, trừ tr
 
 ## Lớp 2
 
+### Phép cộng, phép trừ (qua 10) trong phạm vi 20
+
+Mã `m2.add_sub_20_carry` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ trong phạm vi 10
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Tính: $6 + 9$ | 15 |  |
+| 1 · làm quen | Tính: $6 + 7$ | 13 |  |
+| 2 · cơ bản | Điền số thích hợp vào ô trống: $6 + \square = 15$ | 9 |  |
+| 2 · cơ bản | Tính: $3 + 9$ | 12 |  |
+| 3 · nâng cao | Tính: $13 - 5$ | 8 |  |
+| 3 · nâng cao | Tính: $8 + 5$ | 13 |  |
+
 ### Cộng, trừ có nhớ trong phạm vi 100
 
-Mã `m2.add_sub_100_carry` · Học kì 1 · Cần trước: Cộng, trừ không nhớ trong phạm vi 100
+Mã `m2.add_sub_100_carry` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ không nhớ trong phạm vi 100, Phép cộng, phép trừ (qua 10) trong phạm vi 20
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -81,9 +98,61 @@ Mã `m2.add_sub_100_carry` · Học kì 1 · Cần trước: Cộng, trừ khôn
 | 3 · nâng cao | Tính: $80 - 39$ | 41 |  |
 | 3 · nâng cao | Tính: $51 - 43$ | 8 |  |
 
+### Bài toán về nhiều hơn, ít hơn
+
+Mã `m2.more_less` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Phép cộng, phép trừ (qua 10) trong phạm vi 20
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Minh có 12 quả táo. Nam có nhiều hơn Minh 5 quả táo. Hỏi Nam có bao nhiêu quả táo? | 17 |  |
+| 1 · làm quen | Bình có 14 cái kẹo. Minh có ít hơn Bình 8 cái. Hỏi Minh có bao nhiêu cái kẹo? | 6 |  |
+| 2 · cơ bản | Minh có 44 viên bi. Bình có ít hơn Minh 17 viên. Hỏi Bình có bao nhiêu viên bi? | 27 |  |
+| 2 · cơ bản | Linh có 56 viên bi. Hoa có ít hơn Linh 12 viên. Hỏi Hoa có bao nhiêu viên bi? | 44 |  |
+| 3 · nâng cao | Hoa có 39 bông hoa. Linh có ít hơn Hoa 21 bông. Hỏi Linh có bao nhiêu bông hoa? | 18 |  |
+| 3 · nâng cao | Linh có 16 bông hoa. Minh có ít hơn Linh 6 bông. Hỏi Minh có bao nhiêu bông hoa? | 10 |  |
+
+### Ki-lô-gam, lít
+
+Mã `m2.kg_litre` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Phép cộng, phép trừ (qua 10) trong phạm vi 20
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Tính: $13\,\text{kg} + 8\,\text{kg} = \square\,\text{kg}$ | 21 |  |
+| 1 · làm quen | Tính: $14\,\text{l} + 2\,\text{l} = \square\,\text{l}$ | 16 |  |
+| 2 · cơ bản | Nhà Lan có 9 ki-lô-gam đường, đã dùng hết 4 ki-lô-gam. Hỏi nhà Lan còn lại bao nhiêu ki-lô-gam đường? | 5 |  |
+| 2 · cơ bản | Nhà Lan có 9 lít sữa, đã dùng hết 2 lít. Hỏi nhà Lan còn lại bao nhiêu lít sữa? | 7 |  |
+| 3 · nâng cao | Nhà Lan có 16 lít nước mắm, đã dùng hết 6 lít. Hỏi nhà Lan còn lại bao nhiêu lít nước mắm? | 10 |  |
+| 3 · nâng cao | Nhà Lan có 23 lít sữa, đã dùng hết 13 lít. Hỏi nhà Lan còn lại bao nhiêu lít sữa? | 10 |  |
+
+### Đường gấp khúc, độ dài đường gấp khúc
+
+Mã `m2.broken_line` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ có nhớ trong phạm vi 100
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Đường gấp khúc $ABCD$ có $AB = 2\,\text{cm}, BC = 3\,\text{cm}, CD = 9\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 14 |  |
+| 1 · làm quen | Đường gấp khúc $ABCD$ có $AB = 4\,\text{cm}, BC = 8\,\text{cm}, CD = 5\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 17 |  |
+| 2 · cơ bản | Đường gấp khúc $ABCDE$ có $AB = 12\,\text{cm}, BC = 6\,\text{cm}, CD = 15\,\text{cm}, DE = 18\,\text{cm}$. Độ dài đường gấp khúc $ABCDE$ là bao nhiêu xăng-ti-mét? | 51 |  |
+| 2 · cơ bản | Đường gấp khúc $ABCD$ có $AB = 24\,\text{cm}, BC = 6\,\text{cm}, CD = 13\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 43 |  |
+| 3 · nâng cao | Đường gấp khúc $ABCD$ có $AB = 15\,\text{cm}, BC = 18\,\text{cm}, CD = 25\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 58 |  |
+| 3 · nâng cao | Đường gấp khúc $ABCDE$ có $AB = 24\,\text{cm}, BC = 20\,\text{cm}, CD = 17\,\text{cm}, DE = 11\,\text{cm}$. Độ dài đường gấp khúc $ABCDE$ là bao nhiêu xăng-ti-mét? | 72 |  |
+
+### Ngày – giờ, giờ – phút, xem đồng hồ
+
+Mã `m2.clock` · Học kì 1 · Vững sau ít nhất 5 câu
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Một ngày có bao nhiêu giờ? | 24 |  |
+| 1 · làm quen | 15 giờ còn gọi là mấy giờ chiều (hoặc tối)? | 3 |  |
+| 2 · cơ bản | Kim ngắn chỉ số 8, kim dài chỉ số 12. Đồng hồ chỉ mấy giờ? | 8 |  |
+| 2 · cơ bản | Kim ngắn chỉ số 11, kim dài chỉ số 12. Đồng hồ chỉ mấy giờ? | 11 |  |
+| 3 · nâng cao | Kim ngắn chỉ giữa số 6 và số 7, kim dài chỉ số 6. Đồng hồ chỉ 6 giờ bao nhiêu phút? | 30 |  |
+| 3 · nâng cao | 18 giờ còn gọi là mấy giờ chiều (hoặc tối)? | 6 |  |
+
 ### Phép nhân, phép chia (bảng 2, bảng 5)
 
-Mã `m2.mul_div_2_5` · Học kì 2 · Cần trước: Cộng, trừ không nhớ trong phạm vi 100
+Mã `m2.mul_div_2_5` · Học kì 2 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ không nhớ trong phạm vi 100
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -94,9 +163,22 @@ Mã `m2.mul_div_2_5` · Học kì 2 · Cần trước: Cộng, trừ không nh�
 | 3 · nâng cao | Tính: $2 : 2$ | 1 |  |
 | 3 · nâng cao | Tính: $2 \times 2$ | 4 |  |
 
+### Các số trong phạm vi 1000 (trăm, chục, đơn vị)
+
+Mã `m2.numbers_1000` · Học kì 2 · Vững sau ít nhất 5 câu · Cần trước: So sánh các số trong phạm vi 100
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Số gồm 3 trăm, 4 chục và 3 đơn vị viết là số nào? | 343 |  |
+| 1 · làm quen | Số gồm 4 trăm, 7 chục và 6 đơn vị viết là số nào? | 476 |  |
+| 2 · cơ bản | Trong số 587, chữ số hàng trăm là chữ số nào? | 5 |  |
+| 2 · cơ bản | Số gồm 7 trăm, 0 chục và 8 đơn vị viết là số nào? | 708 |  |
+| 3 · nâng cao | Số gồm 7 trăm, 6 chục và 1 đơn vị viết là số nào? | 761 |  |
+| 3 · nâng cao | Số gồm 9 trăm, 3 chục và 6 đơn vị viết là số nào? | 936 |  |
+
 ### Cộng, trừ trong phạm vi 1000
 
-Mã `m2.add_sub_1000` · Học kì 2 · Cần trước: Cộng, trừ có nhớ trong phạm vi 100
+Mã `m2.add_sub_1000` · Học kì 2 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ có nhớ trong phạm vi 100, Các số trong phạm vi 1000 (trăm, chục, đơn vị)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -107,11 +189,37 @@ Mã `m2.add_sub_1000` · Học kì 2 · Cần trước: Cộng, trừ có nhớ 
 | 3 · nâng cao | Tính: $488 - 104$ | 384 |  |
 | 3 · nâng cao | Tính: $641 - 174$ | 467 |  |
 
+### Đơn vị đo độ dài (cm, dm, m, km)
+
+Mã `m2.length_units` · Học kì 2 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ có nhớ trong phạm vi 100
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Điền số thích hợp: $1\,\text{km} = \square\,\text{m}$ | 1000 |  |
+| 1 · làm quen | Điền số thích hợp: $1\,\text{m} = \square\,\text{cm}$ | 100 |  |
+| 2 · cơ bản | Điền số thích hợp: $3\,\text{dm}\;4\,\text{cm} = \square\,\text{cm}$ | 34 |  |
+| 2 · cơ bản | Điền số thích hợp: $3\,\text{m} = \square\,\text{cm}$ | 300 |  |
+| 3 · nâng cao | Điền số thích hợp: $7\,\text{m} = \square\,\text{cm}$ | 700 |  |
+| 3 · nâng cao | Điền số thích hợp: $4\,\text{m}\;4\,\text{cm} = \square\,\text{cm}$ | 404 |  |
+
+### Tiền Việt Nam
+
+Mã `m2.money` · Học kì 2 · Vững sau ít nhất 5 câu · Cần trước: Cộng, trừ trong phạm vi 1000
+
+| Độ khó | Câu hỏi | Đáp án | Công thức |
+|---|---|---|---|
+| 1 · làm quen | Mẹ có một tờ 500 đồng và một tờ 200 đồng. Mẹ có tất cả bao nhiêu đồng? | 700 |  |
+| 1 · làm quen | Mẹ có một tờ 100 đồng và một tờ 200 đồng. Mẹ có tất cả bao nhiêu đồng? | 300 |  |
+| 2 · cơ bản | An mua một cái bút giá 100 đồng và đưa cô bán hàng tờ 200 đồng. Cô trả lại An bao nhiêu đồng? | 100 |  |
+| 2 · cơ bản | An mua một cái bút giá 200 đồng và đưa cô bán hàng tờ 1000 đồng. Cô trả lại An bao nhiêu đồng? | 800 |  |
+| 3 · nâng cao | An mua một cái bút giá 800 đồng và đưa cô bán hàng tờ 1000 đồng. Cô trả lại An bao nhiêu đồng? | 200 |  |
+| 3 · nâng cao | An mua một cái bút giá 100 đồng và đưa cô bán hàng tờ 200 đồng. Cô trả lại An bao nhiêu đồng? | 100 |  |
+
 ## Lớp 3
 
 ### Nhân, chia trong bảng (bảng 2 đến bảng 9)
 
-Mã `m3.mul_div_tables` · Học kì 1 · Cần trước: Phép nhân, phép chia (bảng 2, bảng 5)
+Mã `m3.mul_div_tables` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Phép nhân, phép chia (bảng 2, bảng 5)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -124,7 +232,7 @@ Mã `m3.mul_div_tables` · Học kì 1 · Cần trước: Phép nhân, phép chi
 
 ### Nhân số có hai, ba chữ số với số có một chữ số
 
-Mã `m3.mul_by_one_digit` · Học kì 1 · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
+Mã `m3.mul_by_one_digit` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -137,7 +245,7 @@ Mã `m3.mul_by_one_digit` · Học kì 1 · Cần trước: Nhân, chia trong b�
 
 ### Chia số có hai, ba chữ số cho số có một chữ số
 
-Mã `m3.div_by_one_digit` · Học kì 1 · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
+Mã `m3.div_by_one_digit` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -150,7 +258,7 @@ Mã `m3.div_by_one_digit` · Học kì 1 · Cần trước: Nhân, chia trong b�
 
 ### Tính giá trị của biểu thức (có dấu ngoặc)
 
-Mã `m3.order_of_operations` · Học kì 1 · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9), Cộng, trừ trong phạm vi 1000
+Mã `m3.order_of_operations` · Học kì 1 · Vững sau ít nhất 5 câu · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9), Cộng, trừ trong phạm vi 1000
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -165,7 +273,7 @@ Mã `m3.order_of_operations` · Học kì 1 · Cần trước: Nhân, chia trong
 
 ### Cộng, trừ các số có nhiều chữ số
 
-Mã `m4.add_sub_large` · Học kì 1 · Cần trước: Cộng, trừ trong phạm vi 1000
+Mã `m4.add_sub_large` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Cộng, trừ trong phạm vi 1000
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -178,7 +286,7 @@ Mã `m4.add_sub_large` · Học kì 1 · Cần trước: Cộng, trừ trong ph�
 
 ### Nhân, chia với số có hai chữ số
 
-Mã `m4.mul_div_multi_digit` · Học kì 1 · Cần trước: Nhân số có hai, ba chữ số với số có một chữ số, Chia số có hai, ba chữ số cho số có một chữ số
+Mã `m4.mul_div_multi_digit` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Nhân số có hai, ba chữ số với số có một chữ số, Chia số có hai, ba chữ số cho số có một chữ số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -191,7 +299,7 @@ Mã `m4.mul_div_multi_digit` · Học kì 1 · Cần trước: Nhân số có ha
 
 ### Tìm số trung bình cộng
 
-Mã `m4.average` · Học kì 2 · Cần trước: Cộng, trừ các số có nhiều chữ số, Chia số có hai, ba chữ số cho số có một chữ số
+Mã `m4.average` · Học kì 2 · Vững sau ít nhất 6 câu · Cần trước: Cộng, trừ các số có nhiều chữ số, Chia số có hai, ba chữ số cho số có một chữ số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -204,7 +312,7 @@ Mã `m4.average` · Học kì 2 · Cần trước: Cộng, trừ các số có n
 
 ### Rút gọn phân số
 
-Mã `m4.fraction_simplify` · Học kì 2 · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
+Mã `m4.fraction_simplify` · Học kì 2 · Vững sau ít nhất 6 câu · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -217,7 +325,7 @@ Mã `m4.fraction_simplify` · Học kì 2 · Cần trước: Nhân, chia trong b
 
 ### Cộng, trừ phân số
 
-Mã `m4.fraction_add_sub` · Học kì 2 · Cần trước: Rút gọn phân số
+Mã `m4.fraction_add_sub` · Học kì 2 · Vững sau ít nhất 6 câu · Cần trước: Rút gọn phân số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -230,7 +338,7 @@ Mã `m4.fraction_add_sub` · Học kì 2 · Cần trước: Rút gọn phân s�
 
 ### Nhân, chia phân số
 
-Mã `m4.fraction_mul_div` · Học kì 2 · Cần trước: Rút gọn phân số
+Mã `m4.fraction_mul_div` · Học kì 2 · Vững sau ít nhất 6 câu · Cần trước: Rút gọn phân số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -245,7 +353,7 @@ Mã `m4.fraction_mul_div` · Học kì 2 · Cần trước: Rút gọn phân s�
 
 ### Cộng, trừ số thập phân
 
-Mã `m5.decimal_add_sub` · Học kì 1 · Cần trước: Cộng, trừ các số có nhiều chữ số
+Mã `m5.decimal_add_sub` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Cộng, trừ các số có nhiều chữ số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -258,7 +366,7 @@ Mã `m5.decimal_add_sub` · Học kì 1 · Cần trước: Cộng, trừ các s�
 
 ### Nhân, chia số thập phân
 
-Mã `m5.decimal_mul_div` · Học kì 1 · Cần trước: Cộng, trừ số thập phân, Nhân, chia với số có hai chữ số
+Mã `m5.decimal_mul_div` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Cộng, trừ số thập phân, Nhân, chia với số có hai chữ số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -271,7 +379,7 @@ Mã `m5.decimal_mul_div` · Học kì 1 · Cần trước: Cộng, trừ số th
 
 ### Tỉ số phần trăm
 
-Mã `m5.percent` · Học kì 2 · Cần trước: Nhân, chia số thập phân, Nhân, chia phân số
+Mã `m5.percent` · Học kì 2 · Vững sau ít nhất 6 câu · Cần trước: Nhân, chia số thập phân, Nhân, chia phân số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -284,7 +392,7 @@ Mã `m5.percent` · Học kì 2 · Cần trước: Nhân, chia số thập phân
 
 ### Diện tích hình tam giác, hình thang
 
-Mã `m5.area_triangle_trapezoid` · Học kì 1 · Cần trước: Nhân, chia số thập phân
+Mã `m5.area_triangle_trapezoid` · Học kì 1 · Vững sau ít nhất 6 câu · Cần trước: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -299,7 +407,7 @@ Mã `m5.area_triangle_trapezoid` · Học kì 1 · Cần trước: Nhân, chia s
 
 ### Lũy thừa với số mũ tự nhiên
 
-Mã `m6.powers` · Học kì 1 · Cần trước: Nhân, chia với số có hai chữ số
+Mã `m6.powers` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Nhân, chia với số có hai chữ số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -312,7 +420,7 @@ Mã `m6.powers` · Học kì 1 · Cần trước: Nhân, chia với số có hai
 
 ### Ước chung lớn nhất, bội chung nhỏ nhất
 
-Mã `m6.gcd_lcm` · Học kì 1 · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
+Mã `m6.gcd_lcm` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Nhân, chia trong bảng (bảng 2 đến bảng 9)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -325,7 +433,7 @@ Mã `m6.gcd_lcm` · Học kì 1 · Cần trước: Nhân, chia trong bảng (b�
 
 ### Phép tính với số nguyên
 
-Mã `m6.integer_ops` · Học kì 1 · Cần trước: Tính giá trị của biểu thức (có dấu ngoặc)
+Mã `m6.integer_ops` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính giá trị của biểu thức (có dấu ngoặc)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -338,7 +446,7 @@ Mã `m6.integer_ops` · Học kì 1 · Cần trước: Tính giá trị của bi
 
 ### Phép tính với phân số (có số âm)
 
-Mã `m6.fraction_ops` · Học kì 2 · Cần trước: Phép tính với số nguyên, Cộng, trừ phân số, Nhân, chia phân số
+Mã `m6.fraction_ops` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phép tính với số nguyên, Cộng, trừ phân số, Nhân, chia phân số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -353,7 +461,7 @@ Mã `m6.fraction_ops` · Học kì 2 · Cần trước: Phép tính với số n
 
 ### Phép tính với số hữu tỉ
 
-Mã `m7.rational_ops` · Học kì 1 · Cần trước: Phép tính với phân số (có số âm), Nhân, chia số thập phân
+Mã `m7.rational_ops` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Phép tính với phân số (có số âm), Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -366,7 +474,7 @@ Mã `m7.rational_ops` · Học kì 1 · Cần trước: Phép tính với phân 
 
 ### Tỉ lệ thức
 
-Mã `m7.proportion` · Học kì 2 · Cần trước: Phép tính với số hữu tỉ
+Mã `m7.proportion` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phép tính với số hữu tỉ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -379,7 +487,7 @@ Mã `m7.proportion` · Học kì 2 · Cần trước: Phép tính với số h�
 
 ### Căn bậc hai số học
 
-Mã `m7.sqrt_basic` · Học kì 1 · Cần trước: Lũy thừa với số mũ tự nhiên
+Mã `m7.sqrt_basic` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -392,7 +500,7 @@ Mã `m7.sqrt_basic` · Học kì 1 · Cần trước: Lũy thừa với số mũ
 
 ### Giá trị của biểu thức đại số
 
-Mã `m7.evaluate_expression` · Học kì 2 · Cần trước: Phép tính với số nguyên, Lũy thừa với số mũ tự nhiên
+Mã `m7.evaluate_expression` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phép tính với số nguyên, Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -405,7 +513,7 @@ Mã `m7.evaluate_expression` · Học kì 2 · Cần trước: Phép tính với
 
 ### Cộng, trừ đa thức một biến
 
-Mã `m7.poly_add_sub` · Học kì 2 · Cần trước: Giá trị của biểu thức đại số
+Mã `m7.poly_add_sub` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Giá trị của biểu thức đại số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -418,7 +526,7 @@ Mã `m7.poly_add_sub` · Học kì 2 · Cần trước: Giá trị của biểu 
 
 ### Nhân đa thức một biến
 
-Mã `m7.poly_mul` · Học kì 2 · Cần trước: Cộng, trừ đa thức một biến
+Mã `m7.poly_mul` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Cộng, trừ đa thức một biến
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -433,7 +541,7 @@ Mã `m7.poly_mul` · Học kì 2 · Cần trước: Cộng, trừ đa thức m�
 
 ### Hằng đẳng thức đáng nhớ
 
-Mã `m8.identities` · Học kì 1 · Cần trước: Nhân đa thức một biến
+Mã `m8.identities` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Nhân đa thức một biến
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -446,7 +554,7 @@ Mã `m8.identities` · Học kì 1 · Cần trước: Nhân đa thức một bi�
 
 ### Phân tích đa thức thành nhân tử
 
-Mã `m8.factor` · Học kì 1 · Cần trước: Hằng đẳng thức đáng nhớ, Ước chung lớn nhất, bội chung nhỏ nhất
+Mã `m8.factor` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Hằng đẳng thức đáng nhớ, Ước chung lớn nhất, bội chung nhỏ nhất
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -459,7 +567,7 @@ Mã `m8.factor` · Học kì 1 · Cần trước: Hằng đẳng thức đáng n
 
 ### Rút gọn phân thức đại số
 
-Mã `m8.rational_expr` · Học kì 2 · Cần trước: Phân tích đa thức thành nhân tử
+Mã `m8.rational_expr` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phân tích đa thức thành nhân tử
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -472,7 +580,7 @@ Mã `m8.rational_expr` · Học kì 2 · Cần trước: Phân tích đa thức 
 
 ### Phương trình bậc nhất một ẩn
 
-Mã `m8.linear_equation` · Học kì 2 · Cần trước: Phép tính với số hữu tỉ
+Mã `m8.linear_equation` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phép tính với số hữu tỉ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -485,7 +593,7 @@ Mã `m8.linear_equation` · Học kì 2 · Cần trước: Phép tính với s�
 
 ### Định lí Pythagore
 
-Mã `m8.pythagoras` · Học kì 1 · Cần trước: Căn bậc hai số học
+Mã `m8.pythagoras` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Căn bậc hai số học
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -500,7 +608,7 @@ Mã `m8.pythagoras` · Học kì 1 · Cần trước: Căn bậc hai số học
 
 ### Biến đổi biểu thức chứa căn bậc hai
 
-Mã `m9.radicals` · Học kì 1 · Cần trước: Căn bậc hai số học, Hằng đẳng thức đáng nhớ
+Mã `m9.radicals` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Căn bậc hai số học, Hằng đẳng thức đáng nhớ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -513,7 +621,7 @@ Mã `m9.radicals` · Học kì 1 · Cần trước: Căn bậc hai số học, H
 
 ### Hệ hai phương trình bậc nhất hai ẩn
 
-Mã `m9.linear_system` · Học kì 1 · Cần trước: Phương trình bậc nhất một ẩn
+Mã `m9.linear_system` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -526,7 +634,7 @@ Mã `m9.linear_system` · Học kì 1 · Cần trước: Phương trình bậc n
 
 ### Bất phương trình bậc nhất một ẩn
 
-Mã `m9.linear_inequality` · Học kì 1 · Cần trước: Phương trình bậc nhất một ẩn
+Mã `m9.linear_inequality` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -539,7 +647,7 @@ Mã `m9.linear_inequality` · Học kì 1 · Cần trước: Phương trình b�
 
 ### Phương trình bậc hai một ẩn
 
-Mã `m9.quadratic_equation` · Học kì 2 · Cần trước: Phân tích đa thức thành nhân tử, Biến đổi biểu thức chứa căn bậc hai
+Mã `m9.quadratic_equation` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phân tích đa thức thành nhân tử, Biến đổi biểu thức chứa căn bậc hai
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -552,7 +660,7 @@ Mã `m9.quadratic_equation` · Học kì 2 · Cần trước: Phân tích đa th
 
 ### Định lí Viète
 
-Mã `m9.vieta` · Học kì 2 · Cần trước: Phương trình bậc hai một ẩn
+Mã `m9.vieta` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Phương trình bậc hai một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -567,7 +675,7 @@ Mã `m9.vieta` · Học kì 2 · Cần trước: Phương trình bậc hai một
 
 ### Hàm số bậc hai, đỉnh của parabol
 
-Mã `m10.parabola_vertex` · Học kì 2 · Cần trước: Phương trình bậc hai một ẩn
+Mã `m10.parabola_vertex` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Phương trình bậc hai một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -580,7 +688,7 @@ Mã `m10.parabola_vertex` · Học kì 2 · Cần trước: Phương trình bậ
 
 ### Dấu của tam thức bậc hai, bất phương trình bậc hai
 
-Mã `m10.quadratic_inequality` · Học kì 2 · Cần trước: Phương trình bậc hai một ẩn, Bất phương trình bậc nhất một ẩn
+Mã `m10.quadratic_inequality` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Phương trình bậc hai một ẩn, Bất phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -593,7 +701,7 @@ Mã `m10.quadratic_inequality` · Học kì 2 · Cần trước: Phương trình
 
 ### Tích vô hướng của hai vectơ
 
-Mã `m10.dot_product` · Học kì 1 · Cần trước: Phép tính với số nguyên
+Mã `m10.dot_product` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Phép tính với số nguyên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -606,7 +714,7 @@ Mã `m10.dot_product` · Học kì 1 · Cần trước: Phép tính với số n
 
 ### Hoán vị, chỉnh hợp, tổ hợp
 
-Mã `m10.counting` · Học kì 2 · Cần trước: Nhân, chia với số có hai chữ số
+Mã `m10.counting` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Nhân, chia với số có hai chữ số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -619,7 +727,7 @@ Mã `m10.counting` · Học kì 2 · Cần trước: Nhân, chia với số có 
 
 ### Nhị thức Newton
 
-Mã `m10.binomial` · Học kì 2 · Cần trước: Hoán vị, chỉnh hợp, tổ hợp, Hằng đẳng thức đáng nhớ
+Mã `m10.binomial` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Hoán vị, chỉnh hợp, tổ hợp, Hằng đẳng thức đáng nhớ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -632,7 +740,7 @@ Mã `m10.binomial` · Học kì 2 · Cần trước: Hoán vị, chỉnh hợp, 
 
 ### Xác suất cổ điển
 
-Mã `m10.probability` · Học kì 2 · Cần trước: Hoán vị, chỉnh hợp, tổ hợp, Rút gọn phân số
+Mã `m10.probability` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Hoán vị, chỉnh hợp, tổ hợp, Rút gọn phân số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -647,7 +755,7 @@ Mã `m10.probability` · Học kì 2 · Cần trước: Hoán vị, chỉnh hợ
 
 ### Giá trị lượng giác của góc lượng giác
 
-Mã `m11.trig_values` · Học kì 1 · Cần trước: Định lí Pythagore
+Mã `m11.trig_values` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Định lí Pythagore
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -660,7 +768,7 @@ Mã `m11.trig_values` · Học kì 1 · Cần trước: Định lí Pythagore
 
 ### Cấp số cộng
 
-Mã `m11.arithmetic_seq` · Học kì 1 · Cần trước: Phương trình bậc nhất một ẩn
+Mã `m11.arithmetic_seq` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -673,7 +781,7 @@ Mã `m11.arithmetic_seq` · Học kì 1 · Cần trước: Phương trình bậc
 
 ### Cấp số nhân
 
-Mã `m11.geometric_seq` · Học kì 1 · Cần trước: Lũy thừa với số mũ tự nhiên
+Mã `m11.geometric_seq` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -686,7 +794,7 @@ Mã `m11.geometric_seq` · Học kì 1 · Cần trước: Lũy thừa với số
 
 ### Lũy thừa và lôgarit
 
-Mã `m11.exp_log` · Học kì 2 · Cần trước: Lũy thừa với số mũ tự nhiên
+Mã `m11.exp_log` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -699,7 +807,7 @@ Mã `m11.exp_log` · Học kì 2 · Cần trước: Lũy thừa với số mũ t
 
 ### Giới hạn của hàm số
 
-Mã `m11.limits` · Học kì 1 · Cần trước: Rút gọn phân thức đại số
+Mã `m11.limits` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Rút gọn phân thức đại số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -712,7 +820,7 @@ Mã `m11.limits` · Học kì 1 · Cần trước: Rút gọn phân thức đạ
 
 ### Đạo hàm
 
-Mã `m11.derivative` · Học kì 2 · Cần trước: Giới hạn của hàm số, Nhân đa thức một biến
+Mã `m11.derivative` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Giới hạn của hàm số, Nhân đa thức một biến
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -727,7 +835,7 @@ Mã `m11.derivative` · Học kì 2 · Cần trước: Giới hạn của hàm s
 
 ### Cực trị của hàm số
 
-Mã `m12.extrema` · Học kì 1 · Cần trước: Đạo hàm, Phương trình bậc hai một ẩn
+Mã `m12.extrema` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Đạo hàm, Phương trình bậc hai một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -740,7 +848,7 @@ Mã `m12.extrema` · Học kì 1 · Cần trước: Đạo hàm, Phương trình
 
 ### Nguyên hàm
 
-Mã `m12.antiderivative` · Học kì 2 · Cần trước: Đạo hàm
+Mã `m12.antiderivative` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Đạo hàm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -753,7 +861,7 @@ Mã `m12.antiderivative` · Học kì 2 · Cần trước: Đạo hàm
 
 ### Tích phân
 
-Mã `m12.integral` · Học kì 2 · Cần trước: Nguyên hàm
+Mã `m12.integral` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Nguyên hàm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -766,7 +874,7 @@ Mã `m12.integral` · Học kì 2 · Cần trước: Nguyên hàm
 
 ### Khoảng cách giữa hai điểm trong không gian Oxyz
 
-Mã `m12.distance_3d` · Học kì 1 · Cần trước: Định lí Pythagore, Tích vô hướng của hai vectơ
+Mã `m12.distance_3d` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Định lí Pythagore, Tích vô hướng của hai vectơ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|

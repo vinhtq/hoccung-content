@@ -9,6 +9,10 @@ Tạo tự động ngày 20/12/2026 từ mã nguồn (hoccung-backend, `review_e
 2. Kỹ năng nền (điều kiện trước) có hợp lý không?
 3. Câu hỏi mẫu: đề có rõ, đúng thuật ngữ sách giáo khoa, số liệu có thực tế không? Đáp án có đúng không?
 4. Độ khó 1–2–3 có tăng dần hợp lý không?
+5. «Vững sau ít nhất N câu»: học sinh được coi là vững một kỹ năng khi làm đúng từ 80% số câu gần
+   nhất (lần làm đầu tiên của mỗi câu), và đã làm ít nhất N câu. N hiện theo lớp (lớp 1–3: 5,
+   lớp 4–5: 6, lớp 6–9: 8, lớp 10–12: 10). Kỹ năng nào cần nhiều hoặc ít câu hơn, thầy cô ghi
+   số câu vào cột Góp ý.
 
 Ghi nhận xét vào file **chemistry.csv** (cột «Nhận xét: Đạt / Sửa / Bỏ» và «Góp ý»), mở bằng Excel hoặc Google Sheets.
 
@@ -38,7 +42,7 @@ Ghi nhận xét vào file **chemistry.csv** (cột «Nhận xét: Đạt / Sửa
 
 ### Cấu tạo nguyên tử (proton, neutron, electron)
 
-Mã `c7.atom_structure` · Học kì 1 · Nền Toán: Phép tính với số nguyên
+Mã `c7.atom_structure` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Phép tính với số nguyên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -51,7 +55,7 @@ Mã `c7.atom_structure` · Học kì 1 · Nền Toán: Phép tính với số ng
 
 ### Khối lượng phân tử (amu)
 
-Mã `c7.molecular_mass` · Học kì 1 · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron) · Nền Toán: Nhân, chia số thập phân
+Mã `c7.molecular_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron) · Nền Toán: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -64,7 +68,7 @@ Mã `c7.molecular_mass` · Học kì 1 · Cần trước: Cấu tạo nguyên t�
 
 ### Tính hoá trị của nguyên tố trong hợp chất
 
-Mã `c7.valence` · Học kì 1 · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
+Mã `c7.valence` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -77,7 +81,7 @@ Mã `c7.valence` · Học kì 1 · Nền Toán: Ước chung lớn nhất, bội
 
 ### Lập công thức hoá học theo hoá trị
 
-Mã `c7.formula_from_valence` · Học kì 1 · Cần trước: Tính hoá trị của nguyên tố trong hợp chất · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
+Mã `c7.formula_from_valence` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính hoá trị của nguyên tố trong hợp chất · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -90,7 +94,7 @@ Mã `c7.formula_from_valence` · Học kì 1 · Cần trước: Tính hoá trị
 
 ### Phần trăm khối lượng nguyên tố trong hợp chất
 
-Mã `c7.percent_by_mass` · Học kì 1 · Cần trước: Khối lượng phân tử (amu) · Nền Toán: Tỉ số phần trăm
+Mã `c7.percent_by_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Khối lượng phân tử (amu) · Nền Toán: Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -105,7 +109,7 @@ Mã `c7.percent_by_mass` · Học kì 1 · Cần trước: Khối lượng phân
 
 ### Mol và khối lượng mol (n = m/M)
 
-Mã `c8.mole_mass` · Học kì 1 · Cần trước: Khối lượng phân tử (amu) · Nền Toán: Tỉ lệ thức
+Mã `c8.mole_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Khối lượng phân tử (amu) · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -118,7 +122,7 @@ Mã `c8.mole_mass` · Học kì 1 · Cần trước: Khối lượng phân tử 
 
 ### Số mol và số nguyên tử, phân tử (hằng số Avogadro)
 
-Mã `c8.mole_particles` · Học kì 1 · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Lũy thừa với số mũ tự nhiên
+Mã `c8.mole_particles` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -131,7 +135,7 @@ Mã `c8.mole_particles` · Học kì 1 · Cần trước: Mol và khối lượn
 
 ### Thể tích chất khí ở điều kiện chuẩn (24,79 L/mol)
 
-Mã `c8.gas_volume` · Học kì 1 · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Nhân, chia số thập phân
+Mã `c8.gas_volume` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -144,7 +148,7 @@ Mã `c8.gas_volume` · Học kì 1 · Cần trước: Mol và khối lượng mo
 
 ### Tỉ khối của chất khí
 
-Mã `c8.gas_density` · Học kì 1 · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Tỉ lệ thức
+Mã `c8.gas_density` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -157,7 +161,7 @@ Mã `c8.gas_density` · Học kì 1 · Cần trước: Mol và khối lượng m
 
 ### Định luật bảo toàn khối lượng
 
-Mã `c8.conservation_of_mass` · Học kì 1 · Nền Toán: Phương trình bậc nhất một ẩn
+Mã `c8.conservation_of_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -170,7 +174,7 @@ Mã `c8.conservation_of_mass` · Học kì 1 · Nền Toán: Phương trình b�
 
 ### Lập và cân bằng phương trình hoá học
 
-Mã `c8.balance_equation` · Học kì 1 · Cần trước: Lập công thức hoá học theo hoá trị · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
+Mã `c8.balance_equation` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Lập công thức hoá học theo hoá trị · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -183,7 +187,7 @@ Mã `c8.balance_equation` · Học kì 1 · Cần trước: Lập công thức h
 
 ### Tính khối lượng chất theo phương trình hoá học
 
-Mã `c8.stoich_mass` · Học kì 1 · Cần trước: Mol và khối lượng mol (n = m/M), Lập và cân bằng phương trình hoá học · Nền Toán: Tỉ lệ thức
+Mã `c8.stoich_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Mol và khối lượng mol (n = m/M), Lập và cân bằng phương trình hoá học · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -196,7 +200,7 @@ Mã `c8.stoich_mass` · Học kì 1 · Cần trước: Mol và khối lượng m
 
 ### Tính thể tích chất khí theo phương trình hoá học
 
-Mã `c8.stoich_gas` · Học kì 1 · Cần trước: Tính khối lượng chất theo phương trình hoá học, Thể tích chất khí ở điều kiện chuẩn (24,79 L/mol) · Nền Toán: Tỉ lệ thức
+Mã `c8.stoich_gas` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính khối lượng chất theo phương trình hoá học, Thể tích chất khí ở điều kiện chuẩn (24,79 L/mol) · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -209,7 +213,7 @@ Mã `c8.stoich_gas` · Học kì 1 · Cần trước: Tính khối lượng ch�
 
 ### Bài toán chất dư (chất phản ứng hết, chất còn dư)
 
-Mã `c8.limiting_reagent` · Học kì 1 · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ lệ thức
+Mã `c8.limiting_reagent` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -222,7 +226,7 @@ Mã `c8.limiting_reagent` · Học kì 1 · Cần trước: Tính khối lượn
 
 ### Hiệu suất phản ứng
 
-Mã `c8.reaction_yield` · Học kì 1 · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ số phần trăm
+Mã `c8.reaction_yield` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -235,7 +239,7 @@ Mã `c8.reaction_yield` · Học kì 1 · Cần trước: Tính khối lượng 
 
 ### Độ tan của chất trong nước
 
-Mã `c8.solubility` · Học kì 1 · Nền Toán: Tỉ lệ thức
+Mã `c8.solubility` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -248,7 +252,7 @@ Mã `c8.solubility` · Học kì 1 · Nền Toán: Tỉ lệ thức
 
 ### Nồng độ phần trăm (C%)
 
-Mã `c8.mass_concentration` · Học kì 1 · Nền Toán: Tỉ số phần trăm
+Mã `c8.mass_concentration` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -261,7 +265,7 @@ Mã `c8.mass_concentration` · Học kì 1 · Nền Toán: Tỉ số phần tră
 
 ### Nồng độ mol (CM = n/V)
 
-Mã `c8.molar_concentration` · Học kì 1 · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Tỉ lệ thức
+Mã `c8.molar_concentration` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -274,7 +278,7 @@ Mã `c8.molar_concentration` · Học kì 1 · Cần trước: Mol và khối l�
 
 ### Pha loãng và trộn dung dịch
 
-Mã `c8.dilution_mixing` · Học kì 1 · Cần trước: Nồng độ phần trăm (C%), Nồng độ mol (CM = n/V) · Nền Toán: Phương trình bậc nhất một ẩn
+Mã `c8.dilution_mixing` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Nồng độ phần trăm (C%), Nồng độ mol (CM = n/V) · Nền Toán: Phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -289,7 +293,7 @@ Mã `c8.dilution_mixing` · Học kì 1 · Cần trước: Nồng độ phần t
 
 ### Kim loại tác dụng với acid
 
-Mã `c9.metal_acid` · Học kì 1 · Cần trước: Tính thể tích chất khí theo phương trình hoá học · Nền Toán: Tỉ lệ thức
+Mã `c9.metal_acid` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính thể tích chất khí theo phương trình hoá học · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -302,7 +306,7 @@ Mã `c9.metal_acid` · Học kì 1 · Cần trước: Tính thể tích chất k
 
 ### Thành phần phần trăm hỗn hợp kim loại
 
-Mã `c9.mixture_percent` · Học kì 1 · Cần trước: Kim loại tác dụng với acid · Nền Toán: Hệ hai phương trình bậc nhất hai ẩn, Tỉ số phần trăm
+Mã `c9.mixture_percent` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Kim loại tác dụng với acid · Nền Toán: Hệ hai phương trình bậc nhất hai ẩn, Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -315,7 +319,7 @@ Mã `c9.mixture_percent` · Học kì 1 · Cần trước: Kim loại tác dụn
 
 ### Độ cồn (độ rượu)
 
-Mã `c9.alcohol_degree` · Học kì 2 · Nền Toán: Tỉ số phần trăm
+Mã `c9.alcohol_degree` · Học kì 2 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -328,7 +332,7 @@ Mã `c9.alcohol_degree` · Học kì 2 · Nền Toán: Tỉ số phần trăm
 
 ### Đốt cháy hydrocarbon (methane, ethylene, acetylene)
 
-Mã `c9.hydrocarbon_combustion` · Học kì 2 · Cần trước: Tính thể tích chất khí theo phương trình hoá học · Nền Toán: Tỉ lệ thức
+Mã `c9.hydrocarbon_combustion` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước: Tính thể tích chất khí theo phương trình hoá học · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -343,7 +347,7 @@ Mã `c9.hydrocarbon_combustion` · Học kì 2 · Cần trước: Tính thể t�
 
 ### Đồng vị và nguyên tử khối trung bình
 
-Mã `c10.isotope_average` · Học kì 1 · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron) · Nền Toán: Tìm số trung bình cộng, Tỉ số phần trăm
+Mã `c10.isotope_average` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron) · Nền Toán: Tìm số trung bình cộng, Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -356,7 +360,7 @@ Mã `c10.isotope_average` · Học kì 1 · Cần trước: Cấu tạo nguyên 
 
 ### Cấu hình electron, vị trí trong bảng tuần hoàn (Z ≤ 20)
 
-Mã `c10.electron_shells` · Học kì 1 · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron)
+Mã `c10.electron_shells` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -369,7 +373,7 @@ Mã `c10.electron_shells` · Học kì 1 · Cần trước: Cấu tạo nguyên 
 
 ### Số oxi hoá
 
-Mã `c10.oxidation_number` · Học kì 2 · Cần trước: Tính hoá trị của nguyên tố trong hợp chất · Nền Toán: Phép tính với số nguyên
+Mã `c10.oxidation_number` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Tính hoá trị của nguyên tố trong hợp chất · Nền Toán: Phép tính với số nguyên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -382,7 +386,7 @@ Mã `c10.oxidation_number` · Học kì 2 · Cần trước: Tính hoá trị c�
 
 ### Cân bằng phản ứng oxi hoá – khử
 
-Mã `c10.redox_balance` · Học kì 2 · Cần trước: Số oxi hoá, Lập và cân bằng phương trình hoá học · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
+Mã `c10.redox_balance` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Số oxi hoá, Lập và cân bằng phương trình hoá học · Nền Toán: Ước chung lớn nhất, bội chung nhỏ nhất
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -395,7 +399,7 @@ Mã `c10.redox_balance` · Học kì 2 · Cần trước: Số oxi hoá, Lập v
 
 ### Biến thiên enthalpy theo enthalpy tạo thành
 
-Mã `c10.enthalpy_formation` · Học kì 2 · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Phép tính với số nguyên
+Mã `c10.enthalpy_formation` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Phép tính với số nguyên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -408,7 +412,7 @@ Mã `c10.enthalpy_formation` · Học kì 2 · Cần trước: Mol và khối l�
 
 ### Biến thiên enthalpy theo năng lượng liên kết
 
-Mã `c10.bond_energy` · Học kì 2 · Cần trước: Biến thiên enthalpy theo enthalpy tạo thành · Nền Toán: Phép tính với số nguyên
+Mã `c10.bond_energy` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Biến thiên enthalpy theo enthalpy tạo thành · Nền Toán: Phép tính với số nguyên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -421,7 +425,7 @@ Mã `c10.bond_energy` · Học kì 2 · Cần trước: Biến thiên enthalpy t
 
 ### Tốc độ trung bình của phản ứng
 
-Mã `c10.reaction_rate` · Học kì 2 · Cần trước: Nồng độ mol (CM = n/V) · Nền Toán: Tỉ lệ thức
+Mã `c10.reaction_rate` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Nồng độ mol (CM = n/V) · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -434,7 +438,7 @@ Mã `c10.reaction_rate` · Học kì 2 · Cần trước: Nồng độ mol (CM =
 
 ### Hệ số nhiệt độ Van't Hoff
 
-Mã `c10.temperature_coefficient` · Học kì 2 · Cần trước: Tốc độ trung bình của phản ứng · Nền Toán: Lũy thừa với số mũ tự nhiên
+Mã `c10.temperature_coefficient` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Tốc độ trung bình của phản ứng · Nền Toán: Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -449,7 +453,7 @@ Mã `c10.temperature_coefficient` · Học kì 2 · Cần trước: Tốc độ 
 
 ### Hằng số cân bằng KC
 
-Mã `c11.equilibrium_constant` · Học kì 1 · Cần trước: Nồng độ mol (CM = n/V) · Nền Toán: Lũy thừa với số mũ tự nhiên
+Mã `c11.equilibrium_constant` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Nồng độ mol (CM = n/V) · Nền Toán: Lũy thừa với số mũ tự nhiên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -462,7 +466,7 @@ Mã `c11.equilibrium_constant` · Học kì 1 · Cần trước: Nồng độ mo
 
 ### pH của dung dịch acid, base mạnh
 
-Mã `c11.ph` · Học kì 1 · Cần trước: Nồng độ mol (CM = n/V) · Nền Toán: Lũy thừa và lôgarit
+Mã `c11.ph` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Nồng độ mol (CM = n/V) · Nền Toán: Lũy thừa và lôgarit
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -475,7 +479,7 @@ Mã `c11.ph` · Học kì 1 · Cần trước: Nồng độ mol (CM = n/V) · N�
 
 ### Lập công thức phân tử hợp chất hữu cơ
 
-Mã `c11.molecular_formula` · Học kì 1 · Cần trước: Phần trăm khối lượng nguyên tố trong hợp chất, Tỉ khối của chất khí · Nền Toán: Tỉ lệ thức
+Mã `c11.molecular_formula` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Phần trăm khối lượng nguyên tố trong hợp chất, Tỉ khối của chất khí · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -488,7 +492,7 @@ Mã `c11.molecular_formula` · Học kì 1 · Cần trước: Phần trăm khố
 
 ### Đốt cháy alkane
 
-Mã `c11.alkane_combustion` · Học kì 2 · Cần trước: Đốt cháy hydrocarbon (methane, ethylene, acetylene) · Nền Toán: Phương trình bậc nhất một ẩn
+Mã `c11.alkane_combustion` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Đốt cháy hydrocarbon (methane, ethylene, acetylene) · Nền Toán: Phương trình bậc nhất một ẩn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -501,7 +505,7 @@ Mã `c11.alkane_combustion` · Học kì 2 · Cần trước: Đốt cháy hydro
 
 ### Alcohol tác dụng với sodium
 
-Mã `c11.alcohol_sodium` · Học kì 2 · Cần trước: Tính thể tích chất khí theo phương trình hoá học · Nền Toán: Tỉ lệ thức
+Mã `c11.alcohol_sodium` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Tính thể tích chất khí theo phương trình hoá học · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -516,7 +520,7 @@ Mã `c11.alcohol_sodium` · Học kì 2 · Cần trước: Tính thể tích ch�
 
 ### Thuỷ phân ester, xà phòng hoá chất béo
 
-Mã `c12.ester_saponification` · Học kì 1 · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ lệ thức
+Mã `c12.ester_saponification` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -529,7 +533,7 @@ Mã `c12.ester_saponification` · Học kì 1 · Cần trước: Tính khối l�
 
 ### Lên men glucose
 
-Mã `c12.glucose_fermentation` · Học kì 1 · Cần trước: Hiệu suất phản ứng · Nền Toán: Tỉ số phần trăm
+Mã `c12.glucose_fermentation` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Hiệu suất phản ứng · Nền Toán: Tỉ số phần trăm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -542,7 +546,7 @@ Mã `c12.glucose_fermentation` · Học kì 1 · Cần trước: Hiệu suất p
 
 ### Amine tác dụng với acid
 
-Mã `c12.amine_salt` · Học kì 1 · Cần trước: Định luật bảo toàn khối lượng · Nền Toán: Tỉ lệ thức
+Mã `c12.amine_salt` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Định luật bảo toàn khối lượng · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -555,7 +559,7 @@ Mã `c12.amine_salt` · Học kì 1 · Cần trước: Định luật bảo toà
 
 ### Hệ số polymer hoá
 
-Mã `c12.polymer_degree` · Học kì 1 · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Nhân, chia số thập phân
+Mã `c12.polymer_degree` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Mol và khối lượng mol (n = m/M) · Nền Toán: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -568,7 +572,7 @@ Mã `c12.polymer_degree` · Học kì 1 · Cần trước: Mol và khối lượ
 
 ### Sức điện động chuẩn của pin điện hoá
 
-Mã `c12.cell_emf` · Học kì 2 · Cần trước: Cân bằng phản ứng oxi hoá – khử · Nền Toán: Phép tính với số nguyên
+Mã `c12.cell_emf` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Cân bằng phản ứng oxi hoá – khử · Nền Toán: Phép tính với số nguyên
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -581,7 +585,7 @@ Mã `c12.cell_emf` · Học kì 2 · Cần trước: Cân bằng phản ứng ox
 
 ### Điện phân (định luật Faraday)
 
-Mã `c12.electrolysis` · Học kì 2 · Cần trước: Sức điện động chuẩn của pin điện hoá, Mol và khối lượng mol (n = m/M) · Nền Toán: Tỉ lệ thức
+Mã `c12.electrolysis` · Học kì 2 · Vững sau ít nhất 10 câu · Cần trước: Sức điện động chuẩn của pin điện hoá, Mol và khối lượng mol (n = m/M) · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
