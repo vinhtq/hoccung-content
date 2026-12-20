@@ -16,39 +16,86 @@
 
 subject: math
 skills:
-  # ---- Lớp 1
+  # ---- Lớp 1 (in the teaching order of the books; `term` from Kết nối tri thức)
+  - code: m1.numbers_10
+    grade: 1
+    name: Các số từ 0 đến 10 (đếm, đọc, viết, số liền trước, liền sau)
+    prereqs: []
+  - code: m1.compare_10
+    grade: 1
+    name: Nhiều hơn, ít hơn, bằng nhau. So sánh số trong phạm vi 10
+    prereqs: [m1.numbers_10]
+  - code: m1.split_10
+    grade: 1
+    name: Mấy và mấy (tách, gộp số)
+    prereqs: [m1.numbers_10]
+  - code: m1.shapes_2d
+    grade: 1
+    name: Hình vuông, hình tròn, hình tam giác, hình chữ nhật
+    prereqs: []
   - code: m1.add_sub_10
     grade: 1
     name: Cộng, trừ trong phạm vi 10
+    prereqs: [m1.split_10]
+  - code: m1.solids_position
+    grade: 1
+    name: Khối lập phương, khối hộp chữ nhật. Vị trí, định hướng
     prereqs: []
+  - code: m1.numbers_100
+    grade: 1
+    term: 2
+    name: Số có hai chữ số (chục, đơn vị; đọc, viết số)
+    prereqs: [m1.numbers_10]
   - code: m1.compare_100
     grade: 1
     term: 2
     name: So sánh các số trong phạm vi 100
-    prereqs: []
+    prereqs: [m1.numbers_100]
+  - code: m1.length_cm
+    grade: 1
+    term: 2
+    name: Dài hơn, ngắn hơn. Xăng-ti-mét
+    prereqs: [m1.add_sub_10]
   - code: m1.add_sub_100_no_carry
     grade: 1
     term: 2
     name: Cộng, trừ không nhớ trong phạm vi 100
-    prereqs: [m1.add_sub_10]
+    prereqs: [m1.add_sub_10, m1.numbers_100]
+  - code: m1.clock_days
+    grade: 1
+    term: 2
+    name: Xem giờ đúng. Các ngày trong tuần
+    prereqs: []
 
   # ---- Lớp 2 (học kì 1, then học kì 2)
+  - code: m2.review_100
+    grade: 2
+    name: Ôn tập các số đến 100. Tia số, số liền trước, số liền sau
+    prereqs: [m1.compare_100]
+  - code: m2.terms_add_sub
+    grade: 2
+    name: Số hạng, tổng, số bị trừ, số trừ, hiệu. Hơn, kém nhau bao nhiêu
+    prereqs: [m1.add_sub_100_no_carry]
   - code: m2.add_sub_20_carry
     grade: 2
     name: Phép cộng, phép trừ (qua 10) trong phạm vi 20
     prereqs: [m1.add_sub_10]
-  - code: m2.add_sub_100_carry
-    grade: 2
-    name: Cộng, trừ có nhớ trong phạm vi 100
-    prereqs: [m1.add_sub_100_no_carry, m2.add_sub_20_carry]
   - code: m2.more_less
     grade: 2
-    name: Bài toán về nhiều hơn, ít hơn
+    name: Bài toán về thêm, bớt; nhiều hơn, ít hơn
     prereqs: [m2.add_sub_20_carry]
   - code: m2.kg_litre
     grade: 2
     name: Ki-lô-gam, lít
     prereqs: [m2.add_sub_20_carry]
+  - code: m2.add_sub_100_carry
+    grade: 2
+    name: Cộng, trừ có nhớ trong phạm vi 100
+    prereqs: [m1.add_sub_100_no_carry, m2.add_sub_20_carry]
+  - code: m2.count_shapes
+    grade: 2
+    name: Điểm, đoạn thẳng. Hình tứ giác. Đếm hình
+    prereqs: []
   - code: m2.broken_line
     grade: 2
     name: Đường gấp khúc, độ dài đường gấp khúc
@@ -57,21 +104,35 @@ skills:
     grade: 2
     name: Ngày – giờ, giờ – phút, xem đồng hồ
     prereqs: []
+  - code: m2.calendar
+    grade: 2
+    name: Ngày – tháng, xem lịch
+    prereqs: []
+  - code: m2.mul_div_terms
+    grade: 2
+    term: 2
+    name: Phép nhân, phép chia. Thừa số, tích; số bị chia, số chia, thương
+    prereqs: [m2.add_sub_100_carry]
   - code: m2.mul_div_2_5
     grade: 2
     term: 2
-    name: Phép nhân, phép chia (bảng 2, bảng 5)
-    prereqs: [m1.add_sub_100_no_carry]
+    name: Bảng nhân 2, 5; bảng chia 2, 5
+    prereqs: [m2.mul_div_terms]
+  - code: m2.solids
+    grade: 2
+    term: 2
+    name: Khối trụ, khối cầu
+    prereqs: []
   - code: m2.numbers_1000
     grade: 2
     term: 2
     name: Các số trong phạm vi 1000 (trăm, chục, đơn vị)
     prereqs: [m1.compare_100]
-  - code: m2.add_sub_1000
+  - code: m2.place_value_1000
     grade: 2
     term: 2
-    name: Cộng, trừ trong phạm vi 1000
-    prereqs: [m2.add_sub_100_carry, m2.numbers_1000]
+    name: Số có ba chữ số. Viết số thành tổng trăm, chục, đơn vị. So sánh
+    prereqs: [m2.numbers_1000]
   - code: m2.length_units
     grade: 2
     term: 2
@@ -82,44 +143,160 @@ skills:
     term: 2
     name: Tiền Việt Nam
     prereqs: [m2.add_sub_1000]
+  - code: m2.add_sub_1000
+    grade: 2
+    term: 2
+    name: Cộng, trừ trong phạm vi 1000
+    prereqs: [m2.add_sub_100_carry, m2.numbers_1000]
+  - code: m2.data_chance
+    grade: 2
+    term: 2
+    name: Thu thập, kiểm đếm số liệu. Biểu đồ tranh. Chắc chắn, có thể, không thể
+    prereqs: []
 
   # ---- Lớp 3
+  - code: m3.find_component
+    grade: 3
+    name: Tìm thành phần trong phép cộng, phép trừ, phép nhân, phép chia
+    prereqs: [m2.add_sub_1000]
   - code: m3.mul_div_tables
     grade: 3
-    name: Nhân, chia trong bảng (bảng 2 đến bảng 9)
+    name: Bảng nhân, bảng chia 3 đến 9
     prereqs: [m2.mul_div_2_5]
+  - code: m3.fraction_of
+    grade: 3
+    name: Một phần mấy
+    prereqs: [m3.mul_div_tables]
+  - code: m3.geometry_basic
+    grade: 3
+    name: Trung điểm. Hình tròn (tâm, bán kính, đường kính). Góc vuông
+    prereqs: []
   - code: m3.mul_by_one_digit
     grade: 3
     name: Nhân số có hai, ba chữ số với số có một chữ số
     prereqs: [m3.mul_div_tables]
+  - code: m3.times_more_less
+    grade: 3
+    name: Gấp, giảm một số lần. So sánh số lớn gấp mấy lần số bé
+    prereqs: [m3.mul_div_tables]
+  - code: m3.div_remainder
+    grade: 3
+    name: Phép chia hết, phép chia có dư
+    prereqs: [m3.mul_div_tables]
   - code: m3.div_by_one_digit
     grade: 3
     name: Chia số có hai, ba chữ số cho số có một chữ số
-    prereqs: [m3.mul_div_tables]
+    prereqs: [m3.div_remainder]
+  - code: m3.two_step_problem
+    grade: 3
+    name: Bài toán giải bằng hai bước tính
+    prereqs: [m3.times_more_less]
+  - code: m3.units_small
+    grade: 3
+    name: Mi-li-mét, gam, mi-li-lít, nhiệt độ
+    prereqs: [m2.length_units]
   - code: m3.order_of_operations
     grade: 3
-    name: Tính giá trị của biểu thức (có dấu ngoặc)
+    name: Biểu thức số. Tính giá trị của biểu thức
     prereqs: [m3.mul_div_tables, m2.add_sub_1000]
+  - code: m3.numbers_100000
+    grade: 3
+    term: 2
+    name: Các số đến 100 000. So sánh, làm tròn số. Chữ số La Mã
+    prereqs: [m2.place_value_1000]
+  - code: m3.perimeter_area
+    grade: 3
+    term: 2
+    name: Chu vi, diện tích hình chữ nhật, hình vuông
+    prereqs: [m3.mul_by_one_digit]
+  - code: m3.add_sub_100000
+    grade: 3
+    term: 2
+    name: Cộng, trừ trong phạm vi 100 000
+    prereqs: [m3.numbers_100000]
+  - code: m3.mul_div_100000
+    grade: 3
+    term: 2
+    name: Nhân, chia số có bốn, năm chữ số với (cho) số có một chữ số
+    prereqs: [m3.mul_by_one_digit, m3.div_by_one_digit]
+  - code: m3.clock_month_money
+    grade: 3
+    term: 2
+    name: Xem đồng hồ. Tháng – năm. Tiền Việt Nam
+    prereqs: [m2.clock]
+  - code: m3.data_table
+    grade: 3
+    term: 2
+    name: Bảng số liệu. Khả năng xảy ra của một sự kiện
+    prereqs: [m2.data_chance]
 
   # ---- Lớp 4
+  - code: m4.numbers_large
+    grade: 4
+    name: Số có nhiều chữ số – hàng và lớp, làm tròn, so sánh. Số chẵn, số lẻ
+    prereqs: [m3.numbers_100000]
+  - code: m4.letter_expr
+    grade: 4
+    name: Biểu thức chứa chữ
+    prereqs: [m3.order_of_operations]
+  - code: m4.three_step_problem
+    grade: 4
+    name: Giải bài toán có ba bước tính
+    prereqs: [m3.two_step_problem]
+  - code: m4.angles
+    grade: 4
+    name: Góc nhọn, góc tù, góc bẹt. Đo góc
+    prereqs: [m3.geometry_basic]
+  - code: m4.units
+    grade: 4
+    name: Yến, tạ, tấn. Mét vuông. Giây, thế kỉ
+    prereqs: [m3.units_small]
   - code: m4.add_sub_large
     grade: 4
     name: Cộng, trừ các số có nhiều chữ số
-    prereqs: [m2.add_sub_1000]
+    prereqs: [m3.add_sub_100000]
+  - code: m4.properties
+    grade: 4
+    name: Tính chất phép cộng, phép nhân. Nhân, chia với 10, 100, 1 000. Tính nhanh
+    prereqs: [m3.mul_by_one_digit]
+  - code: m4.sum_difference
+    grade: 4
+    name: Tìm hai số khi biết tổng và hiệu
+    prereqs: [m4.add_sub_large]
+  - code: m4.lines_shapes
+    grade: 4
+    name: Đường thẳng vuông góc, song song. Hình bình hành, hình thoi
+    prereqs: [m4.angles]
   - code: m4.mul_div_multi_digit
     grade: 4
-    name: Nhân, chia với số có hai chữ số
-    prereqs: [m3.mul_by_one_digit, m3.div_by_one_digit]
+    term: 2
+    name: Nhân, chia với số có một, hai chữ số
+    prereqs: [m3.mul_div_100000]
   - code: m4.average
     grade: 4
     term: 2
     name: Tìm số trung bình cộng
     prereqs: [m4.add_sub_large, m3.div_by_one_digit]
+  - code: m4.unitary
+    grade: 4
+    term: 2
+    name: Bài toán liên quan đến rút về đơn vị
+    prereqs: [m3.mul_div_100000]
+  - code: m4.statistics
+    grade: 4
+    term: 2
+    name: Dãy số liệu. Biểu đồ cột. Số lần xuất hiện của một sự kiện
+    prereqs: [m3.data_table]
+  - code: m4.fraction_concept
+    grade: 4
+    term: 2
+    name: Phân số – khái niệm, tính chất cơ bản, quy đồng, so sánh
+    prereqs: [m3.fraction_of]
   - code: m4.fraction_simplify
     grade: 4
     term: 2
     name: Rút gọn phân số
-    prereqs: [m3.mul_div_tables]
+    prereqs: [m4.fraction_concept]
   - code: m4.fraction_add_sub
     grade: 4
     term: 2
@@ -130,25 +307,85 @@ skills:
     term: 2
     name: Nhân, chia phân số
     prereqs: [m4.fraction_simplify]
+  - code: m4.fraction_of_number
+    grade: 4
+    term: 2
+    name: Tìm phân số của một số
+    prereqs: [m4.fraction_concept]
 
   # ---- Lớp 5
+  - code: m5.fraction_review
+    grade: 5
+    name: Phân số thập phân. Hỗn số. Cộng, trừ phân số khác mẫu
+    prereqs: [m4.fraction_add_sub]
+  - code: m5.decimal_concept
+    grade: 5
+    name: Số thập phân – đọc, viết, so sánh, làm tròn. Viết số đo dưới dạng số thập phân
+    prereqs: [m5.fraction_review]
+  - code: m5.area_units
+    grade: 5
+    name: Ki-lô-mét vuông, héc-ta. Các đơn vị đo diện tích
+    prereqs: [m4.units]
   - code: m5.decimal_add_sub
     grade: 5
     name: Cộng, trừ số thập phân
-    prereqs: [m4.add_sub_large]
+    prereqs: [m5.decimal_concept]
   - code: m5.decimal_mul_div
     grade: 5
     name: Nhân, chia số thập phân
     prereqs: [m5.decimal_add_sub, m4.mul_div_multi_digit]
-  - code: m5.percent
+  - code: m5.decimal_shift
     grade: 5
-    term: 2
-    name: Tỉ số phần trăm
-    prereqs: [m5.decimal_mul_div, m4.fraction_mul_div]
+    name: Nhân, chia số thập phân với 10; 100; 1 000 hoặc 0,1; 0,01; 0,001
+    prereqs: [m5.decimal_concept]
   - code: m5.area_triangle_trapezoid
     grade: 5
     name: Diện tích hình tam giác, hình thang
     prereqs: [m5.decimal_mul_div]
+  - code: m5.circle
+    grade: 5
+    name: Đường tròn. Chu vi và diện tích hình tròn
+    prereqs: [m5.decimal_mul_div]
+  - code: m5.ratio_scale
+    grade: 5
+    term: 2
+    name: Tỉ số. Tỉ lệ bản đồ
+    prereqs: [m4.fraction_simplify]
+  - code: m5.sum_diff_ratio
+    grade: 5
+    term: 2
+    name: Tìm hai số khi biết tổng (hiệu) và tỉ số
+    prereqs: [m5.ratio_scale]
+  - code: m5.percent
+    grade: 5
+    term: 2
+    name: Tỉ số phần trăm. Tìm giá trị phần trăm của một số
+    prereqs: [m5.decimal_mul_div, m4.fraction_mul_div]
+  - code: m5.volume_units
+    grade: 5
+    term: 2
+    name: Thể tích. Xăng-ti-mét khối, đề-xi-mét khối, mét khối
+    prereqs: [m5.area_units]
+  - code: m5.box_area_volume
+    grade: 5
+    term: 2
+    name: Diện tích xung quanh, toàn phần và thể tích hình hộp chữ nhật, hình lập phương
+    prereqs: [m5.volume_units]
+  - code: m5.time_units
+    grade: 5
+    term: 2
+    name: Số đo thời gian – đổi đơn vị, cộng, trừ, nhân, chia
+    prereqs: [m4.units]
+  - code: m5.motion
+    grade: 5
+    term: 2
+    name: Vận tốc, quãng đường, thời gian của chuyển động đều
+    prereqs: [m5.decimal_mul_div, m5.time_units]
+  - code: m5.pie_chart_freq
+    grade: 5
+    term: 2
+    name: Biểu đồ hình quạt tròn. Tỉ số số lần lặp lại một sự kiện
+    prereqs: [m5.percent, m4.statistics]
 
   # ---- Lớp 6
   - code: m6.powers

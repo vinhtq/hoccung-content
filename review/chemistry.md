@@ -94,7 +94,7 @@ Mã `c7.formula_from_valence` · Học kì 1 · Vững sau ít nhất 8 câu · 
 
 ### Phần trăm khối lượng nguyên tố trong hợp chất
 
-Mã `c7.percent_by_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Khối lượng phân tử (amu) · Nền Toán: Tỉ số phần trăm
+Mã `c7.percent_by_mass` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Khối lượng phân tử (amu) · Nền Toán: Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -226,7 +226,7 @@ Mã `c8.limiting_reagent` · Học kì 1 · Vững sau ít nhất 8 câu · Cầ
 
 ### Hiệu suất phản ứng
 
-Mã `c8.reaction_yield` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ số phần trăm
+Mã `c8.reaction_yield` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Tính khối lượng chất theo phương trình hoá học · Nền Toán: Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -252,7 +252,7 @@ Mã `c8.solubility` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toá
 
 ### Nồng độ phần trăm (C%)
 
-Mã `c8.mass_concentration` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ số phần trăm
+Mã `c8.mass_concentration` · Học kì 1 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -306,7 +306,7 @@ Mã `c9.metal_acid` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trư
 
 ### Thành phần phần trăm hỗn hợp kim loại
 
-Mã `c9.mixture_percent` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Kim loại tác dụng với acid · Nền Toán: Hệ hai phương trình bậc nhất hai ẩn, Tỉ số phần trăm
+Mã `c9.mixture_percent` · Học kì 1 · Vững sau ít nhất 8 câu · Cần trước: Kim loại tác dụng với acid · Nền Toán: Hệ hai phương trình bậc nhất hai ẩn, Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -319,7 +319,7 @@ Mã `c9.mixture_percent` · Học kì 1 · Vững sau ít nhất 8 câu · Cần
 
 ### Độ cồn (độ rượu)
 
-Mã `c9.alcohol_degree` · Học kì 2 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ số phần trăm
+Mã `c9.alcohol_degree` · Học kì 2 · Vững sau ít nhất 8 câu · Nền Toán: Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -347,7 +347,7 @@ Mã `c9.hydrocarbon_combustion` · Học kì 2 · Vững sau ít nhất 8 câu �
 
 ### Đồng vị và nguyên tử khối trung bình
 
-Mã `c10.isotope_average` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron) · Nền Toán: Tìm số trung bình cộng, Tỉ số phần trăm
+Mã `c10.isotope_average` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Cấu tạo nguyên tử (proton, neutron, electron) · Nền Toán: Tìm số trung bình cộng, Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -533,7 +533,7 @@ Mã `c12.ester_saponification` · Học kì 1 · Vững sau ít nhất 10 câu �
 
 ### Lên men glucose
 
-Mã `c12.glucose_fermentation` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Hiệu suất phản ứng · Nền Toán: Tỉ số phần trăm
+Mã `c12.glucose_fermentation` · Học kì 1 · Vững sau ít nhất 10 câu · Cần trước: Hiệu suất phản ứng · Nền Toán: Tỉ số phần trăm. Tìm giá trị phần trăm của một số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|

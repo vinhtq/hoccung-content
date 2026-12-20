@@ -1,0 +1,3816 @@
+# Toán 1–5, bộ sách Cánh diều (NXB Đại học Sư phạm), GDPT 2018.
+# Lesson names come from the SGK solution indexes (they mirror the book's mục lục).
+# Weeks come from teacher-made PPCT / KHDH plans (175 tiết = 35 tuần x 5 tiết, grade 1: 105 tiết = 35 x 3).
+# These plans are NOT official: schools adjust them, so weeks are guidance (±1 week).
+#
+# Grade 1
+#   names: https://loigiaihay.com/chu-de-2-phep-cong-phep-tru-trong-pham-vi-10-sgk-toan-lop-1-canh-dieu-e27955.html
+#          https://loigiaihay.com/toan-lop-1-trang-162-on-tap-cac-so-trong-pham-vi-100-sgk-canh-dieu-a132690.html (sidebar, Chủ đề 1–4)
+#          https://vietjack.com/toan-1-canh-dieu/index.jsp (Chủ đề 3–4 only)
+#   weeks: https://hoatieu.vn/bieu-mau/mau-phan-phoi-chuong-trinh-toan-lop-1-bo-sach-canh-dieu-202020 (3 tiết/tuần, every week listed)
+#   uncertain: Toán 1 Cánh diều appears to be ONE volume (pages run 7…168 continuously), so volume is 1
+#     for all chapters; vietjack labels Chủ đề 3–4 as "Tập 2" (probably meaning học kì 2).
+#     "Em vui học toán" lessons (ch 1–4) appear in the PPCT but not in the solution indexes (no exercises to solve).
+#     The PPCT puts 6 "Luyện tập" tiết in weeks 14–16 of ch 2; the book shows 3 Luyện tập pages (70, 72, 74).
+#     Ch 4 also ends with the end-of-year "Ôn tập" lessons (p.158–168); kept in ch 4.
+# Grade 2
+#   names: https://vietjack.com/toan-2-canh-dieu/index.jsp (with page numbers)
+#          https://loigiaihay.com/giai-on-tap-ve-phep-cong-phep-tru-khong-nho-trong-pham-vi-100-toan-2-canh-dieu-a88865.html (chapter names + ch 1, 3)
+#   weeks: https://hoatieu.vn/tai-lieu/phan-phoi-chuong-trinh-toan-lop-2-sach-canh-dieu-208875
+#   uncertain: the PPCT text I could read was condensed, so some weeks of "Luyện tập" / "(tiếp theo)" lessons are inferred (±1).
+#     Lessons are unnumbered in the book; n is our own order.
+# Grade 3
+#   names: https://loigiaihay.com/giai-toan-lop-3-tap-1-canh-dieu-e25446.html
+#          https://loigiaihay.com/giai-toan-lop-3-tap-2-canh-dieu-e25820.html
+#          https://vietjack.com/toan-3-cd/index.jsp
+#   weeks: https://hoatieu.vn/tai-lieu/ke-hoach-day-hoc-mon-toan-3-sach-canh-dieu-215419
+#   uncertain: lessons unnumbered in the book; n is our own order. "Vẽ trang trí hình tròn" only in vietjack + KHDH (not loigiaihay).
+#     Small wording differences between sources ("Hình tam giác, hình tứ giác" vs "Hình tam giác. Hình tứ giác";
+#     "Tính giá trị của biểu thức số" vs "Tính giá trị biểu thức số"; "Làm quen với chữ số La Mã" vs "Em làm quen với chữ số La Mã").
+#     KHDH merges "Luyện tập" + "Luyện tập (tiếp theo)" and the three "Chia cho số có một chữ số…" lessons, so their split is inferred.
+# Grade 4
+#   names: https://loigiaihay.com/giai-toan-lop-4-tap-1-canh-dieu-e31060.html
+#          https://loigiaihay.com/giai-toan-lop-4-tap-2-canh-dieu-e31645.html
+#          https://vietjack.com/toan-4-cd/index.jsp (Bài 25, 51, 72, 91 = Em vui học toán)
+#   weeks: https://hoatieu.vn/ke-hoach-day-hoc-toan-4-canh-dieu-221834 (lesson names + tiết, no bài numbers; matched by name)
+#   uncertain: Bài 77 "Trừ các phân số khác mẫu số" (vietjack, KHDH) vs "Trừ hai phân số khác mẫu số" (loigiaihay);
+#     Bài 93 "Ôn tập về phân số và các phép tính với phân số" (vietjack, KHDH) vs "Ôn tập về phân số" (loigiaihay).
+# Grade 5
+#   names: https://loigiaihay.com/giai-toan-lop-5-tap-1-canh-dieu-e35015.html
+#          https://loigiaihay.com/giai-toan-lop-5-tap-2-canh-dieu-e36249.html
+#          https://vietjack.com/toan-5-cd/index.jsp
+#   weeks: https://hoatieu.vn/tai-lieu/ke-hoach-day-hoc-toan-5-canh-dieu-225275 (bài numbers + tiết; weeks derived from tiết number)
+#   uncertain: Bài 79 "Biểu đồ hình quạt tròn" (vietjack, KHDH) vs "Biểu đồ hình quạt" (loigiaihay).
+series: cd
+name: Cánh diều
+grades:
+  1:
+  - chapter: 1
+    name: Các số đến 10
+    volume: 1
+    lessons:
+    - n: 1
+      name: Trên – Dưới. Phải – Trái. Trước – Sau. Ở giữa
+      weeks:
+      - 1
+      - 1
+      skills: &id004
+      - m1.solids_position
+    - n: 2
+      name: Hình vuông – Hình tròn – Hình tam giác – Hình chữ nhật
+      weeks:
+      - 1
+      - 1
+      skills:
+      - m1.shapes_2d
+    - n: 3
+      name: Các số 1, 2, 3
+      weeks:
+      - 1
+      - 1
+      skills: &id001
+      - m1.numbers_10
+    - n: 4
+      name: Các số 4, 5, 6
+      weeks:
+      - 2
+      - 2
+      skills: *id001
+    - n: 5
+      name: Các số 7, 8, 9
+      weeks:
+      - 2
+      - 2
+      skills: *id001
+    - n: 6
+      name: Số 0
+      weeks:
+      - 2
+      - 2
+      skills: *id001
+    - n: 7
+      name: Số 10
+      weeks:
+      - 3
+      - 3
+      skills: *id001
+    - n: 8
+      name: Luyện tập
+      weeks:
+      - 3
+      - 3
+      skills:
+      - m1.solids_position
+      - m1.shapes_2d
+      - m1.numbers_10
+    - n: 9
+      name: Nhiều hơn – Ít hơn – Bằng nhau
+      weeks:
+      - 3
+      - 3
+      skills: &id002
+      - m1.compare_10
+    - n: 10
+      name: Lớn hơn, dấu >. Bé hơn, dấu <. Bằng nhau, dấu =
+      weeks:
+      - 4
+      - 4
+      skills: *id002
+    - n: 11
+      name: Luyện tập
+      weeks:
+      - 4
+      - 5
+      skills:
+      - m1.solids_position
+      - m1.shapes_2d
+      - m1.numbers_10
+      - m1.compare_10
+    - n: 12
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 5
+      - 5
+      skills:
+      - m1.solids_position
+      - m1.shapes_2d
+      - m1.numbers_10
+      - m1.compare_10
+    - n: 13
+      name: Em vui học toán
+      weeks:
+      - 5
+      - 5
+      skills:
+      - m1.solids_position
+      - m1.shapes_2d
+      - m1.numbers_10
+      - m1.compare_10
+  - chapter: 2
+    name: Phép cộng, phép trừ trong phạm vi 10
+    volume: 1
+    lessons:
+    - n: 14
+      name: Làm quen với phép cộng – Dấu cộng
+      weeks:
+      - 6
+      - 6
+      skills: &id003
+      - m1.add_sub_10
+    - n: 15
+      name: Làm quen với phép cộng – Dấu cộng (tiếp theo)
+      weeks:
+      - 6
+      - 6
+      skills: *id003
+    - n: 16
+      name: Phép cộng trong phạm vi 6
+      weeks:
+      - 6
+      - 7
+      skills: *id003
+    - n: 17
+      name: Phép cộng trong phạm vi 6 (tiếp theo)
+      weeks:
+      - 7
+      - 7
+      skills: *id003
+    - n: 18
+      name: Luyện tập
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m1.add_sub_10
+    - n: 19
+      name: Phép cộng trong phạm vi 10
+      weeks:
+      - 8
+      - 8
+      skills: *id003
+    - n: 20
+      name: Luyện tập
+      weeks:
+      - 9
+      - 9
+      skills:
+      - m1.add_sub_10
+    - n: 21
+      name: Phép cộng trong phạm vi 10 (tiếp theo)
+      weeks:
+      - 9
+      - 9
+      skills: *id003
+    - n: 22
+      name: Luyện tập
+      weeks:
+      - 10
+      - 10
+      skills:
+      - m1.add_sub_10
+    - n: 23
+      name: Khối hộp chữ nhật – Khối lập phương
+      weeks:
+      - 10
+      - 10
+      skills: *id004
+    - n: 24
+      name: Làm quen với phép trừ – Dấu trừ
+      weeks:
+      - 10
+      - 10
+      skills: *id003
+    - n: 25
+      name: Phép trừ trong phạm vi 6
+      weeks:
+      - 11
+      - 11
+      skills: *id003
+    - n: 26
+      name: Luyện tập
+      weeks:
+      - 11
+      - 11
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 27
+      name: Phép trừ trong phạm vi 6 (tiếp theo)
+      weeks:
+      - 12
+      - 12
+      skills: *id003
+    - n: 28
+      name: Luyện tập
+      weeks:
+      - 12
+      - 12
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 29
+      name: Phép trừ trong phạm vi 10
+      weeks:
+      - 13
+      - 13
+      skills: *id003
+    - n: 30
+      name: Luyện tập
+      weeks:
+      - 13
+      - 13
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 31
+      name: Phép trừ trong phạm vi 10 (tiếp theo)
+      weeks:
+      - 14
+      - 14
+      skills: *id003
+    - n: 32
+      name: Luyện tập
+      weeks:
+      - 14
+      - 15
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 33
+      name: Luyện tập
+      weeks:
+      - 15
+      - 15
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 34
+      name: Luyện tập
+      weeks:
+      - 16
+      - 16
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 35
+      name: Luyện tập chung
+      weeks:
+      - 16
+      - 17
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 36
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 37
+      name: Em vui học toán
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+    - n: 38
+      name: Ôn tập
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m1.add_sub_10
+      - m1.solids_position
+  - chapter: 3
+    name: Các số trong phạm vi 100
+    volume: 1
+    lessons:
+    - n: 39
+      name: Các số 11, 12, 13, 14, 15, 16
+      weeks:
+      - 19
+      - 19
+      skills: &id005
+      - m1.numbers_100
+    - n: 40
+      name: Các số 17, 18, 19, 20
+      weeks:
+      - 19
+      - 20
+      skills: *id005
+    - n: 41
+      name: Luyện tập
+      weeks:
+      - 20
+      - 20
+      skills:
+      - m1.numbers_100
+    - n: 42
+      name: Các số 10, 20, 30, 40, 50, 60, 70, 80, 90
+      weeks:
+      - 20
+      - 20
+      skills: *id005
+    - n: 43
+      name: Các số có hai chữ số (từ 21 đến 40)
+      weeks:
+      - 21
+      - 21
+      skills: &id006
+      - m1.numbers_100
+    - n: 44
+      name: Các số có hai chữ số (từ 41 đến 70)
+      weeks:
+      - 21
+      - 21
+      skills: *id006
+    - n: 45
+      name: Các số có hai chữ số (từ 71 đến 99)
+      weeks:
+      - 21
+      - 21
+      skills: *id006
+    - n: 46
+      name: Các số đến 100
+      weeks:
+      - 22
+      - 22
+      skills: *id006
+    - n: 47
+      name: Chục và đơn vị
+      weeks:
+      - 22
+      - 22
+      skills: *id006
+    - n: 48
+      name: Luyện tập
+      weeks:
+      - 23
+      - 23
+      skills:
+      - m1.numbers_100
+    - n: 49
+      name: So sánh các số trong phạm vi 100
+      weeks:
+      - 23
+      - 23
+      skills:
+      - m1.compare_100
+    - n: 50
+      name: Luyện tập
+      weeks:
+      - 23
+      - 23
+      skills:
+      - m1.numbers_100
+      - m1.compare_100
+    - n: 51
+      name: Dài hơn – Ngắn hơn
+      weeks:
+      - 24
+      - 24
+      skills: &id007
+      - m1.length_cm
+    - n: 52
+      name: Đo độ dài
+      weeks:
+      - 24
+      - 24
+      skills: *id007
+    - n: 53
+      name: Xăng-ti-mét
+      weeks:
+      - 24
+      - 24
+      skills: *id007
+    - n: 54
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m1.numbers_100
+      - m1.compare_100
+      - m1.length_cm
+    - n: 55
+      name: Em vui học toán
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m1.numbers_100
+      - m1.compare_100
+      - m1.length_cm
+  - chapter: 4
+    name: Phép cộng, phép trừ trong phạm vi 100
+    volume: 1
+    lessons:
+    - n: 56
+      name: Phép cộng dạng 14 + 3
+      weeks:
+      - 26
+      - 26
+      skills: &id008
+      - m1.add_sub_100_no_carry
+    - n: 57
+      name: Phép trừ dạng 17 – 2
+      weeks:
+      - 26
+      - 27
+      skills: *id008
+    - n: 58
+      name: Luyện tập
+      weeks:
+      - 27
+      - 27
+      skills:
+      - m1.add_sub_100_no_carry
+    - n: 59
+      name: Cộng, trừ các số tròn chục
+      weeks:
+      - 27
+      - 27
+      skills:
+      - m1.add_sub_100_no_carry
+    - n: 60
+      name: Phép cộng dạng 25 + 14
+      weeks:
+      - 28
+      - 28
+      skills: *id008
+    - n: 61
+      name: Phép cộng dạng 25 + 4, 25 + 40
+      weeks:
+      - 28
+      - 29
+      skills: *id008
+    - n: 62
+      name: Luyện tập
+      weeks:
+      - 29
+      - 29
+      skills:
+      - m1.add_sub_100_no_carry
+    - n: 63
+      name: Phép trừ dạng 39 – 15
+      weeks:
+      - 29
+      - 30
+      skills: *id008
+    - n: 64
+      name: Phép trừ dạng 27 – 4, 63 – 40
+      weeks:
+      - 30
+      - 30
+      skills: *id008
+    - n: 65
+      name: Luyện tập
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m1.add_sub_100_no_carry
+    - n: 66
+      name: Luyện tập chung
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m1.add_sub_100_no_carry
+    - n: 67
+      name: Các ngày trong tuần lễ
+      weeks:
+      - 31
+      - 31
+      skills: &id009
+      - m1.clock_days
+    - n: 68
+      name: Đồng hồ – Thời gian
+      weeks:
+      - 32
+      - 32
+      skills: *id009
+    - n: 69
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 32
+      - 33
+      skills:
+      - m1.add_sub_100_no_carry
+      - m1.clock_days
+    - n: 70
+      name: Em vui học toán
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m1.add_sub_100_no_carry
+      - m1.clock_days
+    - n: 71
+      name: Ôn tập các số trong phạm vi 10
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m1.add_sub_100_no_carry
+      - m1.clock_days
+    - n: 72
+      name: Ôn tập phép cộng, phép trừ trong phạm vi 10
+      weeks:
+      - 34
+      - 34
+      skills: *id003
+    - n: 73
+      name: Ôn tập các số trong phạm vi 100
+      weeks:
+      - 34
+      - 34
+      skills:
+      - m1.add_sub_100_no_carry
+      - m1.clock_days
+      - m1.add_sub_10
+    - n: 74
+      name: Ôn tập phép cộng, phép trừ trong phạm vi 100
+      weeks:
+      - 34
+      - 34
+      skills: *id003
+    - n: 75
+      name: Ôn tập về thời gian
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m1.add_sub_100_no_carry
+      - m1.clock_days
+      - m1.add_sub_10
+    - n: 76
+      name: Ôn tập
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m1.add_sub_100_no_carry
+      - m1.clock_days
+      - m1.add_sub_10
+  2:
+  - chapter: 1
+    name: Ôn tập lớp 1. Phép cộng, phép trừ (có nhớ) trong phạm vi 20
+    volume: 1
+    lessons:
+    - n: 1
+      name: Ôn tập các số đến 100
+      weeks:
+      - 1
+      - 1
+      skills:
+      - m2.review_100
+    - n: 2
+      name: Ôn tập về phép cộng, phép trừ (không nhớ) trong phạm vi 100
+      weeks:
+      - 1
+      - 1
+      skills:
+      - m1.add_sub_100_no_carry
+    - n: 3
+      name: Tia số. Số liền trước – Số liền sau
+      weeks:
+      - 1
+      - 2
+      skills:
+      - m2.review_100
+    - n: 4
+      name: Đề-xi-mét
+      weeks:
+      - 2
+      - 2
+      skills: &id024
+      - m2.length_units
+    - n: 5
+      name: Số hạng – Tổng
+      weeks:
+      - 2
+      - 2
+      skills: &id010
+      - m2.terms_add_sub
+    - n: 6
+      name: Số bị trừ – Số trừ – Hiệu
+      weeks:
+      - 2
+      - 2
+      skills: *id010
+    - n: 7
+      name: Luyện tập chung
+      weeks:
+      - 3
+      - 3
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+    - n: 8
+      name: Luyện tập phép cộng (không nhớ) trong phạm vi 20
+      weeks:
+      - 3
+      - 3
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+    - n: 9
+      name: Phép cộng (có nhớ) trong phạm vi 20
+      weeks:
+      - 3
+      - 3
+      skills: &id011
+      - m2.add_sub_20_carry
+    - n: 10
+      name: Phép cộng (có nhớ) trong phạm vi 20 (tiếp theo)
+      weeks:
+      - 3
+      - 3
+      skills: *id011
+    - n: 11
+      name: Luyện tập
+      weeks:
+      - 4
+      - 4
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 12
+      name: Bảng cộng (có nhớ) trong phạm vi 20
+      weeks:
+      - 4
+      - 4
+      skills: *id011
+    - n: 13
+      name: Luyện tập
+      weeks:
+      - 4
+      - 4
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 14
+      name: Luyện tập chung
+      weeks:
+      - 5
+      - 5
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 15
+      name: Luyện tập phép trừ (không nhớ) trong phạm vi 20
+      weeks:
+      - 5
+      - 5
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 16
+      name: Phép trừ (có nhớ) trong phạm vi 20
+      weeks:
+      - 5
+      - 5
+      skills: *id011
+    - n: 17
+      name: Phép trừ (có nhớ) trong phạm vi 20 (tiếp theo)
+      weeks:
+      - 5
+      - 5
+      skills: *id011
+    - n: 18
+      name: Luyện tập
+      weeks:
+      - 6
+      - 6
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 19
+      name: Bảng trừ (có nhớ) trong phạm vi 20
+      weeks:
+      - 6
+      - 6
+      skills: *id011
+    - n: 20
+      name: Luyện tập
+      weeks:
+      - 6
+      - 6
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 21
+      name: Luyện tập chung
+      weeks:
+      - 7
+      - 7
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+    - n: 22
+      name: Bài toán liên quan đến phép cộng, phép trừ
+      weeks:
+      - 7
+      - 7
+      skills: &id012
+      - m2.more_less
+    - n: 23
+      name: Luyện tập
+      weeks:
+      - 7
+      - 7
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+      - m2.more_less
+    - n: 24
+      name: Bài toán liên quan đến phép cộng, phép trừ (tiếp theo)
+      weeks:
+      - 8
+      - 8
+      skills: *id012
+    - n: 25
+      name: Luyện tập
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+      - m2.more_less
+    - n: 26
+      name: Luyện tập chung
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+      - m2.more_less
+    - n: 27
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 9
+      - 9
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+      - m2.more_less
+    - n: 28
+      name: Em vui học toán
+      weeks:
+      - 9
+      - 9
+      skills:
+      - m2.review_100
+      - m1.add_sub_100_no_carry
+      - m2.length_units
+      - m2.terms_add_sub
+      - m2.add_sub_20_carry
+      - m2.more_less
+  - chapter: 2
+    name: Phép cộng, phép trừ (có nhớ) trong phạm vi 100
+    volume: 1
+    lessons:
+    - n: 29
+      name: Phép cộng (có nhớ) trong phạm vi 100
+      weeks:
+      - 10
+      - 10
+      skills: &id013
+      - m2.add_sub_100_carry
+    - n: 30
+      name: Phép cộng (có nhớ) trong phạm vi 100 (tiếp theo)
+      weeks:
+      - 10
+      - 10
+      skills: *id013
+    - n: 31
+      name: Luyện tập
+      weeks:
+      - 10
+      - 10
+      skills:
+      - m2.add_sub_100_carry
+    - n: 32
+      name: Luyện tập (tiếp theo)
+      weeks:
+      - 11
+      - 11
+      skills:
+      - m2.add_sub_100_carry
+    - n: 33
+      name: Phép trừ (có nhớ) trong phạm vi 100
+      weeks:
+      - 11
+      - 11
+      skills: *id013
+    - n: 34
+      name: Phép trừ (có nhớ) trong phạm vi 100 (tiếp theo)
+      weeks:
+      - 12
+      - 12
+      skills: *id013
+    - n: 35
+      name: Luyện tập
+      weeks:
+      - 12
+      - 12
+      skills:
+      - m2.add_sub_100_carry
+    - n: 36
+      name: Luyện tập (tiếp theo)
+      weeks:
+      - 12
+      - 13
+      skills:
+      - m2.add_sub_100_carry
+    - n: 37
+      name: Luyện tập chung
+      weeks:
+      - 13
+      - 13
+      skills:
+      - m2.add_sub_100_carry
+    - n: 38
+      name: Ki-lô-gam
+      weeks:
+      - 13
+      - 13
+      skills: &id014
+      - m2.kg_litre
+    - n: 39
+      name: Lít
+      weeks:
+      - 14
+      - 14
+      skills: *id014
+    - n: 40
+      name: Luyện tập chung
+      weeks:
+      - 14
+      - 14
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+    - n: 41
+      name: Hình tứ giác
+      weeks:
+      - 14
+      - 14
+      skills: &id015
+      - m2.count_shapes
+    - n: 42
+      name: Điểm – Đoạn thẳng
+      weeks:
+      - 15
+      - 15
+      skills: *id015
+    - n: 43
+      name: Đường thẳng – Đường cong – Đường gấp khúc
+      weeks:
+      - 15
+      - 15
+      skills: &id016
+      - m2.broken_line
+      - m2.count_shapes
+    - n: 44
+      name: Độ dài đoạn thẳng – Độ dài đường gấp khúc
+      weeks:
+      - 15
+      - 15
+      skills: *id016
+    - n: 45
+      name: Thực hành lắp ghép, xếp hình phẳng
+      weeks:
+      - 16
+      - 16
+      skills: *id015
+    - n: 46
+      name: Luyện tập chung
+      weeks:
+      - 16
+      - 16
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+      - m2.count_shapes
+      - m2.broken_line
+    - n: 47
+      name: Ôn tập về phép cộng, phép trừ trong phạm vi 20
+      weeks:
+      - 16
+      - 17
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+      - m2.count_shapes
+      - m2.broken_line
+    - n: 48
+      name: Ôn tập về phép cộng, phép trừ trong phạm vi 100
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+      - m2.count_shapes
+      - m2.broken_line
+    - n: 49
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+      - m2.count_shapes
+      - m2.broken_line
+    - n: 50
+      name: Ôn tập
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+      - m2.count_shapes
+      - m2.broken_line
+    - n: 51
+      name: Em vui học toán
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m2.add_sub_100_carry
+      - m2.kg_litre
+      - m2.count_shapes
+      - m2.broken_line
+  - chapter: 3
+    name: Phép nhân, phép chia
+    volume: 2
+    lessons:
+    - n: 52
+      name: Làm quen với phép nhân – Dấu nhân
+      weeks:
+      - 19
+      - 19
+      skills: &id019
+      - m2.mul_div_terms
+    - n: 53
+      name: Phép nhân
+      weeks:
+      - 19
+      - 19
+      skills: &id017
+      - m2.mul_div_terms
+    - n: 54
+      name: Thừa số – Tích
+      weeks:
+      - 19
+      - 19
+      skills: *id017
+    - n: 55
+      name: Bảng nhân 2
+      weeks:
+      - 19
+      - 20
+      skills: &id018
+      - m2.mul_div_2_5
+    - n: 56
+      name: Bảng nhân 5
+      weeks:
+      - 20
+      - 20
+      skills: *id018
+    - n: 57
+      name: Làm quen với phép chia – Dấu chia
+      weeks:
+      - 20
+      - 20
+      skills: *id019
+    - n: 58
+      name: Phép chia
+      weeks:
+      - 20
+      - 20
+      skills: *id017
+    - n: 59
+      name: Phép chia (tiếp theo)
+      weeks:
+      - 21
+      - 21
+      skills: *id019
+    - n: 60
+      name: Bảng chia 2
+      weeks:
+      - 21
+      - 21
+      skills: *id018
+    - n: 61
+      name: Bảng chia 5
+      weeks:
+      - 21
+      - 22
+      skills: *id018
+    - n: 62
+      name: Số bị chia – Số chia – Thương
+      weeks:
+      - 22
+      - 22
+      skills: *id017
+    - n: 63
+      name: Luyện tập
+      weeks:
+      - 22
+      - 22
+      skills:
+      - m2.mul_div_terms
+      - m2.mul_div_2_5
+    - n: 64
+      name: Luyện tập chung
+      weeks:
+      - 22
+      - 22
+      skills:
+      - m2.mul_div_terms
+      - m2.mul_div_2_5
+    - n: 65
+      name: Khối trụ – Khối cầu
+      weeks:
+      - 23
+      - 23
+      skills: &id020
+      - m2.solids
+    - n: 66
+      name: Thực hành lắp ghép, xếp hình khối
+      weeks:
+      - 23
+      - 23
+      skills: *id020
+    - n: 67
+      name: Ngày – Giờ
+      weeks:
+      - 23
+      - 23
+      skills: &id021
+      - m2.clock
+    - n: 68
+      name: Giờ – Phút
+      weeks:
+      - 24
+      - 24
+      skills: *id021
+    - n: 69
+      name: Ngày – Tháng
+      weeks:
+      - 24
+      - 24
+      skills:
+      - m2.calendar
+    - n: 70
+      name: Luyện tập chung
+      weeks:
+      - 24
+      - 25
+      skills:
+      - m2.mul_div_terms
+      - m2.mul_div_2_5
+      - m2.solids
+      - m2.clock
+      - m2.calendar
+    - n: 71
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m2.mul_div_terms
+      - m2.mul_div_2_5
+      - m2.solids
+      - m2.clock
+      - m2.calendar
+    - n: 72
+      name: Em vui học toán
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m2.mul_div_terms
+      - m2.mul_div_2_5
+      - m2.solids
+      - m2.clock
+      - m2.calendar
+  - chapter: 4
+    name: Các số trong phạm vi 1000. Phép cộng, phép trừ trong phạm vi 1000
+    volume: 2
+    lessons:
+    - n: 73
+      name: Các số trong phạm vi 1000
+      weeks:
+      - 26
+      - 26
+      skills:
+      - m2.numbers_1000
+    - n: 74
+      name: Các số có ba chữ số
+      weeks:
+      - 26
+      - 26
+      skills: &id022
+      - m2.place_value_1000
+    - n: 75
+      name: Các số có ba chữ số (tiếp theo)
+      weeks:
+      - 26
+      - 26
+      skills: *id022
+    - n: 76
+      name: So sánh các số có ba chữ số
+      weeks:
+      - 27
+      - 27
+      skills: *id022
+    - n: 77
+      name: Luyện tập
+      weeks:
+      - 27
+      - 27
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+    - n: 78
+      name: Luyện tập chung
+      weeks:
+      - 27
+      - 28
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+    - n: 79
+      name: Phép cộng (không nhớ) trong phạm vi 1000
+      weeks:
+      - 28
+      - 28
+      skills: &id023
+      - m2.add_sub_1000
+    - n: 80
+      name: Phép trừ (không nhớ) trong phạm vi 1000
+      weeks:
+      - 28
+      - 29
+      skills: *id023
+    - n: 81
+      name: Luyện tập
+      weeks:
+      - 29
+      - 29
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+    - n: 82
+      name: Mét
+      weeks:
+      - 29
+      - 29
+      skills: *id024
+    - n: 83
+      name: Ki-lô-mét
+      weeks:
+      - 30
+      - 30
+      skills: *id024
+    - n: 84
+      name: Phép cộng (có nhớ) trong phạm vi 1000
+      weeks:
+      - 30
+      - 30
+      skills: *id023
+    - n: 85
+      name: Luyện tập
+      weeks:
+      - 30
+      - 30
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+    - n: 86
+      name: Phép trừ (có nhớ) trong phạm vi 1000
+      weeks:
+      - 31
+      - 31
+      skills: *id023
+    - n: 87
+      name: Luyện tập
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+    - n: 88
+      name: Luyện tập chung
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+    - n: 89
+      name: Luyện tập chung
+      weeks:
+      - 32
+      - 32
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+    - n: 90
+      name: Thu thập – Kiểm đếm
+      weeks:
+      - 32
+      - 32
+      skills: &id025
+      - m2.data_chance
+    - n: 91
+      name: Biểu đồ tranh
+      weeks:
+      - 32
+      - 32
+      skills: *id025
+    - n: 92
+      name: Chắc chắn – Có thể – Không thể
+      weeks:
+      - 33
+      - 33
+      skills: *id025
+    - n: 93
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+    - n: 94
+      name: Em vui học toán
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+    - n: 95
+      name: Ôn tập về số và phép tính trong phạm vi 1000
+      weeks:
+      - 34
+      - 34
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+    - n: 96
+      name: Ôn tập về số và phép tính trong phạm vi 1000 (tiếp theo)
+      weeks:
+      - 34
+      - 34
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+    - n: 97
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 34
+      - 35
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+    - n: 98
+      name: Ôn tập về một số yếu tố thống kê và xác suất
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+    - n: 99
+      name: Ôn tập chung
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m2.numbers_1000
+      - m2.place_value_1000
+      - m2.add_sub_1000
+      - m2.length_units
+      - m2.data_chance
+  3:
+  - chapter: 1
+    name: Bảng nhân, bảng chia
+    volume: 1
+    lessons:
+    - n: 1
+      name: Ôn tập về các số trong phạm vi 1000
+      weeks:
+      - 1
+      - 1
+      skills: []
+    - n: 2
+      name: Ôn tập về phép cộng, phép trừ trong phạm vi 1000
+      weeks:
+      - 1
+      - 1
+      skills: []
+    - n: 3
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 1
+      - 1
+      skills: []
+    - n: 4
+      name: Mi-li-mét
+      weeks:
+      - 2
+      - 2
+      skills: &id027
+      - m3.units_small
+    - n: 5
+      name: Ôn tập về phép nhân, bảng nhân 2, bảng nhân 5
+      weeks:
+      - 2
+      - 2
+      skills: &id026
+      - m3.mul_div_tables
+    - n: 6
+      name: Bảng nhân 3
+      weeks:
+      - 2
+      - 2
+      skills: *id026
+    - n: 7
+      name: Bảng nhân 4
+      weeks:
+      - 3
+      - 3
+      skills: *id026
+    - n: 8
+      name: Bảng nhân 6
+      weeks:
+      - 3
+      - 3
+      skills: *id026
+    - n: 9
+      name: Gấp một số lên một số lần
+      weeks:
+      - 3
+      - 3
+      skills: &id028
+      - m3.times_more_less
+    - n: 10
+      name: Bảng nhân 7
+      weeks:
+      - 4
+      - 4
+      skills: *id026
+    - n: 11
+      name: Bảng nhân 8
+      weeks:
+      - 4
+      - 4
+      skills: *id026
+    - n: 12
+      name: Bảng nhân 9
+      weeks:
+      - 4
+      - 5
+      skills: *id026
+    - n: 13
+      name: Luyện tập
+      weeks:
+      - 5
+      - 5
+      skills:
+      - m3.units_small
+      - m3.mul_div_tables
+      - m3.times_more_less
+    - n: 14
+      name: Luyện tập (tiếp theo)
+      weeks:
+      - 5
+      - 5
+      skills:
+      - m3.units_small
+      - m3.mul_div_tables
+      - m3.times_more_less
+    - n: 15
+      name: Gam
+      weeks:
+      - 5
+      - 5
+      skills: *id027
+    - n: 16
+      name: Ôn tập về phép chia, bảng chia 2, bảng chia 5
+      weeks:
+      - 6
+      - 6
+      skills: *id026
+    - n: 17
+      name: Bảng chia 3
+      weeks:
+      - 6
+      - 6
+      skills: *id026
+    - n: 18
+      name: Bảng chia 4
+      weeks:
+      - 6
+      - 6
+      skills: *id026
+    - n: 19
+      name: Bảng chia 6
+      weeks:
+      - 7
+      - 7
+      skills: *id026
+    - n: 20
+      name: Giảm một số đi một số lần
+      weeks:
+      - 7
+      - 7
+      skills: *id028
+    - n: 21
+      name: Bảng chia 7
+      weeks:
+      - 7
+      - 7
+      skills: *id026
+    - n: 22
+      name: Bảng chia 8
+      weeks:
+      - 8
+      - 8
+      skills: *id026
+    - n: 23
+      name: Bảng chia 9
+      weeks:
+      - 8
+      - 8
+      skills: *id026
+    - n: 24
+      name: Luyện tập
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m3.units_small
+      - m3.mul_div_tables
+      - m3.times_more_less
+    - n: 25
+      name: Luyện tập (tiếp theo)
+      weeks:
+      - 9
+      - 9
+      skills:
+      - m3.units_small
+      - m3.mul_div_tables
+      - m3.times_more_less
+    - n: 26
+      name: Một phần hai. Một phần tư
+      weeks:
+      - 9
+      - 9
+      skills: &id029
+      - m3.fraction_of
+    - n: 27
+      name: Một phần ba. Một phần năm. Một phần sáu
+      weeks:
+      - 9
+      - 9
+      skills: *id029
+    - n: 28
+      name: Một phần bảy. Một phần tám. Một phần chín
+      weeks:
+      - 9
+      - 9
+      skills: *id029
+    - n: 29
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 9
+      - 10
+      skills:
+      - m3.units_small
+      - m3.mul_div_tables
+      - m3.times_more_less
+      - m3.fraction_of
+    - n: 30
+      name: Em vui học toán
+      weeks:
+      - 10
+      - 10
+      skills:
+      - m3.units_small
+      - m3.mul_div_tables
+      - m3.times_more_less
+      - m3.fraction_of
+  - chapter: 2
+    name: Nhân, chia các số trong phạm vi 1 000
+    volume: 1
+    lessons:
+    - n: 31
+      name: Nhân số tròn chục với số có một chữ số
+      weeks:
+      - 10
+      - 10
+      skills: &id030
+      - m3.mul_by_one_digit
+    - n: 32
+      name: Nhân với số có một chữ số (không nhớ)
+      weeks:
+      - 10
+      - 10
+      skills: *id030
+    - n: 33
+      name: Luyện tập
+      weeks:
+      - 11
+      - 11
+      skills:
+      - m3.mul_by_one_digit
+    - n: 34
+      name: Phép chia hết. Phép chia có dư
+      weeks:
+      - 11
+      - 11
+      skills:
+      - m3.div_remainder
+    - n: 35
+      name: Chia số tròn chục, tròn trăm cho số có một chữ số
+      weeks:
+      - 11
+      - 11
+      skills: &id031
+      - m3.div_by_one_digit
+    - n: 36
+      name: Chia cho số có một chữ số
+      weeks:
+      - 11
+      - 11
+      skills: *id031
+    - n: 37
+      name: Luyện tập
+      weeks:
+      - 12
+      - 12
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+    - n: 38
+      name: Luyện tập chung
+      weeks:
+      - 12
+      - 12
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+    - n: 39
+      name: So sánh số lớn gấp mấy lần số bé
+      weeks:
+      - 12
+      - 12
+      skills: *id028
+    - n: 40
+      name: Giải bài toán có đến hai bước tính
+      weeks:
+      - 12
+      - 13
+      skills:
+      - m3.two_step_problem
+    - n: 41
+      name: Làm quen với biểu thức số
+      weeks:
+      - 13
+      - 13
+      skills: &id032
+      - m3.order_of_operations
+    - n: 42
+      name: Tính giá trị của biểu thức số
+      weeks:
+      - 13
+      - 13
+      skills: *id032
+    - n: 43
+      name: Tính giá trị của biểu thức số (tiếp theo)
+      weeks:
+      - 13
+      - 13
+      skills: *id032
+    - n: 44
+      name: Tính giá trị của biểu thức số (tiếp theo)
+      weeks:
+      - 13
+      - 13
+      skills: *id032
+    - n: 45
+      name: Luyện tập chung
+      weeks:
+      - 14
+      - 14
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+      - m3.times_more_less
+      - m3.two_step_problem
+      - m3.order_of_operations
+    - n: 46
+      name: Mi-li-lít
+      weeks:
+      - 14
+      - 14
+      skills: *id027
+    - n: 47
+      name: Nhiệt độ
+      weeks:
+      - 14
+      - 14
+      skills: *id027
+    - n: 48
+      name: Góc vuông, góc không vuông
+      weeks:
+      - 15
+      - 15
+      skills: &id033
+      - m3.geometry_basic
+    - n: 49
+      name: Hình tam giác, hình tứ giác
+      weeks:
+      - 15
+      - 15
+      skills: *id033
+    - n: 50
+      name: Chu vi hình tam giác, chu vi hình tứ giác
+      weeks:
+      - 15
+      - 15
+      skills: &id034
+      - m3.perimeter_area
+    - n: 51
+      name: Hình chữ nhật
+      weeks:
+      - 16
+      - 16
+      skills: *id033
+    - n: 52
+      name: Hình vuông
+      weeks:
+      - 16
+      - 16
+      skills: *id033
+    - n: 53
+      name: Chu vi hình chữ nhật, chu vi hình vuông
+      weeks:
+      - 16
+      - 16
+      skills: *id034
+    - n: 54
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 16
+      - 17
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+      - m3.times_more_less
+      - m3.two_step_problem
+      - m3.order_of_operations
+      - m3.units_small
+      - m3.geometry_basic
+      - m3.perimeter_area
+    - n: 55
+      name: Em vui học toán
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+      - m3.times_more_less
+      - m3.two_step_problem
+      - m3.order_of_operations
+      - m3.units_small
+      - m3.geometry_basic
+      - m3.perimeter_area
+    - n: 56
+      name: Ôn tập về phép nhân, phép chia trong phạm vi 1 000
+      weeks:
+      - 17
+      - 17
+      skills: *id030
+    - n: 57
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+      - m3.times_more_less
+      - m3.two_step_problem
+      - m3.order_of_operations
+      - m3.units_small
+      - m3.geometry_basic
+      - m3.perimeter_area
+    - n: 58
+      name: Ôn tập chung
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m3.mul_by_one_digit
+      - m3.div_remainder
+      - m3.div_by_one_digit
+      - m3.times_more_less
+      - m3.two_step_problem
+      - m3.order_of_operations
+      - m3.units_small
+      - m3.geometry_basic
+      - m3.perimeter_area
+  - chapter: 3
+    name: Các số trong phạm vi 100 000
+    volume: 2
+    lessons:
+    - n: 59
+      name: Các số trong phạm vi 10 000
+      weeks:
+      - 19
+      - 19
+      skills: &id035
+      - m3.numbers_100000
+    - n: 60
+      name: Các số trong phạm vi 10 000 (tiếp theo)
+      weeks:
+      - 19
+      - 19
+      skills: *id035
+    - n: 61
+      name: Làm quen với chữ số La Mã
+      weeks:
+      - 19
+      - 19
+      skills: *id035
+    - n: 62
+      name: Các số trong phạm vi 100 000
+      weeks:
+      - 20
+      - 20
+      skills: *id035
+    - n: 63
+      name: Các số trong phạm vi 100 000 (tiếp theo)
+      weeks:
+      - 20
+      - 20
+      skills: *id035
+    - n: 64
+      name: So sánh các số trong phạm vi 100 000
+      weeks:
+      - 20
+      - 21
+      skills: *id035
+    - n: 65
+      name: Luyện tập
+      weeks:
+      - 21
+      - 21
+      skills:
+      - m3.numbers_100000
+    - n: 66
+      name: Điểm ở giữa. Trung điểm của đoạn thẳng
+      weeks:
+      - 21
+      - 21
+      skills: *id033
+    - n: 67
+      name: Hình tròn. Tâm, đường kính, bán kính
+      weeks:
+      - 21
+      - 21
+      skills: *id033
+    - n: 68
+      name: Vẽ trang trí hình tròn
+      weeks:
+      - 21
+      - 21
+      skills: *id033
+    - n: 69
+      name: Làm tròn số đến hàng chục, hàng trăm
+      weeks:
+      - 22
+      - 22
+      skills: *id035
+    - n: 70
+      name: Làm tròn số đến hàng nghìn, hàng chục nghìn
+      weeks:
+      - 22
+      - 22
+      skills: *id035
+    - n: 71
+      name: Luyện tập chung
+      weeks:
+      - 22
+      - 22
+      skills:
+      - m3.numbers_100000
+      - m3.geometry_basic
+    - n: 72
+      name: Khối hộp chữ nhật. Khối lập phương
+      weeks:
+      - 23
+      - 23
+      skills: *id033
+    - n: 73
+      name: Thực hành xem đồng hồ
+      weeks:
+      - 23
+      - 23
+      skills: &id036
+      - m3.clock_month_money
+    - n: 74
+      name: Thực hành xem đồng hồ (tiếp theo)
+      weeks:
+      - 23
+      - 23
+      skills: *id036
+    - n: 75
+      name: Tháng – Năm
+      weeks:
+      - 24
+      - 24
+      skills: *id036
+    - n: 76
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 24
+      - 24
+      skills:
+      - m3.numbers_100000
+      - m3.geometry_basic
+      - m3.clock_month_money
+    - n: 77
+      name: Em vui học toán
+      weeks:
+      - 24
+      - 25
+      skills:
+      - m3.numbers_100000
+      - m3.geometry_basic
+      - m3.clock_month_money
+  - chapter: 4
+    name: Cộng, trừ, nhân, chia trong phạm vi 100 000
+    volume: 2
+    lessons:
+    - n: 78
+      name: Phép cộng trong phạm vi 100 000
+      weeks:
+      - 25
+      - 25
+      skills: &id037
+      - m3.add_sub_100000
+    - n: 79
+      name: Phép trừ trong phạm vi 100 000
+      weeks:
+      - 25
+      - 25
+      skills: *id037
+    - n: 80
+      name: Tiền Việt Nam
+      weeks:
+      - 26
+      - 26
+      skills: *id036
+    - n: 81
+      name: Nhân với số có một chữ số (không nhớ)
+      weeks:
+      - 26
+      - 26
+      skills: *id030
+    - n: 82
+      name: Nhân với số có một chữ số (có nhớ)
+      weeks:
+      - 26
+      - 26
+      skills: *id030
+    - n: 83
+      name: Luyện tập
+      weeks:
+      - 26
+      - 27
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+    - n: 84
+      name: Chia cho số có một chữ số trong phạm vi 100 000
+      weeks:
+      - 27
+      - 27
+      skills: &id038
+      - m3.mul_div_100000
+    - n: 85
+      name: Chia cho số có một chữ số trong phạm vi 100 000 (tiếp theo)
+      weeks:
+      - 27
+      - 27
+      skills: *id038
+    - n: 86
+      name: Luyện tập
+      weeks:
+      - 27
+      - 28
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+    - n: 87
+      name: Chia cho số có một chữ số trong phạm vi 100 000 (tiếp theo)
+      weeks:
+      - 28
+      - 28
+      skills: *id038
+    - n: 88
+      name: Luyện tập
+      weeks:
+      - 28
+      - 28
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+    - n: 89
+      name: Luyện tập chung
+      weeks:
+      - 29
+      - 29
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+    - n: 90
+      name: Tìm thành phần chưa biết của phép tính
+      weeks:
+      - 29
+      - 29
+      skills: &id039
+      - m3.find_component
+    - n: 91
+      name: Tìm thành phần chưa biết của phép tính (tiếp theo)
+      weeks:
+      - 29
+      - 30
+      skills: *id039
+    - n: 92
+      name: Luyện tập chung
+      weeks:
+      - 30
+      - 30
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+      - m3.find_component
+    - n: 93
+      name: Diện tích một hình
+      weeks:
+      - 30
+      - 30
+      skills: *id034
+    - n: 94
+      name: Đơn vị đo diện tích. Xăng-ti-mét vuông
+      weeks:
+      - 30
+      - 31
+      skills: *id034
+    - n: 95
+      name: Diện tích hình chữ nhật, diện tích hình vuông
+      weeks:
+      - 31
+      - 31
+      skills: *id034
+    - n: 96
+      name: Luyện tập chung
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+      - m3.find_component
+      - m3.perimeter_area
+    - n: 97
+      name: Thu thập, phân loại, ghi chép số liệu thống kê
+      weeks:
+      - 32
+      - 32
+      skills: &id040
+      - m3.data_table
+    - n: 98
+      name: Bảng số liệu thống kê
+      weeks:
+      - 32
+      - 32
+      skills: *id040
+    - n: 99
+      name: Khả năng xảy ra của một sự kiện
+      weeks:
+      - 32
+      - 32
+      skills: *id040
+    - n: 100
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+      - m3.find_component
+      - m3.perimeter_area
+      - m3.data_table
+    - n: 101
+      name: Em vui học toán
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+      - m3.find_component
+      - m3.perimeter_area
+      - m3.data_table
+    - n: 102
+      name: Ôn tập về số và phép tính trong phạm vi 100 000
+      weeks:
+      - 33
+      - 34
+      skills: *id035
+    - n: 103
+      name: Ôn tập về số và phép tính trong phạm vi 100 000 (tiếp theo)
+      weeks:
+      - 34
+      - 34
+      skills: *id035
+    - n: 104
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 34
+      - 34
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+      - m3.find_component
+      - m3.perimeter_area
+      - m3.data_table
+      - m3.numbers_100000
+    - n: 105
+      name: Ôn tập về một số yếu tố thống kê và xác suất
+      weeks:
+      - 35
+      - 35
+      skills: *id040
+    - n: 106
+      name: Ôn tập chung
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m3.add_sub_100000
+      - m3.clock_month_money
+      - m3.mul_by_one_digit
+      - m3.mul_div_100000
+      - m3.find_component
+      - m3.perimeter_area
+      - m3.data_table
+      - m3.numbers_100000
+  4:
+  - chapter: 1
+    name: Số tự nhiên
+    volume: 1
+    lessons:
+    - n: 1
+      name: Ôn tập về số và phép tính trong phạm vi 100 000
+      weeks:
+      - 1
+      - 1
+      skills: []
+    - n: 2
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 1
+      - 1
+      skills: []
+    - n: 3
+      name: Ôn tập về một số yếu tố thống kê và xác suất
+      weeks:
+      - 1
+      - 1
+      skills: &id050
+      - m4.statistics
+    - n: 4
+      name: Các số trong phạm vi 1 000 000
+      weeks:
+      - 2
+      - 2
+      skills: &id041
+      - m4.numbers_large
+    - n: 5
+      name: Các số trong phạm vi 1 000 000 (tiếp theo)
+      weeks:
+      - 2
+      - 2
+      skills: *id041
+    - n: 6
+      name: Các số có nhiều chữ số
+      weeks:
+      - 2
+      - 2
+      skills: *id041
+    - n: 7
+      name: Các số có nhiều chữ số (tiếp theo)
+      weeks:
+      - 2
+      - 3
+      skills: *id041
+    - n: 8
+      name: Luyện tập
+      weeks:
+      - 3
+      - 3
+      skills:
+      - m4.statistics
+      - m4.numbers_large
+    - n: 9
+      name: So sánh các số có nhiều chữ số
+      weeks:
+      - 3
+      - 3
+      skills: *id041
+    - n: 10
+      name: Làm tròn số đến hàng trăm nghìn
+      weeks:
+      - 3
+      - 4
+      skills: *id041
+    - n: 11
+      name: Luyện tập
+      weeks:
+      - 4
+      - 4
+      skills:
+      - m4.statistics
+      - m4.numbers_large
+    - n: 12
+      name: Số tự nhiên. Dãy số tự nhiên
+      weeks:
+      - 4
+      - 4
+      skills: *id041
+    - n: 13
+      name: Viết số tự nhiên trong hệ thập phân
+      weeks:
+      - 4
+      - 4
+      skills: *id041
+    - n: 14
+      name: Yến, tạ, tấn
+      weeks:
+      - 5
+      - 5
+      skills: &id042
+      - m4.units
+    - n: 15
+      name: Giây
+      weeks:
+      - 5
+      - 5
+      skills: *id042
+    - n: 16
+      name: Thế kỉ
+      weeks:
+      - 5
+      - 5
+      skills: *id042
+    - n: 17
+      name: Bài toán liên quan đến rút về đơn vị
+      weeks:
+      - 5
+      - 6
+      skills:
+      - m4.unitary
+    - n: 18
+      name: Luyện tập
+      weeks:
+      - 6
+      - 6
+      skills:
+      - m4.statistics
+      - m4.numbers_large
+      - m4.units
+      - m4.unitary
+    - n: 19
+      name: Góc nhọn, góc tù, góc bẹt
+      weeks:
+      - 6
+      - 6
+      skills: &id043
+      - m4.angles
+    - n: 20
+      name: Đơn vị đo góc. Độ
+      weeks:
+      - 6
+      - 6
+      skills: *id043
+    - n: 21
+      name: Hai đường thẳng vuông góc. Vẽ hai đường thẳng vuông góc
+      weeks:
+      - 7
+      - 7
+      skills: &id044
+      - m4.lines_shapes
+    - n: 22
+      name: Hai đường thẳng song song. Vẽ hai đường thẳng song song
+      weeks:
+      - 7
+      - 7
+      skills: *id044
+    - n: 23
+      name: Luyện tập chung
+      weeks:
+      - 7
+      - 8
+      skills:
+      - m4.statistics
+      - m4.numbers_large
+      - m4.units
+      - m4.unitary
+      - m4.angles
+      - m4.lines_shapes
+    - n: 24
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m4.statistics
+      - m4.numbers_large
+      - m4.units
+      - m4.unitary
+      - m4.angles
+      - m4.lines_shapes
+    - n: 25
+      name: Em vui học toán
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m4.statistics
+      - m4.numbers_large
+      - m4.units
+      - m4.unitary
+      - m4.angles
+      - m4.lines_shapes
+  - chapter: 2
+    name: Các phép tính với số tự nhiên
+    volume: 1
+    lessons:
+    - n: 26
+      name: Phép cộng, phép trừ
+      weeks:
+      - 9
+      - 9
+      skills:
+      - m4.add_sub_large
+    - n: 27
+      name: Các tính chất của phép cộng
+      weeks:
+      - 9
+      - 9
+      skills: &id046
+      - m4.properties
+    - n: 28
+      name: Tìm số trung bình cộng
+      weeks:
+      - 9
+      - 10
+      skills:
+      - m4.average
+    - n: 29
+      name: Tìm hai số khi biết tổng và hiệu của hai số đó
+      weeks:
+      - 10
+      - 10
+      skills:
+      - m4.sum_difference
+    - n: 30
+      name: Luyện tập chung
+      weeks:
+      - 10
+      - 10
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+    - n: 31
+      name: Nhân với số có một chữ số
+      weeks:
+      - 11
+      - 11
+      skills: &id045
+      - m4.mul_div_multi_digit
+    - n: 32
+      name: Nhân với số có hai chữ số
+      weeks:
+      - 11
+      - 11
+      skills: *id045
+    - n: 33
+      name: Luyện tập
+      weeks:
+      - 11
+      - 12
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 34
+      name: Các tính chất của phép nhân
+      weeks:
+      - 12
+      - 12
+      skills: *id046
+    - n: 35
+      name: Luyện tập
+      weeks:
+      - 12
+      - 12
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 36
+      name: Nhân với 10, 100, 1 000, ...
+      weeks:
+      - 12
+      - 12
+      skills: *id046
+    - n: 37
+      name: Luyện tập chung
+      weeks:
+      - 12
+      - 13
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 38
+      name: Chia cho số có một chữ số
+      weeks:
+      - 13
+      - 13
+      skills: *id045
+    - n: 39
+      name: Chia cho 10, 100, 1 000, ...
+      weeks:
+      - 13
+      - 13
+      skills: *id046
+    - n: 40
+      name: Chia cho số có hai chữ số
+      weeks:
+      - 13
+      - 14
+      skills: *id045
+    - n: 41
+      name: Luyện tập
+      weeks:
+      - 14
+      - 14
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 42
+      name: Chia cho số có hai chữ số (tiếp theo)
+      weeks:
+      - 14
+      - 14
+      skills: *id045
+    - n: 43
+      name: Luyện tập
+      weeks:
+      - 15
+      - 15
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 44
+      name: Thương có chữ số 0
+      weeks:
+      - 15
+      - 15
+      skills: *id045
+    - n: 45
+      name: Luyện tập
+      weeks:
+      - 15
+      - 16
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 46
+      name: Luyện tập chung
+      weeks:
+      - 16
+      - 16
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 47
+      name: Ước lượng tính
+      weeks:
+      - 16
+      - 16
+      skills: *id046
+    - n: 48
+      name: Luyện tập
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+    - n: 49
+      name: Biểu thức có chứa chữ
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m4.letter_expr
+    - n: 50
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+      - m4.letter_expr
+    - n: 51
+      name: Em vui học toán
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+      - m4.letter_expr
+    - n: 52
+      name: Ôn tập chung
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m4.add_sub_large
+      - m4.properties
+      - m4.average
+      - m4.sum_difference
+      - m4.mul_div_multi_digit
+      - m4.letter_expr
+  - chapter: 3
+    name: Phân số
+    volume: 2
+    lessons:
+    - n: 53
+      name: Khái niệm phân số
+      weeks:
+      - 19
+      - 19
+      skills: &id047
+      - m4.fraction_concept
+    - n: 54
+      name: Khái niệm phân số (tiếp theo)
+      weeks:
+      - 19
+      - 19
+      skills: *id047
+    - n: 55
+      name: Phân số và phép chia số tự nhiên
+      weeks:
+      - 19
+      - 19
+      skills: *id047
+    - n: 56
+      name: Luyện tập
+      weeks:
+      - 20
+      - 20
+      skills:
+      - m4.fraction_concept
+    - n: 57
+      name: Phân số bằng nhau
+      weeks:
+      - 20
+      - 20
+      skills: *id047
+    - n: 58
+      name: Tính chất cơ bản của phân số
+      weeks:
+      - 20
+      - 20
+      skills: *id047
+    - n: 59
+      name: Rút gọn phân số
+      weeks:
+      - 21
+      - 21
+      skills:
+      - m4.fraction_simplify
+    - n: 60
+      name: Quy đồng mẫu số các phân số
+      weeks:
+      - 21
+      - 21
+      skills: *id047
+    - n: 61
+      name: So sánh hai phân số cùng mẫu số
+      weeks:
+      - 21
+      - 22
+      skills: *id047
+    - n: 62
+      name: So sánh hai phân số khác mẫu số
+      weeks:
+      - 22
+      - 22
+      skills: *id047
+    - n: 63
+      name: Luyện tập
+      weeks:
+      - 22
+      - 22
+      skills:
+      - m4.fraction_concept
+      - m4.fraction_simplify
+    - n: 64
+      name: Luyện tập chung
+      weeks:
+      - 23
+      - 23
+      skills:
+      - m4.fraction_concept
+      - m4.fraction_simplify
+    - n: 65
+      name: Hình bình hành
+      weeks:
+      - 23
+      - 23
+      skills: *id044
+    - n: 66
+      name: Hình thoi
+      weeks:
+      - 23
+      - 23
+      skills: *id044
+    - n: 67
+      name: Mét vuông
+      weeks:
+      - 23
+      - 24
+      skills: *id042
+    - n: 68
+      name: Đề-xi-mét vuông
+      weeks:
+      - 24
+      - 24
+      skills: *id042
+    - n: 69
+      name: Mi-li-mét vuông
+      weeks:
+      - 24
+      - 24
+      skills: *id042
+    - n: 70
+      name: Luyện tập chung
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m4.fraction_concept
+      - m4.fraction_simplify
+      - m4.lines_shapes
+      - m4.units
+    - n: 71
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m4.fraction_concept
+      - m4.fraction_simplify
+      - m4.lines_shapes
+      - m4.units
+    - n: 72
+      name: Em vui học toán
+      weeks:
+      - 25
+      - 26
+      skills:
+      - m4.fraction_concept
+      - m4.fraction_simplify
+      - m4.lines_shapes
+      - m4.units
+  - chapter: 4
+    name: Các phép tính với phân số
+    volume: 2
+    lessons:
+    - n: 73
+      name: Cộng các phân số cùng mẫu số
+      weeks:
+      - 26
+      - 26
+      skills: &id048
+      - m4.fraction_add_sub
+    - n: 74
+      name: Trừ các phân số cùng mẫu số
+      weeks:
+      - 26
+      - 26
+      skills: *id048
+    - n: 75
+      name: Luyện tập
+      weeks:
+      - 27
+      - 27
+      skills:
+      - m4.fraction_add_sub
+    - n: 76
+      name: Cộng các phân số khác mẫu số
+      weeks:
+      - 27
+      - 27
+      skills: *id048
+    - n: 77
+      name: Trừ các phân số khác mẫu số
+      weeks:
+      - 28
+      - 28
+      skills: *id048
+    - n: 78
+      name: Luyện tập
+      weeks:
+      - 28
+      - 28
+      skills:
+      - m4.fraction_add_sub
+    - n: 79
+      name: Luyện tập chung
+      weeks:
+      - 28
+      - 29
+      skills:
+      - m4.fraction_add_sub
+    - n: 80
+      name: Phép nhân phân số
+      weeks:
+      - 29
+      - 29
+      skills: &id049
+      - m4.fraction_mul_div
+    - n: 81
+      name: Luyện tập
+      weeks:
+      - 29
+      - 29
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+    - n: 82
+      name: Tìm phân số của một số
+      weeks:
+      - 30
+      - 30
+      skills:
+      - m4.fraction_of_number
+    - n: 83
+      name: Luyện tập
+      weeks:
+      - 30
+      - 30
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+    - n: 84
+      name: Phép chia phân số
+      weeks:
+      - 30
+      - 31
+      skills: *id049
+    - n: 85
+      name: Luyện tập
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+    - n: 86
+      name: Luyện tập chung
+      weeks:
+      - 31
+      - 31
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+    - n: 87
+      name: Dãy số liệu thống kê
+      weeks:
+      - 32
+      - 32
+      skills: *id050
+    - n: 88
+      name: Biểu đồ cột
+      weeks:
+      - 32
+      - 32
+      skills: *id050
+    - n: 89
+      name: Kiểm đếm số lần xuất hiện của một sự kiện
+      weeks:
+      - 32
+      - 32
+      skills: *id050
+    - n: 90
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+      - m4.statistics
+    - n: 91
+      name: Em vui học toán
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+      - m4.statistics
+    - n: 92
+      name: Ôn tập về số tự nhiên và các phép tính với số tự nhiên
+      weeks:
+      - 33
+      - 34
+      skills: *id041
+    - n: 93
+      name: Ôn tập về phân số và các phép tính với phân số
+      weeks:
+      - 34
+      - 34
+      skills: *id047
+    - n: 94
+      name: Ôn tập về hình học và đo lường
+      weeks:
+      - 34
+      - 34
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+      - m4.statistics
+      - m4.numbers_large
+      - m4.fraction_concept
+    - n: 95
+      name: Ôn tập về một số yếu tố thống kê và xác suất
+      weeks:
+      - 35
+      - 35
+      skills: *id050
+    - n: 96
+      name: Ôn tập chung
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m4.fraction_add_sub
+      - m4.fraction_mul_div
+      - m4.fraction_of_number
+      - m4.statistics
+      - m4.numbers_large
+      - m4.fraction_concept
+  5:
+  - chapter: 1
+    name: Ôn tập và bổ sung về số tự nhiên, phân số. Số thập phân
+    volume: 1
+    lessons:
+    - n: 1
+      name: Ôn tập về số tự nhiên
+      weeks:
+      - 1
+      - 1
+      skills:
+      - m4.numbers_large
+    - n: 2
+      name: Ôn tập về các phép tính với số tự nhiên
+      weeks:
+      - 1
+      - 1
+      skills:
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+    - n: 3
+      name: Ôn tập về giải toán
+      weeks:
+      - 1
+      - 2
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+    - n: 4
+      name: Ôn tập và bổ sung về phân số
+      weeks:
+      - 2
+      - 2
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+    - n: 5
+      name: Ôn tập và bổ sung về các phép tính với phân số
+      weeks:
+      - 2
+      - 2
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+    - n: 6
+      name: Giới thiệu về tỉ số
+      weeks:
+      - 3
+      - 3
+      skills: &id059
+      - m5.ratio_scale
+    - n: 7
+      name: Tìm hai số khi biết tổng và tỉ số của hai số đó
+      weeks:
+      - 3
+      - 3
+      skills: &id051
+      - m5.sum_diff_ratio
+    - n: 8
+      name: Tìm hai số khi biết hiệu và tỉ số của hai số đó
+      weeks:
+      - 3
+      - 4
+      skills: *id051
+    - n: 9
+      name: Bài toán liên quan đến quan hệ phụ thuộc
+      weeks:
+      - 4
+      - 4
+      skills:
+      - m4.unitary
+    - n: 10
+      name: Luyện tập
+      weeks:
+      - 4
+      - 4
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+    - n: 11
+      name: Hỗn số
+      weeks:
+      - 5
+      - 5
+      skills: &id052
+      - m5.fraction_review
+    - n: 12
+      name: Phân số thập phân
+      weeks:
+      - 5
+      - 5
+      skills: *id052
+    - n: 13
+      name: Số thập phân
+      weeks:
+      - 5
+      - 5
+      skills: &id053
+      - m5.decimal_concept
+    - n: 14
+      name: Số thập phân (tiếp theo)
+      weeks:
+      - 5
+      - 5
+      skills: *id053
+    - n: 15
+      name: Số thập phân (tiếp theo)
+      weeks:
+      - 5
+      - 5
+      skills: *id053
+    - n: 16
+      name: Số thập phân (tiếp theo)
+      weeks:
+      - 6
+      - 6
+      skills: *id053
+    - n: 17
+      name: Số thập phân bằng nhau
+      weeks:
+      - 6
+      - 6
+      skills: *id053
+    - n: 18
+      name: So sánh các số thập phân
+      weeks:
+      - 6
+      - 6
+      skills: *id053
+    - n: 19
+      name: Làm tròn số thập phân
+      weeks:
+      - 7
+      - 7
+      skills: *id053
+    - n: 20
+      name: Ôn tập về các đơn vị đo diện tích đã học
+      weeks:
+      - 7
+      - 7
+      skills: &id054
+      - m5.area_units
+    - n: 21
+      name: Héc-ta
+      weeks:
+      - 7
+      - 7
+      skills: *id054
+    - n: 22
+      name: Ki-lô-mét vuông
+      weeks:
+      - 8
+      - 8
+      skills: *id054
+    - n: 23
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 8
+      - 8
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+    - n: 24
+      name: Em vui học toán
+      weeks:
+      - 8
+      - 9
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+  - chapter: 2
+    name: Các phép tính với số thập phân
+    volume: 1
+    lessons:
+    - n: 25
+      name: Cộng các số thập phân
+      weeks:
+      - 9
+      - 9
+      skills: &id055
+      - m5.decimal_add_sub
+    - n: 26
+      name: Trừ các số thập phân
+      weeks:
+      - 9
+      - 10
+      skills: *id055
+    - n: 27
+      name: Luyện tập
+      weeks:
+      - 10
+      - 10
+      skills:
+      - m5.decimal_add_sub
+    - n: 28
+      name: Nhân một số thập phân với 10, 100, 1 000, ...
+      weeks:
+      - 10
+      - 10
+      skills: &id057
+      - m5.decimal_shift
+    - n: 29
+      name: Nhân một số thập phân với một số tự nhiên
+      weeks:
+      - 10
+      - 11
+      skills: &id056
+      - m5.decimal_mul_div
+    - n: 30
+      name: Nhân một số thập phân với một số thập phân
+      weeks:
+      - 11
+      - 11
+      skills: *id056
+    - n: 31
+      name: Luyện tập
+      weeks:
+      - 11
+      - 11
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+    - n: 32
+      name: Chia một số thập phân cho 10, 100, 1 000, ...
+      weeks:
+      - 12
+      - 12
+      skills: *id057
+    - n: 33
+      name: Chia một số thập phân cho một số tự nhiên
+      weeks:
+      - 12
+      - 12
+      skills: *id056
+    - n: 34
+      name: Luyện tập
+      weeks:
+      - 12
+      - 12
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+    - n: 35
+      name: Chia một số thập phân cho một số thập phân
+      weeks:
+      - 12
+      - 13
+      skills: *id056
+    - n: 36
+      name: Luyện tập
+      weeks:
+      - 13
+      - 13
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+    - n: 37
+      name: Luyện tập chung
+      weeks:
+      - 13
+      - 13
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+    - n: 38
+      name: Viết các số đo đại lượng dưới dạng số thập phân
+      weeks:
+      - 14
+      - 14
+      skills:
+      - m5.decimal_concept
+    - n: 39
+      name: Luyện tập chung
+      weeks:
+      - 14
+      - 14
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.decimal_concept
+    - n: 40
+      name: Tỉ số phần trăm
+      weeks:
+      - 14
+      - 15
+      skills: &id058
+      - m5.percent
+    - n: 41
+      name: Tìm tỉ số phần trăm của hai số
+      weeks:
+      - 15
+      - 15
+      skills: *id058
+    - n: 42
+      name: Tìm giá trị phần trăm của một số cho trước
+      weeks:
+      - 15
+      - 15
+      skills: *id058
+    - n: 43
+      name: Luyện tập chung
+      weeks:
+      - 16
+      - 16
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.decimal_concept
+      - m5.percent
+    - n: 44
+      name: Sử dụng máy tính cầm tay
+      weeks:
+      - 16
+      - 16
+      skills: *id058
+    - n: 45
+      name: Tỉ lệ bản đồ
+      weeks:
+      - 16
+      - 17
+      skills: *id059
+    - n: 46
+      name: Luyện tập chung
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.decimal_concept
+      - m5.percent
+      - m5.ratio_scale
+    - n: 47
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 17
+      - 17
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.decimal_concept
+      - m5.percent
+      - m5.ratio_scale
+    - n: 48
+      name: Em vui học toán
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.decimal_concept
+      - m5.percent
+      - m5.ratio_scale
+    - n: 49
+      name: Ôn tập chung
+      weeks:
+      - 18
+      - 18
+      skills:
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.decimal_concept
+      - m5.percent
+      - m5.ratio_scale
+  - chapter: 3
+    name: Hình học và đo lường
+    volume: 2
+    lessons:
+    - n: 50
+      name: Hình tam giác
+      weeks:
+      - 19
+      - 19
+      skills: &id060
+      - m5.area_triangle_trapezoid
+    - n: 51
+      name: Diện tích hình tam giác
+      weeks:
+      - 19
+      - 19
+      skills: *id060
+    - n: 52
+      name: Hình thang
+      weeks:
+      - 19
+      - 20
+      skills: *id060
+    - n: 53
+      name: Diện tích hình thang
+      weeks:
+      - 20
+      - 20
+      skills: *id060
+    - n: 54
+      name: Hình tròn. Đường tròn
+      weeks:
+      - 20
+      - 20
+      skills: &id061
+      - m5.circle
+    - n: 55
+      name: Chu vi hình tròn
+      weeks:
+      - 21
+      - 21
+      skills: *id061
+    - n: 56
+      name: Diện tích hình tròn
+      weeks:
+      - 21
+      - 21
+      skills: *id061
+    - n: 57
+      name: Luyện tập về tính diện tích
+      weeks:
+      - 21
+      - 22
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+    - n: 58
+      name: Hình hộp chữ nhật. Hình lập phương. Hình trụ
+      weeks:
+      - 22
+      - 22
+      skills: &id062
+      - m5.box_area_volume
+    - n: 59
+      name: Hình khai triển của hình hộp chữ nhật, hình lập phương, hình trụ
+      weeks:
+      - 22
+      - 22
+      skills: *id062
+    - n: 60
+      name: Diện tích xung quanh, diện tích toàn phần của hình hộp chữ nhật và hình lập phương
+      weeks:
+      - 23
+      - 23
+      skills: *id062
+    - n: 61
+      name: Luyện tập chung
+      weeks:
+      - 23
+      - 23
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+    - n: 62
+      name: Thể tích của một hình
+      weeks:
+      - 23
+      - 24
+      skills: &id063
+      - m5.volume_units
+    - n: 63
+      name: Xăng-ti-mét khối. Đề-xi-mét khối
+      weeks:
+      - 24
+      - 24
+      skills: *id063
+    - n: 64
+      name: Mét khối
+      weeks:
+      - 24
+      - 24
+      skills: *id063
+    - n: 65
+      name: Thể tích hình hộp chữ nhật, hình lập phương
+      weeks:
+      - 25
+      - 25
+      skills: *id062
+    - n: 66
+      name: Luyện tập
+      weeks:
+      - 25
+      - 25
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+    - n: 67
+      name: Luyện tập chung
+      weeks:
+      - 26
+      - 26
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+    - n: 68
+      name: Ôn tập về các đơn vị đo thời gian
+      weeks:
+      - 26
+      - 26
+      skills: &id064
+      - m5.time_units
+    - n: 69
+      name: Cộng số đo thời gian. Trừ số đo thời gian
+      weeks:
+      - 26
+      - 27
+      skills: *id064
+    - n: 70
+      name: Nhân số đo thời gian với một số. Chia số đo thời gian cho một số
+      weeks:
+      - 27
+      - 27
+      skills: *id064
+    - n: 71
+      name: Luyện tập
+      weeks:
+      - 27
+      - 27
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+    - n: 72
+      name: Vận tốc
+      weeks:
+      - 28
+      - 28
+      skills: &id065
+      - m5.motion
+    - n: 73
+      name: Luyện tập
+      weeks:
+      - 28
+      - 28
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+    - n: 74
+      name: Quãng đường, thời gian trong chuyển động đều
+      weeks:
+      - 28
+      - 28
+      skills: *id065
+    - n: 75
+      name: Luyện tập
+      weeks:
+      - 29
+      - 29
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+    - n: 76
+      name: Luyện tập chung
+      weeks:
+      - 29
+      - 29
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+    - n: 77
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 29
+      - 30
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+    - n: 78
+      name: Em vui học toán
+      weeks:
+      - 30
+      - 30
+      skills:
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+  - chapter: 4
+    name: Thống kê và xác suất. Ôn tập cuối năm
+    volume: 2
+    lessons:
+    - n: 79
+      name: Biểu đồ hình quạt tròn
+      weeks:
+      - 30
+      - 30
+      skills: &id066
+      - m5.pie_chart_freq
+    - n: 80
+      name: Một số cách biểu diễn số liệu thống kê
+      weeks:
+      - 31
+      - 31
+      skills: *id066
+    - n: 81
+      name: Mô tả số lần lặp lại của một kết quả có thể xảy ra trong một số trò chơi đơn giản
+      weeks:
+      - 31
+      - 31
+      skills: *id066
+    - n: 82
+      name: Ôn tập về số tự nhiên và các phép tính với số tự nhiên
+      weeks:
+      - 31
+      - 32
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq
+    - n: 83
+      name: Ôn tập về phân số và các phép tính với phân số
+      weeks:
+      - 32
+      - 32
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq
+    - n: 84
+      name: Ôn tập về số thập phân và các phép tính với số thập phân
+      weeks:
+      - 32
+      - 32
+      skills: *id053
+    - n: 85
+      name: Ôn tập về tỉ số, tỉ số phần trăm
+      weeks:
+      - 33
+      - 33
+      skills: *id058
+    - n: 86
+      name: Ôn tập về hình học
+      weeks:
+      - 33
+      - 33
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq
+    - n: 87
+      name: Ôn tập về đo lường
+      weeks:
+      - 33
+      - 34
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq
+    - n: 88
+      name: Ôn tập về một số yếu tố thống kê và xác suất
+      weeks:
+      - 34
+      - 34
+      skills: *id066
+    - n: 89
+      name: Em ôn lại những gì đã học
+      weeks:
+      - 34
+      - 34
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq
+    - n: 90
+      name: Em vui học toán
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq
+    - n: 91
+      name: Ôn tập chung
+      weeks:
+      - 35
+      - 35
+      skills:
+      - m4.numbers_large
+      - m4.add_sub_large
+      - m4.mul_div_multi_digit
+      - m5.ratio_scale
+      - m5.sum_diff_ratio
+      - m4.unitary
+      - m5.fraction_review
+      - m5.decimal_concept
+      - m5.area_units
+      - m5.decimal_add_sub
+      - m5.decimal_shift
+      - m5.decimal_mul_div
+      - m5.percent
+      - m5.area_triangle_trapezoid
+      - m5.circle
+      - m5.box_area_volume
+      - m5.volume_units
+      - m5.time_units
+      - m5.motion
+      - m5.pie_chart_freq

@@ -1,0 +1,599 @@
+# Toán 1–5, bộ sách Cánh diều (NXB Đại học Sư phạm), GDPT 2018.
+# Lesson names come from the SGK solution indexes (they mirror the book's mục lục).
+# Weeks come from teacher-made PPCT / KHDH plans (175 tiết = 35 tuần x 5 tiết, grade 1: 105 tiết = 35 x 3).
+# These plans are NOT official: schools adjust them, so weeks are guidance (±1 week).
+#
+# Grade 1
+#   names: https://loigiaihay.com/chu-de-2-phep-cong-phep-tru-trong-pham-vi-10-sgk-toan-lop-1-canh-dieu-e27955.html
+#          https://loigiaihay.com/toan-lop-1-trang-162-on-tap-cac-so-trong-pham-vi-100-sgk-canh-dieu-a132690.html (sidebar, Chủ đề 1–4)
+#          https://vietjack.com/toan-1-canh-dieu/index.jsp (Chủ đề 3–4 only)
+#   weeks: https://hoatieu.vn/bieu-mau/mau-phan-phoi-chuong-trinh-toan-lop-1-bo-sach-canh-dieu-202020 (3 tiết/tuần, every week listed)
+#   uncertain: Toán 1 Cánh diều appears to be ONE volume (pages run 7…168 continuously), so volume is 1
+#     for all chapters; vietjack labels Chủ đề 3–4 as "Tập 2" (probably meaning học kì 2).
+#     "Em vui học toán" lessons (ch 1–4) appear in the PPCT but not in the solution indexes (no exercises to solve).
+#     The PPCT puts 6 "Luyện tập" tiết in weeks 14–16 of ch 2; the book shows 3 Luyện tập pages (70, 72, 74).
+#     Ch 4 also ends with the end-of-year "Ôn tập" lessons (p.158–168); kept in ch 4.
+# Grade 2
+#   names: https://vietjack.com/toan-2-canh-dieu/index.jsp (with page numbers)
+#          https://loigiaihay.com/giai-on-tap-ve-phep-cong-phep-tru-khong-nho-trong-pham-vi-100-toan-2-canh-dieu-a88865.html (chapter names + ch 1, 3)
+#   weeks: https://hoatieu.vn/tai-lieu/phan-phoi-chuong-trinh-toan-lop-2-sach-canh-dieu-208875
+#   uncertain: the PPCT text I could read was condensed, so some weeks of "Luyện tập" / "(tiếp theo)" lessons are inferred (±1).
+#     Lessons are unnumbered in the book; n is our own order.
+# Grade 3
+#   names: https://loigiaihay.com/giai-toan-lop-3-tap-1-canh-dieu-e25446.html
+#          https://loigiaihay.com/giai-toan-lop-3-tap-2-canh-dieu-e25820.html
+#          https://vietjack.com/toan-3-cd/index.jsp
+#   weeks: https://hoatieu.vn/tai-lieu/ke-hoach-day-hoc-mon-toan-3-sach-canh-dieu-215419
+#   uncertain: lessons unnumbered in the book; n is our own order. "Vẽ trang trí hình tròn" only in vietjack + KHDH (not loigiaihay).
+#     Small wording differences between sources ("Hình tam giác, hình tứ giác" vs "Hình tam giác. Hình tứ giác";
+#     "Tính giá trị của biểu thức số" vs "Tính giá trị biểu thức số"; "Làm quen với chữ số La Mã" vs "Em làm quen với chữ số La Mã").
+#     KHDH merges "Luyện tập" + "Luyện tập (tiếp theo)" and the three "Chia cho số có một chữ số…" lessons, so their split is inferred.
+# Grade 4
+#   names: https://loigiaihay.com/giai-toan-lop-4-tap-1-canh-dieu-e31060.html
+#          https://loigiaihay.com/giai-toan-lop-4-tap-2-canh-dieu-e31645.html
+#          https://vietjack.com/toan-4-cd/index.jsp (Bài 25, 51, 72, 91 = Em vui học toán)
+#   weeks: https://hoatieu.vn/ke-hoach-day-hoc-toan-4-canh-dieu-221834 (lesson names + tiết, no bài numbers; matched by name)
+#   uncertain: Bài 77 "Trừ các phân số khác mẫu số" (vietjack, KHDH) vs "Trừ hai phân số khác mẫu số" (loigiaihay);
+#     Bài 93 "Ôn tập về phân số và các phép tính với phân số" (vietjack, KHDH) vs "Ôn tập về phân số" (loigiaihay).
+# Grade 5
+#   names: https://loigiaihay.com/giai-toan-lop-5-tap-1-canh-dieu-e35015.html
+#          https://loigiaihay.com/giai-toan-lop-5-tap-2-canh-dieu-e36249.html
+#          https://vietjack.com/toan-5-cd/index.jsp
+#   weeks: https://hoatieu.vn/tai-lieu/ke-hoach-day-hoc-toan-5-canh-dieu-225275 (bài numbers + tiết; weeks derived from tiết number)
+#   uncertain: Bài 79 "Biểu đồ hình quạt tròn" (vietjack, KHDH) vs "Biểu đồ hình quạt" (loigiaihay).
+series: cd
+name: Cánh diều
+grades:
+  1:
+    - chapter: 1
+      name: Các số đến 10
+      volume: 1
+      lessons:
+        - {n: 1, name: "Trên – Dưới. Phải – Trái. Trước – Sau. Ở giữa", weeks: [1, 1]}
+        - {n: 2, name: "Hình vuông – Hình tròn – Hình tam giác – Hình chữ nhật", weeks: [1, 1]}
+        - {n: 3, name: "Các số 1, 2, 3", weeks: [1, 1]}
+        - {n: 4, name: "Các số 4, 5, 6", weeks: [2, 2]}
+        - {n: 5, name: "Các số 7, 8, 9", weeks: [2, 2]}
+        - {n: 6, name: "Số 0", weeks: [2, 2]}
+        - {n: 7, name: "Số 10", weeks: [3, 3]}
+        - {n: 8, name: "Luyện tập", weeks: [3, 3]}
+        - {n: 9, name: "Nhiều hơn – Ít hơn – Bằng nhau", weeks: [3, 3]}
+        - {n: 10, name: "Lớn hơn, dấu >. Bé hơn, dấu <. Bằng nhau, dấu =", weeks: [4, 4]}
+        - {n: 11, name: "Luyện tập", weeks: [4, 5]}
+        - {n: 12, name: "Em ôn lại những gì đã học", weeks: [5, 5]}
+        - {n: 13, name: "Em vui học toán", weeks: [5, 5]}
+    - chapter: 2
+      name: Phép cộng, phép trừ trong phạm vi 10
+      volume: 1
+      lessons:
+        - {n: 14, name: "Làm quen với phép cộng – Dấu cộng", weeks: [6, 6]}
+        - {n: 15, name: "Làm quen với phép cộng – Dấu cộng (tiếp theo)", weeks: [6, 6]}
+        - {n: 16, name: "Phép cộng trong phạm vi 6", weeks: [6, 7]}
+        - {n: 17, name: "Phép cộng trong phạm vi 6 (tiếp theo)", weeks: [7, 7]}
+        - {n: 18, name: "Luyện tập", weeks: [8, 8]}
+        - {n: 19, name: "Phép cộng trong phạm vi 10", weeks: [8, 8]}
+        - {n: 20, name: "Luyện tập", weeks: [9, 9]}
+        - {n: 21, name: "Phép cộng trong phạm vi 10 (tiếp theo)", weeks: [9, 9]}
+        - {n: 22, name: "Luyện tập", weeks: [10, 10]}
+        - {n: 23, name: "Khối hộp chữ nhật – Khối lập phương", weeks: [10, 10]}
+        - {n: 24, name: "Làm quen với phép trừ – Dấu trừ", weeks: [10, 10]}
+        - {n: 25, name: "Phép trừ trong phạm vi 6", weeks: [11, 11]}
+        - {n: 26, name: "Luyện tập", weeks: [11, 11]}
+        - {n: 27, name: "Phép trừ trong phạm vi 6 (tiếp theo)", weeks: [12, 12]}
+        - {n: 28, name: "Luyện tập", weeks: [12, 12]}
+        - {n: 29, name: "Phép trừ trong phạm vi 10", weeks: [13, 13]}
+        - {n: 30, name: "Luyện tập", weeks: [13, 13]}
+        - {n: 31, name: "Phép trừ trong phạm vi 10 (tiếp theo)", weeks: [14, 14]}
+        - {n: 32, name: "Luyện tập", weeks: [14, 15]}
+        - {n: 33, name: "Luyện tập", weeks: [15, 15]}
+        - {n: 34, name: "Luyện tập", weeks: [16, 16]}
+        - {n: 35, name: "Luyện tập chung", weeks: [16, 17]}
+        - {n: 36, name: "Em ôn lại những gì đã học", weeks: [17, 17]}
+        - {n: 37, name: "Em vui học toán", weeks: [18, 18]}
+        - {n: 38, name: "Ôn tập", weeks: [18, 18]}
+    - chapter: 3
+      name: Các số trong phạm vi 100
+      volume: 1
+      lessons:
+        - {n: 39, name: "Các số 11, 12, 13, 14, 15, 16", weeks: [19, 19]}
+        - {n: 40, name: "Các số 17, 18, 19, 20", weeks: [19, 20]}
+        - {n: 41, name: "Luyện tập", weeks: [20, 20]}
+        - {n: 42, name: "Các số 10, 20, 30, 40, 50, 60, 70, 80, 90", weeks: [20, 20]}
+        - {n: 43, name: "Các số có hai chữ số (từ 21 đến 40)", weeks: [21, 21]}
+        - {n: 44, name: "Các số có hai chữ số (từ 41 đến 70)", weeks: [21, 21]}
+        - {n: 45, name: "Các số có hai chữ số (từ 71 đến 99)", weeks: [21, 21]}
+        - {n: 46, name: "Các số đến 100", weeks: [22, 22]}
+        - {n: 47, name: "Chục và đơn vị", weeks: [22, 22]}
+        - {n: 48, name: "Luyện tập", weeks: [23, 23]}
+        - {n: 49, name: "So sánh các số trong phạm vi 100", weeks: [23, 23]}
+        - {n: 50, name: "Luyện tập", weeks: [23, 23]}
+        - {n: 51, name: "Dài hơn – Ngắn hơn", weeks: [24, 24]}
+        - {n: 52, name: "Đo độ dài", weeks: [24, 24]}
+        - {n: 53, name: "Xăng-ti-mét", weeks: [24, 24]}
+        - {n: 54, name: "Em ôn lại những gì đã học", weeks: [25, 25]}
+        - {n: 55, name: "Em vui học toán", weeks: [25, 25]}
+    - chapter: 4
+      name: Phép cộng, phép trừ trong phạm vi 100
+      volume: 1
+      lessons:
+        - {n: 56, name: "Phép cộng dạng 14 + 3", weeks: [26, 26]}
+        - {n: 57, name: "Phép trừ dạng 17 – 2", weeks: [26, 27]}
+        - {n: 58, name: "Luyện tập", weeks: [27, 27]}
+        - {n: 59, name: "Cộng, trừ các số tròn chục", weeks: [27, 27]}
+        - {n: 60, name: "Phép cộng dạng 25 + 14", weeks: [28, 28]}
+        - {n: 61, name: "Phép cộng dạng 25 + 4, 25 + 40", weeks: [28, 29]}
+        - {n: 62, name: "Luyện tập", weeks: [29, 29]}
+        - {n: 63, name: "Phép trừ dạng 39 – 15", weeks: [29, 30]}
+        - {n: 64, name: "Phép trừ dạng 27 – 4, 63 – 40", weeks: [30, 30]}
+        - {n: 65, name: "Luyện tập", weeks: [31, 31]}
+        - {n: 66, name: "Luyện tập chung", weeks: [31, 31]}
+        - {n: 67, name: "Các ngày trong tuần lễ", weeks: [31, 31]}
+        - {n: 68, name: "Đồng hồ – Thời gian", weeks: [32, 32]}
+        - {n: 69, name: "Em ôn lại những gì đã học", weeks: [32, 33]}
+        - {n: 70, name: "Em vui học toán", weeks: [33, 33]}
+        - {n: 71, name: "Ôn tập các số trong phạm vi 10", weeks: [33, 33]}
+        - {n: 72, name: "Ôn tập phép cộng, phép trừ trong phạm vi 10", weeks: [34, 34]}
+        - {n: 73, name: "Ôn tập các số trong phạm vi 100", weeks: [34, 34]}
+        - {n: 74, name: "Ôn tập phép cộng, phép trừ trong phạm vi 100", weeks: [34, 34]}
+        - {n: 75, name: "Ôn tập về thời gian", weeks: [35, 35]}
+        - {n: 76, name: "Ôn tập", weeks: [35, 35]}
+  2:
+    - chapter: 1
+      name: Ôn tập lớp 1. Phép cộng, phép trừ (có nhớ) trong phạm vi 20
+      volume: 1
+      lessons:
+        - {n: 1, name: "Ôn tập các số đến 100", weeks: [1, 1]}
+        - {n: 2, name: "Ôn tập về phép cộng, phép trừ (không nhớ) trong phạm vi 100", weeks: [1, 1]}
+        - {n: 3, name: "Tia số. Số liền trước – Số liền sau", weeks: [1, 2]}
+        - {n: 4, name: "Đề-xi-mét", weeks: [2, 2]}
+        - {n: 5, name: "Số hạng – Tổng", weeks: [2, 2]}
+        - {n: 6, name: "Số bị trừ – Số trừ – Hiệu", weeks: [2, 2]}
+        - {n: 7, name: "Luyện tập chung", weeks: [3, 3]}
+        - {n: 8, name: "Luyện tập phép cộng (không nhớ) trong phạm vi 20", weeks: [3, 3]}
+        - {n: 9, name: "Phép cộng (có nhớ) trong phạm vi 20", weeks: [3, 3]}
+        - {n: 10, name: "Phép cộng (có nhớ) trong phạm vi 20 (tiếp theo)", weeks: [3, 3]}
+        - {n: 11, name: "Luyện tập", weeks: [4, 4]}
+        - {n: 12, name: "Bảng cộng (có nhớ) trong phạm vi 20", weeks: [4, 4]}
+        - {n: 13, name: "Luyện tập", weeks: [4, 4]}
+        - {n: 14, name: "Luyện tập chung", weeks: [5, 5]}
+        - {n: 15, name: "Luyện tập phép trừ (không nhớ) trong phạm vi 20", weeks: [5, 5]}
+        - {n: 16, name: "Phép trừ (có nhớ) trong phạm vi 20", weeks: [5, 5]}
+        - {n: 17, name: "Phép trừ (có nhớ) trong phạm vi 20 (tiếp theo)", weeks: [5, 5]}
+        - {n: 18, name: "Luyện tập", weeks: [6, 6]}
+        - {n: 19, name: "Bảng trừ (có nhớ) trong phạm vi 20", weeks: [6, 6]}
+        - {n: 20, name: "Luyện tập", weeks: [6, 6]}
+        - {n: 21, name: "Luyện tập chung", weeks: [7, 7]}
+        - {n: 22, name: "Bài toán liên quan đến phép cộng, phép trừ", weeks: [7, 7]}
+        - {n: 23, name: "Luyện tập", weeks: [7, 7]}
+        - {n: 24, name: "Bài toán liên quan đến phép cộng, phép trừ (tiếp theo)", weeks: [8, 8]}
+        - {n: 25, name: "Luyện tập", weeks: [8, 8]}
+        - {n: 26, name: "Luyện tập chung", weeks: [8, 8]}
+        - {n: 27, name: "Em ôn lại những gì đã học", weeks: [9, 9]}
+        - {n: 28, name: "Em vui học toán", weeks: [9, 9]}
+    - chapter: 2
+      name: Phép cộng, phép trừ (có nhớ) trong phạm vi 100
+      volume: 1
+      lessons:
+        - {n: 29, name: "Phép cộng (có nhớ) trong phạm vi 100", weeks: [10, 10]}
+        - {n: 30, name: "Phép cộng (có nhớ) trong phạm vi 100 (tiếp theo)", weeks: [10, 10]}
+        - {n: 31, name: "Luyện tập", weeks: [10, 10]}
+        - {n: 32, name: "Luyện tập (tiếp theo)", weeks: [11, 11]}
+        - {n: 33, name: "Phép trừ (có nhớ) trong phạm vi 100", weeks: [11, 11]}
+        - {n: 34, name: "Phép trừ (có nhớ) trong phạm vi 100 (tiếp theo)", weeks: [12, 12]}
+        - {n: 35, name: "Luyện tập", weeks: [12, 12]}
+        - {n: 36, name: "Luyện tập (tiếp theo)", weeks: [12, 13]}
+        - {n: 37, name: "Luyện tập chung", weeks: [13, 13]}
+        - {n: 38, name: "Ki-lô-gam", weeks: [13, 13]}
+        - {n: 39, name: "Lít", weeks: [14, 14]}
+        - {n: 40, name: "Luyện tập chung", weeks: [14, 14]}
+        - {n: 41, name: "Hình tứ giác", weeks: [14, 14]}
+        - {n: 42, name: "Điểm – Đoạn thẳng", weeks: [15, 15]}
+        - {n: 43, name: "Đường thẳng – Đường cong – Đường gấp khúc", weeks: [15, 15]}
+        - {n: 44, name: "Độ dài đoạn thẳng – Độ dài đường gấp khúc", weeks: [15, 15]}
+        - {n: 45, name: "Thực hành lắp ghép, xếp hình phẳng", weeks: [16, 16]}
+        - {n: 46, name: "Luyện tập chung", weeks: [16, 16]}
+        - {n: 47, name: "Ôn tập về phép cộng, phép trừ trong phạm vi 20", weeks: [16, 17]}
+        - {n: 48, name: "Ôn tập về phép cộng, phép trừ trong phạm vi 100", weeks: [17, 17]}
+        - {n: 49, name: "Ôn tập về hình học và đo lường", weeks: [17, 17]}
+        - {n: 50, name: "Ôn tập", weeks: [18, 18]}
+        - {n: 51, name: "Em vui học toán", weeks: [18, 18]}
+    - chapter: 3
+      name: Phép nhân, phép chia
+      volume: 2
+      lessons:
+        - {n: 52, name: "Làm quen với phép nhân – Dấu nhân", weeks: [19, 19]}
+        - {n: 53, name: "Phép nhân", weeks: [19, 19]}
+        - {n: 54, name: "Thừa số – Tích", weeks: [19, 19]}
+        - {n: 55, name: "Bảng nhân 2", weeks: [19, 20]}
+        - {n: 56, name: "Bảng nhân 5", weeks: [20, 20]}
+        - {n: 57, name: "Làm quen với phép chia – Dấu chia", weeks: [20, 20]}
+        - {n: 58, name: "Phép chia", weeks: [20, 20]}
+        - {n: 59, name: "Phép chia (tiếp theo)", weeks: [21, 21]}
+        - {n: 60, name: "Bảng chia 2", weeks: [21, 21]}
+        - {n: 61, name: "Bảng chia 5", weeks: [21, 22]}
+        - {n: 62, name: "Số bị chia – Số chia – Thương", weeks: [22, 22]}
+        - {n: 63, name: "Luyện tập", weeks: [22, 22]}
+        - {n: 64, name: "Luyện tập chung", weeks: [22, 22]}
+        - {n: 65, name: "Khối trụ – Khối cầu", weeks: [23, 23]}
+        - {n: 66, name: "Thực hành lắp ghép, xếp hình khối", weeks: [23, 23]}
+        - {n: 67, name: "Ngày – Giờ", weeks: [23, 23]}
+        - {n: 68, name: "Giờ – Phút", weeks: [24, 24]}
+        - {n: 69, name: "Ngày – Tháng", weeks: [24, 24]}
+        - {n: 70, name: "Luyện tập chung", weeks: [24, 25]}
+        - {n: 71, name: "Em ôn lại những gì đã học", weeks: [25, 25]}
+        - {n: 72, name: "Em vui học toán", weeks: [25, 25]}
+    - chapter: 4
+      name: Các số trong phạm vi 1000. Phép cộng, phép trừ trong phạm vi 1000
+      volume: 2
+      lessons:
+        - {n: 73, name: "Các số trong phạm vi 1000", weeks: [26, 26]}
+        - {n: 74, name: "Các số có ba chữ số", weeks: [26, 26]}
+        - {n: 75, name: "Các số có ba chữ số (tiếp theo)", weeks: [26, 26]}
+        - {n: 76, name: "So sánh các số có ba chữ số", weeks: [27, 27]}
+        - {n: 77, name: "Luyện tập", weeks: [27, 27]}
+        - {n: 78, name: "Luyện tập chung", weeks: [27, 28]}
+        - {n: 79, name: "Phép cộng (không nhớ) trong phạm vi 1000", weeks: [28, 28]}
+        - {n: 80, name: "Phép trừ (không nhớ) trong phạm vi 1000", weeks: [28, 29]}
+        - {n: 81, name: "Luyện tập", weeks: [29, 29]}
+        - {n: 82, name: "Mét", weeks: [29, 29]}
+        - {n: 83, name: "Ki-lô-mét", weeks: [30, 30]}
+        - {n: 84, name: "Phép cộng (có nhớ) trong phạm vi 1000", weeks: [30, 30]}
+        - {n: 85, name: "Luyện tập", weeks: [30, 30]}
+        - {n: 86, name: "Phép trừ (có nhớ) trong phạm vi 1000", weeks: [31, 31]}
+        - {n: 87, name: "Luyện tập", weeks: [31, 31]}
+        - {n: 88, name: "Luyện tập chung", weeks: [31, 31]}
+        - {n: 89, name: "Luyện tập chung", weeks: [32, 32]}
+        - {n: 90, name: "Thu thập – Kiểm đếm", weeks: [32, 32]}
+        - {n: 91, name: "Biểu đồ tranh", weeks: [32, 32]}
+        - {n: 92, name: "Chắc chắn – Có thể – Không thể", weeks: [33, 33]}
+        - {n: 93, name: "Em ôn lại những gì đã học", weeks: [33, 33]}
+        - {n: 94, name: "Em vui học toán", weeks: [33, 33]}
+        - {n: 95, name: "Ôn tập về số và phép tính trong phạm vi 1000", weeks: [34, 34]}
+        - {n: 96, name: "Ôn tập về số và phép tính trong phạm vi 1000 (tiếp theo)", weeks: [34, 34]}
+        - {n: 97, name: "Ôn tập về hình học và đo lường", weeks: [34, 35]}
+        - {n: 98, name: "Ôn tập về một số yếu tố thống kê và xác suất", weeks: [35, 35]}
+        - {n: 99, name: "Ôn tập chung", weeks: [35, 35]}
+  3:
+    - chapter: 1
+      name: Bảng nhân, bảng chia
+      volume: 1
+      lessons:
+        - {n: 1, name: "Ôn tập về các số trong phạm vi 1000", weeks: [1, 1]}
+        - {n: 2, name: "Ôn tập về phép cộng, phép trừ trong phạm vi 1000", weeks: [1, 1]}
+        - {n: 3, name: "Ôn tập về hình học và đo lường", weeks: [1, 1]}
+        - {n: 4, name: "Mi-li-mét", weeks: [2, 2]}
+        - {n: 5, name: "Ôn tập về phép nhân, bảng nhân 2, bảng nhân 5", weeks: [2, 2]}
+        - {n: 6, name: "Bảng nhân 3", weeks: [2, 2]}
+        - {n: 7, name: "Bảng nhân 4", weeks: [3, 3]}
+        - {n: 8, name: "Bảng nhân 6", weeks: [3, 3]}
+        - {n: 9, name: "Gấp một số lên một số lần", weeks: [3, 3]}
+        - {n: 10, name: "Bảng nhân 7", weeks: [4, 4]}
+        - {n: 11, name: "Bảng nhân 8", weeks: [4, 4]}
+        - {n: 12, name: "Bảng nhân 9", weeks: [4, 5]}
+        - {n: 13, name: "Luyện tập", weeks: [5, 5]}
+        - {n: 14, name: "Luyện tập (tiếp theo)", weeks: [5, 5]}
+        - {n: 15, name: "Gam", weeks: [5, 5]}
+        - {n: 16, name: "Ôn tập về phép chia, bảng chia 2, bảng chia 5", weeks: [6, 6]}
+        - {n: 17, name: "Bảng chia 3", weeks: [6, 6]}
+        - {n: 18, name: "Bảng chia 4", weeks: [6, 6]}
+        - {n: 19, name: "Bảng chia 6", weeks: [7, 7]}
+        - {n: 20, name: "Giảm một số đi một số lần", weeks: [7, 7]}
+        - {n: 21, name: "Bảng chia 7", weeks: [7, 7]}
+        - {n: 22, name: "Bảng chia 8", weeks: [8, 8]}
+        - {n: 23, name: "Bảng chia 9", weeks: [8, 8]}
+        - {n: 24, name: "Luyện tập", weeks: [8, 8]}
+        - {n: 25, name: "Luyện tập (tiếp theo)", weeks: [9, 9]}
+        - {n: 26, name: "Một phần hai. Một phần tư", weeks: [9, 9]}
+        - {n: 27, name: "Một phần ba. Một phần năm. Một phần sáu", weeks: [9, 9]}
+        - {n: 28, name: "Một phần bảy. Một phần tám. Một phần chín", weeks: [9, 9]}
+        - {n: 29, name: "Em ôn lại những gì đã học", weeks: [9, 10]}
+        - {n: 30, name: "Em vui học toán", weeks: [10, 10]}
+    - chapter: 2
+      name: Nhân, chia các số trong phạm vi 1 000
+      volume: 1
+      lessons:
+        - {n: 31, name: "Nhân số tròn chục với số có một chữ số", weeks: [10, 10]}
+        - {n: 32, name: "Nhân với số có một chữ số (không nhớ)", weeks: [10, 10]}
+        - {n: 33, name: "Luyện tập", weeks: [11, 11]}
+        - {n: 34, name: "Phép chia hết. Phép chia có dư", weeks: [11, 11]}
+        - {n: 35, name: "Chia số tròn chục, tròn trăm cho số có một chữ số", weeks: [11, 11]}
+        - {n: 36, name: "Chia cho số có một chữ số", weeks: [11, 11]}
+        - {n: 37, name: "Luyện tập", weeks: [12, 12]}
+        - {n: 38, name: "Luyện tập chung", weeks: [12, 12]}
+        - {n: 39, name: "So sánh số lớn gấp mấy lần số bé", weeks: [12, 12]}
+        - {n: 40, name: "Giải bài toán có đến hai bước tính", weeks: [12, 13]}
+        - {n: 41, name: "Làm quen với biểu thức số", weeks: [13, 13]}
+        - {n: 42, name: "Tính giá trị của biểu thức số", weeks: [13, 13]}
+        - {n: 43, name: "Tính giá trị của biểu thức số (tiếp theo)", weeks: [13, 13]}
+        - {n: 44, name: "Tính giá trị của biểu thức số (tiếp theo)", weeks: [13, 13]}
+        - {n: 45, name: "Luyện tập chung", weeks: [14, 14]}
+        - {n: 46, name: "Mi-li-lít", weeks: [14, 14]}
+        - {n: 47, name: "Nhiệt độ", weeks: [14, 14]}
+        - {n: 48, name: "Góc vuông, góc không vuông", weeks: [15, 15]}
+        - {n: 49, name: "Hình tam giác, hình tứ giác", weeks: [15, 15]}
+        - {n: 50, name: "Chu vi hình tam giác, chu vi hình tứ giác", weeks: [15, 15]}
+        - {n: 51, name: "Hình chữ nhật", weeks: [16, 16]}
+        - {n: 52, name: "Hình vuông", weeks: [16, 16]}
+        - {n: 53, name: "Chu vi hình chữ nhật, chu vi hình vuông", weeks: [16, 16]}
+        - {n: 54, name: "Em ôn lại những gì đã học", weeks: [16, 17]}
+        - {n: 55, name: "Em vui học toán", weeks: [17, 17]}
+        - {n: 56, name: "Ôn tập về phép nhân, phép chia trong phạm vi 1 000", weeks: [17, 17]}
+        - {n: 57, name: "Ôn tập về hình học và đo lường", weeks: [18, 18]}
+        - {n: 58, name: "Ôn tập chung", weeks: [18, 18]}
+    - chapter: 3
+      name: Các số trong phạm vi 100 000
+      volume: 2
+      lessons:
+        - {n: 59, name: "Các số trong phạm vi 10 000", weeks: [19, 19]}
+        - {n: 60, name: "Các số trong phạm vi 10 000 (tiếp theo)", weeks: [19, 19]}
+        - {n: 61, name: "Làm quen với chữ số La Mã", weeks: [19, 19]}
+        - {n: 62, name: "Các số trong phạm vi 100 000", weeks: [20, 20]}
+        - {n: 63, name: "Các số trong phạm vi 100 000 (tiếp theo)", weeks: [20, 20]}
+        - {n: 64, name: "So sánh các số trong phạm vi 100 000", weeks: [20, 21]}
+        - {n: 65, name: "Luyện tập", weeks: [21, 21]}
+        - {n: 66, name: "Điểm ở giữa. Trung điểm của đoạn thẳng", weeks: [21, 21]}
+        - {n: 67, name: "Hình tròn. Tâm, đường kính, bán kính", weeks: [21, 21]}
+        - {n: 68, name: "Vẽ trang trí hình tròn", weeks: [21, 21]}
+        - {n: 69, name: "Làm tròn số đến hàng chục, hàng trăm", weeks: [22, 22]}
+        - {n: 70, name: "Làm tròn số đến hàng nghìn, hàng chục nghìn", weeks: [22, 22]}
+        - {n: 71, name: "Luyện tập chung", weeks: [22, 22]}
+        - {n: 72, name: "Khối hộp chữ nhật. Khối lập phương", weeks: [23, 23]}
+        - {n: 73, name: "Thực hành xem đồng hồ", weeks: [23, 23]}
+        - {n: 74, name: "Thực hành xem đồng hồ (tiếp theo)", weeks: [23, 23]}
+        - {n: 75, name: "Tháng – Năm", weeks: [24, 24]}
+        - {n: 76, name: "Em ôn lại những gì đã học", weeks: [24, 24]}
+        - {n: 77, name: "Em vui học toán", weeks: [24, 25]}
+    - chapter: 4
+      name: Cộng, trừ, nhân, chia trong phạm vi 100 000
+      volume: 2
+      lessons:
+        - {n: 78, name: "Phép cộng trong phạm vi 100 000", weeks: [25, 25]}
+        - {n: 79, name: "Phép trừ trong phạm vi 100 000", weeks: [25, 25]}
+        - {n: 80, name: "Tiền Việt Nam", weeks: [26, 26]}
+        - {n: 81, name: "Nhân với số có một chữ số (không nhớ)", weeks: [26, 26]}
+        - {n: 82, name: "Nhân với số có một chữ số (có nhớ)", weeks: [26, 26]}
+        - {n: 83, name: "Luyện tập", weeks: [26, 27]}
+        - {n: 84, name: "Chia cho số có một chữ số trong phạm vi 100 000", weeks: [27, 27]}
+        - {n: 85, name: "Chia cho số có một chữ số trong phạm vi 100 000 (tiếp theo)", weeks: [27, 27]}
+        - {n: 86, name: "Luyện tập", weeks: [27, 28]}
+        - {n: 87, name: "Chia cho số có một chữ số trong phạm vi 100 000 (tiếp theo)", weeks: [28, 28]}
+        - {n: 88, name: "Luyện tập", weeks: [28, 28]}
+        - {n: 89, name: "Luyện tập chung", weeks: [29, 29]}
+        - {n: 90, name: "Tìm thành phần chưa biết của phép tính", weeks: [29, 29]}
+        - {n: 91, name: "Tìm thành phần chưa biết của phép tính (tiếp theo)", weeks: [29, 30]}
+        - {n: 92, name: "Luyện tập chung", weeks: [30, 30]}
+        - {n: 93, name: "Diện tích một hình", weeks: [30, 30]}
+        - {n: 94, name: "Đơn vị đo diện tích. Xăng-ti-mét vuông", weeks: [30, 31]}
+        - {n: 95, name: "Diện tích hình chữ nhật, diện tích hình vuông", weeks: [31, 31]}
+        - {n: 96, name: "Luyện tập chung", weeks: [31, 31]}
+        - {n: 97, name: "Thu thập, phân loại, ghi chép số liệu thống kê", weeks: [32, 32]}
+        - {n: 98, name: "Bảng số liệu thống kê", weeks: [32, 32]}
+        - {n: 99, name: "Khả năng xảy ra của một sự kiện", weeks: [32, 32]}
+        - {n: 100, name: "Em ôn lại những gì đã học", weeks: [33, 33]}
+        - {n: 101, name: "Em vui học toán", weeks: [33, 33]}
+        - {n: 102, name: "Ôn tập về số và phép tính trong phạm vi 100 000", weeks: [33, 34]}
+        - {n: 103, name: "Ôn tập về số và phép tính trong phạm vi 100 000 (tiếp theo)", weeks: [34, 34]}
+        - {n: 104, name: "Ôn tập về hình học và đo lường", weeks: [34, 34]}
+        - {n: 105, name: "Ôn tập về một số yếu tố thống kê và xác suất", weeks: [35, 35]}
+        - {n: 106, name: "Ôn tập chung", weeks: [35, 35]}
+  4:
+    - chapter: 1
+      name: Số tự nhiên
+      volume: 1
+      lessons:
+        - {n: 1, name: "Ôn tập về số và phép tính trong phạm vi 100 000", weeks: [1, 1]}
+        - {n: 2, name: "Ôn tập về hình học và đo lường", weeks: [1, 1]}
+        - {n: 3, name: "Ôn tập về một số yếu tố thống kê và xác suất", weeks: [1, 1]}
+        - {n: 4, name: "Các số trong phạm vi 1 000 000", weeks: [2, 2]}
+        - {n: 5, name: "Các số trong phạm vi 1 000 000 (tiếp theo)", weeks: [2, 2]}
+        - {n: 6, name: "Các số có nhiều chữ số", weeks: [2, 2]}
+        - {n: 7, name: "Các số có nhiều chữ số (tiếp theo)", weeks: [2, 3]}
+        - {n: 8, name: "Luyện tập", weeks: [3, 3]}
+        - {n: 9, name: "So sánh các số có nhiều chữ số", weeks: [3, 3]}
+        - {n: 10, name: "Làm tròn số đến hàng trăm nghìn", weeks: [3, 4]}
+        - {n: 11, name: "Luyện tập", weeks: [4, 4]}
+        - {n: 12, name: "Số tự nhiên. Dãy số tự nhiên", weeks: [4, 4]}
+        - {n: 13, name: "Viết số tự nhiên trong hệ thập phân", weeks: [4, 4]}
+        - {n: 14, name: "Yến, tạ, tấn", weeks: [5, 5]}
+        - {n: 15, name: "Giây", weeks: [5, 5]}
+        - {n: 16, name: "Thế kỉ", weeks: [5, 5]}
+        - {n: 17, name: "Bài toán liên quan đến rút về đơn vị", weeks: [5, 6]}
+        - {n: 18, name: "Luyện tập", weeks: [6, 6]}
+        - {n: 19, name: "Góc nhọn, góc tù, góc bẹt", weeks: [6, 6]}
+        - {n: 20, name: "Đơn vị đo góc. Độ", weeks: [6, 6]}
+        - {n: 21, name: "Hai đường thẳng vuông góc. Vẽ hai đường thẳng vuông góc", weeks: [7, 7]}
+        - {n: 22, name: "Hai đường thẳng song song. Vẽ hai đường thẳng song song", weeks: [7, 7]}
+        - {n: 23, name: "Luyện tập chung", weeks: [7, 8]}
+        - {n: 24, name: "Em ôn lại những gì đã học", weeks: [8, 8]}
+        - {n: 25, name: "Em vui học toán", weeks: [8, 8]}
+    - chapter: 2
+      name: Các phép tính với số tự nhiên
+      volume: 1
+      lessons:
+        - {n: 26, name: "Phép cộng, phép trừ", weeks: [9, 9]}
+        - {n: 27, name: "Các tính chất của phép cộng", weeks: [9, 9]}
+        - {n: 28, name: "Tìm số trung bình cộng", weeks: [9, 10]}
+        - {n: 29, name: "Tìm hai số khi biết tổng và hiệu của hai số đó", weeks: [10, 10]}
+        - {n: 30, name: "Luyện tập chung", weeks: [10, 10]}
+        - {n: 31, name: "Nhân với số có một chữ số", weeks: [11, 11]}
+        - {n: 32, name: "Nhân với số có hai chữ số", weeks: [11, 11]}
+        - {n: 33, name: "Luyện tập", weeks: [11, 12]}
+        - {n: 34, name: "Các tính chất của phép nhân", weeks: [12, 12]}
+        - {n: 35, name: "Luyện tập", weeks: [12, 12]}
+        - {n: 36, name: "Nhân với 10, 100, 1 000, ...", weeks: [12, 12]}
+        - {n: 37, name: "Luyện tập chung", weeks: [12, 13]}
+        - {n: 38, name: "Chia cho số có một chữ số", weeks: [13, 13]}
+        - {n: 39, name: "Chia cho 10, 100, 1 000, ...", weeks: [13, 13]}
+        - {n: 40, name: "Chia cho số có hai chữ số", weeks: [13, 14]}
+        - {n: 41, name: "Luyện tập", weeks: [14, 14]}
+        - {n: 42, name: "Chia cho số có hai chữ số (tiếp theo)", weeks: [14, 14]}
+        - {n: 43, name: "Luyện tập", weeks: [15, 15]}
+        - {n: 44, name: "Thương có chữ số 0", weeks: [15, 15]}
+        - {n: 45, name: "Luyện tập", weeks: [15, 16]}
+        - {n: 46, name: "Luyện tập chung", weeks: [16, 16]}
+        - {n: 47, name: "Ước lượng tính", weeks: [16, 16]}
+        - {n: 48, name: "Luyện tập", weeks: [17, 17]}
+        - {n: 49, name: "Biểu thức có chứa chữ", weeks: [17, 17]}
+        - {n: 50, name: "Em ôn lại những gì đã học", weeks: [17, 17]}
+        - {n: 51, name: "Em vui học toán", weeks: [18, 18]}
+        - {n: 52, name: "Ôn tập chung", weeks: [18, 18]}
+    - chapter: 3
+      name: Phân số
+      volume: 2
+      lessons:
+        - {n: 53, name: "Khái niệm phân số", weeks: [19, 19]}
+        - {n: 54, name: "Khái niệm phân số (tiếp theo)", weeks: [19, 19]}
+        - {n: 55, name: "Phân số và phép chia số tự nhiên", weeks: [19, 19]}
+        - {n: 56, name: "Luyện tập", weeks: [20, 20]}
+        - {n: 57, name: "Phân số bằng nhau", weeks: [20, 20]}
+        - {n: 58, name: "Tính chất cơ bản của phân số", weeks: [20, 20]}
+        - {n: 59, name: "Rút gọn phân số", weeks: [21, 21]}
+        - {n: 60, name: "Quy đồng mẫu số các phân số", weeks: [21, 21]}
+        - {n: 61, name: "So sánh hai phân số cùng mẫu số", weeks: [21, 22]}
+        - {n: 62, name: "So sánh hai phân số khác mẫu số", weeks: [22, 22]}
+        - {n: 63, name: "Luyện tập", weeks: [22, 22]}
+        - {n: 64, name: "Luyện tập chung", weeks: [23, 23]}
+        - {n: 65, name: "Hình bình hành", weeks: [23, 23]}
+        - {n: 66, name: "Hình thoi", weeks: [23, 23]}
+        - {n: 67, name: "Mét vuông", weeks: [23, 24]}
+        - {n: 68, name: "Đề-xi-mét vuông", weeks: [24, 24]}
+        - {n: 69, name: "Mi-li-mét vuông", weeks: [24, 24]}
+        - {n: 70, name: "Luyện tập chung", weeks: [25, 25]}
+        - {n: 71, name: "Em ôn lại những gì đã học", weeks: [25, 25]}
+        - {n: 72, name: "Em vui học toán", weeks: [25, 26]}
+    - chapter: 4
+      name: Các phép tính với phân số
+      volume: 2
+      lessons:
+        - {n: 73, name: "Cộng các phân số cùng mẫu số", weeks: [26, 26]}
+        - {n: 74, name: "Trừ các phân số cùng mẫu số", weeks: [26, 26]}
+        - {n: 75, name: "Luyện tập", weeks: [27, 27]}
+        - {n: 76, name: "Cộng các phân số khác mẫu số", weeks: [27, 27]}
+        - {n: 77, name: "Trừ các phân số khác mẫu số", weeks: [28, 28]}
+        - {n: 78, name: "Luyện tập", weeks: [28, 28]}
+        - {n: 79, name: "Luyện tập chung", weeks: [28, 29]}
+        - {n: 80, name: "Phép nhân phân số", weeks: [29, 29]}
+        - {n: 81, name: "Luyện tập", weeks: [29, 29]}
+        - {n: 82, name: "Tìm phân số của một số", weeks: [30, 30]}
+        - {n: 83, name: "Luyện tập", weeks: [30, 30]}
+        - {n: 84, name: "Phép chia phân số", weeks: [30, 31]}
+        - {n: 85, name: "Luyện tập", weeks: [31, 31]}
+        - {n: 86, name: "Luyện tập chung", weeks: [31, 31]}
+        - {n: 87, name: "Dãy số liệu thống kê", weeks: [32, 32]}
+        - {n: 88, name: "Biểu đồ cột", weeks: [32, 32]}
+        - {n: 89, name: "Kiểm đếm số lần xuất hiện của một sự kiện", weeks: [32, 32]}
+        - {n: 90, name: "Em ôn lại những gì đã học", weeks: [33, 33]}
+        - {n: 91, name: "Em vui học toán", weeks: [33, 33]}
+        - {n: 92, name: "Ôn tập về số tự nhiên và các phép tính với số tự nhiên", weeks: [33, 34]}
+        - {n: 93, name: "Ôn tập về phân số và các phép tính với phân số", weeks: [34, 34]}
+        - {n: 94, name: "Ôn tập về hình học và đo lường", weeks: [34, 34]}
+        - {n: 95, name: "Ôn tập về một số yếu tố thống kê và xác suất", weeks: [35, 35]}
+        - {n: 96, name: "Ôn tập chung", weeks: [35, 35]}
+  5:
+    - chapter: 1
+      name: Ôn tập và bổ sung về số tự nhiên, phân số. Số thập phân
+      volume: 1
+      lessons:
+        - {n: 1, name: "Ôn tập về số tự nhiên", weeks: [1, 1]}
+        - {n: 2, name: "Ôn tập về các phép tính với số tự nhiên", weeks: [1, 1]}
+        - {n: 3, name: "Ôn tập về giải toán", weeks: [1, 2]}
+        - {n: 4, name: "Ôn tập và bổ sung về phân số", weeks: [2, 2]}
+        - {n: 5, name: "Ôn tập và bổ sung về các phép tính với phân số", weeks: [2, 2]}
+        - {n: 6, name: "Giới thiệu về tỉ số", weeks: [3, 3]}
+        - {n: 7, name: "Tìm hai số khi biết tổng và tỉ số của hai số đó", weeks: [3, 3]}
+        - {n: 8, name: "Tìm hai số khi biết hiệu và tỉ số của hai số đó", weeks: [3, 4]}
+        - {n: 9, name: "Bài toán liên quan đến quan hệ phụ thuộc", weeks: [4, 4]}
+        - {n: 10, name: "Luyện tập", weeks: [4, 4]}
+        - {n: 11, name: "Hỗn số", weeks: [5, 5]}
+        - {n: 12, name: "Phân số thập phân", weeks: [5, 5]}
+        - {n: 13, name: "Số thập phân", weeks: [5, 5]}
+        - {n: 14, name: "Số thập phân (tiếp theo)", weeks: [5, 5]}
+        - {n: 15, name: "Số thập phân (tiếp theo)", weeks: [5, 5]}
+        - {n: 16, name: "Số thập phân (tiếp theo)", weeks: [6, 6]}
+        - {n: 17, name: "Số thập phân bằng nhau", weeks: [6, 6]}
+        - {n: 18, name: "So sánh các số thập phân", weeks: [6, 6]}
+        - {n: 19, name: "Làm tròn số thập phân", weeks: [7, 7]}
+        - {n: 20, name: "Ôn tập về các đơn vị đo diện tích đã học", weeks: [7, 7]}
+        - {n: 21, name: "Héc-ta", weeks: [7, 7]}
+        - {n: 22, name: "Ki-lô-mét vuông", weeks: [8, 8]}
+        - {n: 23, name: "Em ôn lại những gì đã học", weeks: [8, 8]}
+        - {n: 24, name: "Em vui học toán", weeks: [8, 9]}
+    - chapter: 2
+      name: Các phép tính với số thập phân
+      volume: 1
+      lessons:
+        - {n: 25, name: "Cộng các số thập phân", weeks: [9, 9]}
+        - {n: 26, name: "Trừ các số thập phân", weeks: [9, 10]}
+        - {n: 27, name: "Luyện tập", weeks: [10, 10]}
+        - {n: 28, name: "Nhân một số thập phân với 10, 100, 1 000, ...", weeks: [10, 10]}
+        - {n: 29, name: "Nhân một số thập phân với một số tự nhiên", weeks: [10, 11]}
+        - {n: 30, name: "Nhân một số thập phân với một số thập phân", weeks: [11, 11]}
+        - {n: 31, name: "Luyện tập", weeks: [11, 11]}
+        - {n: 32, name: "Chia một số thập phân cho 10, 100, 1 000, ...", weeks: [12, 12]}
+        - {n: 33, name: "Chia một số thập phân cho một số tự nhiên", weeks: [12, 12]}
+        - {n: 34, name: "Luyện tập", weeks: [12, 12]}
+        - {n: 35, name: "Chia một số thập phân cho một số thập phân", weeks: [12, 13]}
+        - {n: 36, name: "Luyện tập", weeks: [13, 13]}
+        - {n: 37, name: "Luyện tập chung", weeks: [13, 13]}
+        - {n: 38, name: "Viết các số đo đại lượng dưới dạng số thập phân", weeks: [14, 14]}
+        - {n: 39, name: "Luyện tập chung", weeks: [14, 14]}
+        - {n: 40, name: "Tỉ số phần trăm", weeks: [14, 15]}
+        - {n: 41, name: "Tìm tỉ số phần trăm của hai số", weeks: [15, 15]}
+        - {n: 42, name: "Tìm giá trị phần trăm của một số cho trước", weeks: [15, 15]}
+        - {n: 43, name: "Luyện tập chung", weeks: [16, 16]}
+        - {n: 44, name: "Sử dụng máy tính cầm tay", weeks: [16, 16]}
+        - {n: 45, name: "Tỉ lệ bản đồ", weeks: [16, 17]}
+        - {n: 46, name: "Luyện tập chung", weeks: [17, 17]}
+        - {n: 47, name: "Em ôn lại những gì đã học", weeks: [17, 17]}
+        - {n: 48, name: "Em vui học toán", weeks: [18, 18]}
+        - {n: 49, name: "Ôn tập chung", weeks: [18, 18]}
+    - chapter: 3
+      name: Hình học và đo lường
+      volume: 2
+      lessons:
+        - {n: 50, name: "Hình tam giác", weeks: [19, 19]}
+        - {n: 51, name: "Diện tích hình tam giác", weeks: [19, 19]}
+        - {n: 52, name: "Hình thang", weeks: [19, 20]}
+        - {n: 53, name: "Diện tích hình thang", weeks: [20, 20]}
+        - {n: 54, name: "Hình tròn. Đường tròn", weeks: [20, 20]}
+        - {n: 55, name: "Chu vi hình tròn", weeks: [21, 21]}
+        - {n: 56, name: "Diện tích hình tròn", weeks: [21, 21]}
+        - {n: 57, name: "Luyện tập về tính diện tích", weeks: [21, 22]}
+        - {n: 58, name: "Hình hộp chữ nhật. Hình lập phương. Hình trụ", weeks: [22, 22]}
+        - {n: 59, name: "Hình khai triển của hình hộp chữ nhật, hình lập phương, hình trụ", weeks: [22, 22]}
+        - {n: 60, name: "Diện tích xung quanh, diện tích toàn phần của hình hộp chữ nhật và hình lập phương", weeks: [23, 23]}
+        - {n: 61, name: "Luyện tập chung", weeks: [23, 23]}
+        - {n: 62, name: "Thể tích của một hình", weeks: [23, 24]}
+        - {n: 63, name: "Xăng-ti-mét khối. Đề-xi-mét khối", weeks: [24, 24]}
+        - {n: 64, name: "Mét khối", weeks: [24, 24]}
+        - {n: 65, name: "Thể tích hình hộp chữ nhật, hình lập phương", weeks: [25, 25]}
+        - {n: 66, name: "Luyện tập", weeks: [25, 25]}
+        - {n: 67, name: "Luyện tập chung", weeks: [26, 26]}
+        - {n: 68, name: "Ôn tập về các đơn vị đo thời gian", weeks: [26, 26]}
+        - {n: 69, name: "Cộng số đo thời gian. Trừ số đo thời gian", weeks: [26, 27]}
+        - {n: 70, name: "Nhân số đo thời gian với một số. Chia số đo thời gian cho một số", weeks: [27, 27]}
+        - {n: 71, name: "Luyện tập", weeks: [27, 27]}
+        - {n: 72, name: "Vận tốc", weeks: [28, 28]}
+        - {n: 73, name: "Luyện tập", weeks: [28, 28]}
+        - {n: 74, name: "Quãng đường, thời gian trong chuyển động đều", weeks: [28, 28]}
+        - {n: 75, name: "Luyện tập", weeks: [29, 29]}
+        - {n: 76, name: "Luyện tập chung", weeks: [29, 29]}
+        - {n: 77, name: "Em ôn lại những gì đã học", weeks: [29, 30]}
+        - {n: 78, name: "Em vui học toán", weeks: [30, 30]}
+    - chapter: 4
+      name: Thống kê và xác suất. Ôn tập cuối năm
+      volume: 2
+      lessons:
+        - {n: 79, name: "Biểu đồ hình quạt tròn", weeks: [30, 30]}
+        - {n: 80, name: "Một số cách biểu diễn số liệu thống kê", weeks: [31, 31]}
+        - {n: 81, name: "Mô tả số lần lặp lại của một kết quả có thể xảy ra trong một số trò chơi đơn giản", weeks: [31, 31]}
+        - {n: 82, name: "Ôn tập về số tự nhiên và các phép tính với số tự nhiên", weeks: [31, 32]}
+        - {n: 83, name: "Ôn tập về phân số và các phép tính với phân số", weeks: [32, 32]}
+        - {n: 84, name: "Ôn tập về số thập phân và các phép tính với số thập phân", weeks: [32, 32]}
+        - {n: 85, name: "Ôn tập về tỉ số, tỉ số phần trăm", weeks: [33, 33]}
+        - {n: 86, name: "Ôn tập về hình học", weeks: [33, 33]}
+        - {n: 87, name: "Ôn tập về đo lường", weeks: [33, 34]}
+        - {n: 88, name: "Ôn tập về một số yếu tố thống kê và xác suất", weeks: [34, 34]}
+        - {n: 89, name: "Em ôn lại những gì đã học", weeks: [34, 34]}
+        - {n: 90, name: "Em vui học toán", weeks: [35, 35]}
+        - {n: 91, name: "Ôn tập chung", weeks: [35, 35]}
