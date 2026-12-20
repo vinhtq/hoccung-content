@@ -130,12 +130,12 @@ Mã `m2.broken_line` · Học kì 1 · Vững sau ít nhất 5 câu · Cần tr�
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
-| 1 · làm quen | Đường gấp khúc $ABCD$ có $AB = 2\,\text{cm}, BC = 3\,\text{cm}, CD = 9\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 14 |  |
-| 1 · làm quen | Đường gấp khúc $ABCD$ có $AB = 4\,\text{cm}, BC = 8\,\text{cm}, CD = 5\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 17 |  |
-| 2 · cơ bản | Đường gấp khúc $ABCDE$ có $AB = 12\,\text{cm}, BC = 6\,\text{cm}, CD = 15\,\text{cm}, DE = 18\,\text{cm}$. Độ dài đường gấp khúc $ABCDE$ là bao nhiêu xăng-ti-mét? | 51 |  |
-| 2 · cơ bản | Đường gấp khúc $ABCD$ có $AB = 24\,\text{cm}, BC = 6\,\text{cm}, CD = 13\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 43 |  |
-| 3 · nâng cao | Đường gấp khúc $ABCD$ có $AB = 15\,\text{cm}, BC = 18\,\text{cm}, CD = 25\,\text{cm}$. Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 58 |  |
-| 3 · nâng cao | Đường gấp khúc $ABCDE$ có $AB = 24\,\text{cm}, BC = 20\,\text{cm}, CD = 17\,\text{cm}, DE = 11\,\text{cm}$. Độ dài đường gấp khúc $ABCDE$ là bao nhiêu xăng-ti-mét? | 72 |  |
+| 1 · làm quen | Đường gấp khúc $ABCD$ có $AB = 2\,\text{cm}, BC = 3\,\text{cm}, CD = 9\,\text{cm}$ (xem hình). Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 14 |  |
+| 1 · làm quen | Đường gấp khúc $ABCD$ có $AB = 4\,\text{cm}, BC = 8\,\text{cm}, CD = 5\,\text{cm}$ (xem hình). Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 17 |  |
+| 2 · cơ bản | Đường gấp khúc $ABCDE$ có $AB = 12\,\text{cm}, BC = 6\,\text{cm}, CD = 15\,\text{cm}, DE = 18\,\text{cm}$ (xem hình). Độ dài đường gấp khúc $ABCDE$ là bao nhiêu xăng-ti-mét? | 51 |  |
+| 2 · cơ bản | Đường gấp khúc $ABCD$ có $AB = 24\,\text{cm}, BC = 6\,\text{cm}, CD = 13\,\text{cm}$ (xem hình). Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 43 |  |
+| 3 · nâng cao | Đường gấp khúc $ABCD$ có $AB = 15\,\text{cm}, BC = 18\,\text{cm}, CD = 25\,\text{cm}$ (xem hình). Độ dài đường gấp khúc $ABCD$ là bao nhiêu xăng-ti-mét? | 58 |  |
+| 3 · nâng cao | Đường gấp khúc $ABCDE$ có $AB = 24\,\text{cm}, BC = 20\,\text{cm}, CD = 17\,\text{cm}, DE = 11\,\text{cm}$ (xem hình). Độ dài đường gấp khúc $ABCDE$ là bao nhiêu xăng-ti-mét? | 72 |  |
 
 ### Ngày – giờ, giờ – phút, xem đồng hồ
 
@@ -144,10 +144,10 @@ Mã `m2.clock` · Học kì 1 · Vững sau ít nhất 5 câu
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
 | 1 · làm quen | Một ngày có bao nhiêu giờ? | 24 |  |
-| 1 · làm quen | 15 giờ còn gọi là mấy giờ chiều (hoặc tối)? | 3 |  |
-| 2 · cơ bản | Kim ngắn chỉ số 8, kim dài chỉ số 12. Đồng hồ chỉ mấy giờ? | 8 |  |
-| 2 · cơ bản | Kim ngắn chỉ số 11, kim dài chỉ số 12. Đồng hồ chỉ mấy giờ? | 11 |  |
-| 3 · nâng cao | Kim ngắn chỉ giữa số 6 và số 7, kim dài chỉ số 6. Đồng hồ chỉ 6 giờ bao nhiêu phút? | 30 |  |
+| 1 · làm quen | Đồng hồ trong hình chỉ mấy giờ? | 3 |  |
+| 2 · cơ bản | Đồng hồ trong hình chỉ 8 giờ bao nhiêu phút? | 15 |  |
+| 2 · cơ bản | Đồng hồ trong hình chỉ 11 giờ bao nhiêu phút? | 15 |  |
+| 3 · nâng cao | Đồng hồ trong hình chỉ 6 giờ bao nhiêu phút? | 15 |  |
 | 3 · nâng cao | 18 giờ còn gọi là mấy giờ chiều (hoặc tối)? | 6 |  |
 
 ### Phép nhân, phép chia (bảng 2, bảng 5)
@@ -396,12 +396,12 @@ Mã `m5.area_triangle_trapezoid` · Học kì 1 · Vững sau ít nhất 6 câu 
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
-| 1 · làm quen | Một hình thang có hai đáy dài $20$ cm và $4$ cm, chiều cao $3$ cm. Tính diện tích (đơn vị cm²). | 36 |  |
-| 1 · làm quen | Một hình thang có hai đáy dài $17$ cm và $5$ cm, chiều cao $7$ cm. Tính diện tích (đơn vị cm²). | 77 |  |
-| 2 · cơ bản | Một hình tam giác có độ dài đáy $11{,}3$ cm và chiều cao $6{,}4$ cm. Tính diện tích (đơn vị cm²). | 36,16 |  |
-| 2 · cơ bản | Một hình tam giác có độ dài đáy $14{,}1$ cm và chiều cao $10{,}4$ cm. Tính diện tích (đơn vị cm²). | 73,32 |  |
-| 3 · nâng cao | Một hình thang có hai đáy dài $13{,}4$ cm và $8{,}9$ cm, chiều cao $6{,}9$ cm. Tính diện tích (đơn vị cm²). | 76,935 |  |
-| 3 · nâng cao | Một hình tam giác có độ dài đáy $2{,}9$ cm và chiều cao $4{,}2$ cm. Tính diện tích (đơn vị cm²). | 6,09 |  |
+| 1 · làm quen | Hình thang $ABCD$ có hai đáy $DC = 20$ cm và $AB = 4$ cm, chiều cao $AH = 3$ cm. Tính diện tích (đơn vị cm²). | 36 |  |
+| 1 · làm quen | Hình thang $ABCD$ có hai đáy $DC = 17$ cm và $AB = 5$ cm, chiều cao $AH = 7$ cm. Tính diện tích (đơn vị cm²). | 77 |  |
+| 2 · cơ bản | Hình tam giác $ABC$ có độ dài đáy $BC = 11{,}3$ cm và chiều cao $AH = 6{,}4$ cm. Tính diện tích (đơn vị cm²). | 36,16 |  |
+| 2 · cơ bản | Hình tam giác $ABC$ có độ dài đáy $BC = 14{,}1$ cm và chiều cao $AH = 10{,}4$ cm. Tính diện tích (đơn vị cm²). | 73,32 |  |
+| 3 · nâng cao | Hình thang $ABCD$ có hai đáy $DC = 13{,}4$ cm và $AB = 8{,}9$ cm, chiều cao $AH = 6{,}9$ cm. Tính diện tích (đơn vị cm²). | 76,935 |  |
+| 3 · nâng cao | Hình tam giác $ABC$ có độ dài đáy $BC = 2{,}9$ cm và chiều cao $AH = 4{,}2$ cm. Tính diện tích (đơn vị cm²). | 6,09 |  |
 
 ## Lớp 6
 

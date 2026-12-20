@@ -202,8 +202,8 @@ Mã `p8.lever` · Học kì 2 · Vững sau ít nhất 8 câu · Cần trước:
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
-| 1 · làm quen | Một đòn bẩy cân bằng. Lực F1 = 30 N cách điểm tựa 3 m. Lực F2 cách điểm tựa 6 m. Tính F2. | 15 N | F1.d1 = F2.d2 |
-| 1 · làm quen | Một đòn bẩy cân bằng. Lực F1 = 20 N cách điểm tựa 2 m. Lực F2 cách điểm tựa 1 m. Tính F2. | 40 N | F1.d1 = F2.d2 |
+| 1 · làm quen | Một đòn bẩy cân bằng (xem hình). Lực F1 = 30 N cách điểm tựa 3 m. Lực F2 cách điểm tựa 6 m. Tính F2. | 15 N | F1.d1 = F2.d2 |
+| 1 · làm quen | Một đòn bẩy cân bằng (xem hình). Lực F1 = 20 N cách điểm tựa 2 m. Lực F2 cách điểm tựa 1 m. Tính F2. | 40 N | F1.d1 = F2.d2 |
 | 2 · cơ bản | Một lực 50 N tác dụng vuông góc vào cờ lê, cách trục quay 80 cm. Tính moment lực. | 40 N.m | M = F.d (đổi cm ra m) |
 | 2 · cơ bản | Một lực 50 N tác dụng vuông góc vào cờ lê, cách trục quay 80 cm. Tính moment lực. | 40 N.m | M = F.d (đổi cm ra m) |
 | 3 · nâng cao | Dùng xà beng để bẩy một vật có khối lượng 30 kg. Vật cách điểm tựa 0,2 m, tay đặt cách điểm tựa 1,5 m. Tính lực tối thiểu tay cần tác dụng. | 40 N | P.d1 = F.d2, P = 10.m |
