@@ -13,6 +13,10 @@
 # `prereqs` are physics skills only; `math_basis` names the maths skills a topic leans on (shown
 # to teachers and the tutor, not used to pick questions).
 
+# `term: 2` marks a topic taught in semester 2 (học kì 2, from mid-January); without it a topic
+# is semester 1. Practice and homework leave semester-2 topics of the learner's own grade out
+# until semester 2 starts. Teachers: please check the semester of each topic.
+
 subject: physics
 skills:
   # ---- Lớp 6 (KHTN 6)
@@ -33,6 +37,7 @@ skills:
     math_basis: [m5.decimal_mul_div]
   - code: p6.weight_mass
     grade: 6
+    term: 2
     name: Khối lượng và trọng lượng (P = 10m)
     prereqs: [p6.mass_time_units]
 
@@ -73,6 +78,7 @@ skills:
     prereqs: [p8.liquid_pressure]
   - code: p8.lever
     grade: 8
+    term: 2
     name: Đòn bẩy, moment lực
     prereqs: [p6.weight_mass]
 
@@ -123,14 +129,17 @@ skills:
     prereqs: [p10.newton_second_law]
   - code: p10.momentum
     grade: 10
+    term: 2
     name: Động lượng, định luật bảo toàn động lượng
     prereqs: [p10.newton_second_law]
   - code: p10.energy_conservation
     grade: 10
+    term: 2
     name: Định luật bảo toàn cơ năng
     prereqs: [p9.mechanical_energy, p10.free_fall]
   - code: p10.circular_motion
     grade: 10
+    term: 2
     name: Chuyển động tròn đều, gia tốc hướng tâm
     prereqs: [p10.uniform_acceleration]
 
@@ -149,18 +158,22 @@ skills:
     prereqs: [p11.harmonic_oscillation]
   - code: p11.coulomb
     grade: 11
+    term: 2
     name: Định luật Coulomb
     prereqs: [p10.newton_second_law]
   - code: p11.electric_field
     grade: 11
+    term: 2
     name: Điện trường của điện tích điểm
     prereqs: [p11.coulomb]
   - code: p11.capacitor
     grade: 11
+    term: 2
     name: "Tụ điện: điện tích, năng lượng"
     prereqs: [p11.electric_field]
   - code: p11.emf_circuit
     grade: 11
+    term: 2
     name: Định luật Ohm cho toàn mạch (nguồn có điện trở trong)
     prereqs: [p9.resistors]
 
@@ -175,14 +188,17 @@ skills:
     prereqs: [p12.heat]
   - code: p12.magnetic_force
     grade: 12
+    term: 2
     name: Lực từ tác dụng lên đoạn dây dẫn
     prereqs: [p9.ohm_law]
   - code: p12.induction
     grade: 12
+    term: 2
     name: Từ thông, suất điện động cảm ứng
     prereqs: [p12.magnetic_force]
   - code: p12.radioactive_decay
     grade: 12
+    term: 2
     name: Định luật phóng xạ, chu kì bán rã
     prereqs: [p6.mass_time_units]
     math_basis: [m11.exp_log]

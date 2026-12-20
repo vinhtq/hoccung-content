@@ -17,6 +17,10 @@
 # `prereqs` are chemistry skills only; `math_basis` names the maths skills a topic leans on (shown
 # to teachers and the tutor, not used to pick questions).
 
+# `term: 2` marks a topic taught in semester 2 (học kì 2, from mid-January); without it a topic
+# is semester 1. Practice and homework leave semester-2 topics of the learner's own grade out
+# until semester 2 starts. Teachers: please check the semester of each topic.
+
 subject: chemistry
 skills:
   # ---- Lớp 7 (KHTN 7)
@@ -131,11 +135,13 @@ skills:
     math_basis: [m9.linear_system, m5.percent]
   - code: c9.alcohol_degree
     grade: 9
+    term: 2
     name: Độ cồn (độ rượu)
     prereqs: []
     math_basis: [m5.percent]
   - code: c9.hydrocarbon_combustion
     grade: 9
+    term: 2
     name: Đốt cháy hydrocarbon (methane, ethylene, acetylene)
     prereqs: [c8.stoich_gas]
     math_basis: [m7.proportion]
@@ -153,31 +159,37 @@ skills:
     math_basis: []
   - code: c10.oxidation_number
     grade: 10
+    term: 2
     name: Số oxi hoá
     prereqs: [c7.valence]
     math_basis: [m6.integer_ops]
   - code: c10.redox_balance
     grade: 10
+    term: 2
     name: Cân bằng phản ứng oxi hoá – khử
     prereqs: [c10.oxidation_number, c8.balance_equation]
     math_basis: [m6.gcd_lcm]
   - code: c10.enthalpy_formation
     grade: 10
+    term: 2
     name: Biến thiên enthalpy theo enthalpy tạo thành
     prereqs: [c8.mole_mass]
     math_basis: [m6.integer_ops]
   - code: c10.bond_energy
     grade: 10
+    term: 2
     name: Biến thiên enthalpy theo năng lượng liên kết
     prereqs: [c10.enthalpy_formation]
     math_basis: [m6.integer_ops]
   - code: c10.reaction_rate
     grade: 10
+    term: 2
     name: Tốc độ trung bình của phản ứng
     prereqs: [c8.molar_concentration]
     math_basis: [m7.proportion]
   - code: c10.temperature_coefficient
     grade: 10
+    term: 2
     name: Hệ số nhiệt độ Van't Hoff
     prereqs: [c10.reaction_rate]
     math_basis: [m6.powers]
@@ -200,11 +212,13 @@ skills:
     math_basis: [m7.proportion]
   - code: c11.alkane_combustion
     grade: 11
+    term: 2
     name: Đốt cháy alkane
     prereqs: [c9.hydrocarbon_combustion]
     math_basis: [m8.linear_equation]
   - code: c11.alcohol_sodium
     grade: 11
+    term: 2
     name: Alcohol tác dụng với sodium
     prereqs: [c8.stoich_gas]
     math_basis: [m7.proportion]
@@ -232,11 +246,13 @@ skills:
     math_basis: [m5.decimal_mul_div]
   - code: c12.cell_emf
     grade: 12
+    term: 2
     name: Sức điện động chuẩn của pin điện hoá
     prereqs: [c10.redox_balance]
     math_basis: [m6.integer_ops]
   - code: c12.electrolysis
     grade: 12
+    term: 2
     name: Điện phân (định luật Faraday)
     prereqs: [c12.cell_emf, c8.mole_mass]
     math_basis: [m7.proportion]

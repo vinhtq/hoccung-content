@@ -1,10 +1,11 @@
 # Học cùng · Vật lí: kỹ năng và câu hỏi mẫu để thầy cô xem lại
 
-Tạo tự động ngày 17/12/2026 từ mã nguồn (hoccung-backend, `review_export`). 38 kỹ năng, lớp 6–12, 2 câu mẫu cho mỗi độ khó. Đừng sửa file này trực tiếp: góp ý vào file CSV đi kèm.
+Tạo tự động ngày 20/12/2026 từ mã nguồn (hoccung-backend, `review_export`). 38 kỹ năng, lớp 6–12, 2 câu mẫu cho mỗi độ khó. Đừng sửa file này trực tiếp: góp ý vào file CSV đi kèm.
 
 ## Thầy cô xem giúp
 
-1. Tên kỹ năng, lớp và thứ tự có đúng chương trình GDPT 2018 không? Thiếu kỹ năng quan trọng nào?
+1. Tên kỹ năng, lớp, học kì và thứ tự có đúng chương trình GDPT 2018 không? Thiếu kỹ năng quan trọng nào?
+   (Học cùng chỉ ra bài của học kì 2 từ giữa tháng 1, khi trường đã dạy tới.)
 2. Kỹ năng nền (điều kiện trước) có hợp lý không?
 3. Câu hỏi mẫu: đề có rõ, đúng thuật ngữ sách giáo khoa, số liệu có thực tế không? Đáp án có đúng không?
 4. Độ khó 1–2–3 có tăng dần hợp lý không?
@@ -33,7 +34,7 @@ Ghi nhận xét vào file **physics.csv** (cột «Nhận xét: Đạt / Sửa /
 
 ### Đo chiều dài, đổi đơn vị độ dài
 
-Mã `p6.length_units` · Nền Toán: Nhân, chia số thập phân
+Mã `p6.length_units` · Học kì 1 · Nền Toán: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -46,7 +47,7 @@ Mã `p6.length_units` · Nền Toán: Nhân, chia số thập phân
 
 ### Đổi đơn vị khối lượng và thời gian
 
-Mã `p6.mass_time_units` · Nền Toán: Nhân, chia số thập phân
+Mã `p6.mass_time_units` · Học kì 1 · Nền Toán: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -59,7 +60,7 @@ Mã `p6.mass_time_units` · Nền Toán: Nhân, chia số thập phân
 
 ### Thang nhiệt độ Celsius và Fahrenheit
 
-Mã `p6.temperature_scales` · Nền Toán: Nhân, chia số thập phân
+Mã `p6.temperature_scales` · Học kì 1 · Nền Toán: Nhân, chia số thập phân
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -72,7 +73,7 @@ Mã `p6.temperature_scales` · Nền Toán: Nhân, chia số thập phân
 
 ### Khối lượng và trọng lượng (P = 10m)
 
-Mã `p6.weight_mass` · Cần trước: Đổi đơn vị khối lượng và thời gian
+Mã `p6.weight_mass` · Học kì 2 · Cần trước: Đổi đơn vị khối lượng và thời gian
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -87,7 +88,7 @@ Mã `p6.weight_mass` · Cần trước: Đổi đơn vị khối lượng và th
 
 ### Tốc độ chuyển động (v = s/t)
 
-Mã `p7.speed` · Cần trước: Đo chiều dài, đổi đơn vị độ dài, Đổi đơn vị khối lượng và thời gian
+Mã `p7.speed` · Học kì 1 · Cần trước: Đo chiều dài, đổi đơn vị độ dài, Đổi đơn vị khối lượng và thời gian
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -100,7 +101,7 @@ Mã `p7.speed` · Cần trước: Đo chiều dài, đổi đơn vị độ dài
 
 ### Đổi đơn vị tốc độ (km/h và m/s)
 
-Mã `p7.speed_units` · Cần trước: Tốc độ chuyển động (v = s/t)
+Mã `p7.speed_units` · Học kì 1 · Cần trước: Tốc độ chuyển động (v = s/t)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -113,7 +114,7 @@ Mã `p7.speed_units` · Cần trước: Tốc độ chuyển động (v = s/t)
 
 ### Tính quãng đường, thời gian khi biết tốc độ
 
-Mã `p7.distance_time` · Cần trước: Tốc độ chuyển động (v = s/t)
+Mã `p7.distance_time` · Học kì 1 · Cần trước: Tốc độ chuyển động (v = s/t)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -126,7 +127,7 @@ Mã `p7.distance_time` · Cần trước: Tốc độ chuyển động (v = s/t)
 
 ### Âm phản xạ, tính khoảng cách bằng tiếng vang
 
-Mã `p7.sound_echo` · Cần trước: Tính quãng đường, thời gian khi biết tốc độ
+Mã `p7.sound_echo` · Học kì 1 · Cần trước: Tính quãng đường, thời gian khi biết tốc độ
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -141,7 +142,7 @@ Mã `p7.sound_echo` · Cần trước: Tính quãng đường, thời gian khi b
 
 ### Khối lượng riêng (D = m/V)
 
-Mã `p8.density` · Cần trước: Đổi đơn vị khối lượng và thời gian
+Mã `p8.density` · Học kì 1 · Cần trước: Đổi đơn vị khối lượng và thời gian
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -154,7 +155,7 @@ Mã `p8.density` · Cần trước: Đổi đơn vị khối lượng và thời
 
 ### Áp suất trên bề mặt (p = F/S)
 
-Mã `p8.pressure` · Cần trước: Khối lượng và trọng lượng (P = 10m)
+Mã `p8.pressure` · Học kì 1 · Cần trước: Khối lượng và trọng lượng (P = 10m)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -167,7 +168,7 @@ Mã `p8.pressure` · Cần trước: Khối lượng và trọng lượng (P = 1
 
 ### Áp suất chất lỏng (p = d·h)
 
-Mã `p8.liquid_pressure` · Cần trước: Áp suất trên bề mặt (p = F/S), Khối lượng riêng (D = m/V)
+Mã `p8.liquid_pressure` · Học kì 1 · Cần trước: Áp suất trên bề mặt (p = F/S), Khối lượng riêng (D = m/V)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -180,7 +181,7 @@ Mã `p8.liquid_pressure` · Cần trước: Áp suất trên bề mặt (p = F/S
 
 ### Lực đẩy Archimedes (F = d·V)
 
-Mã `p8.buoyancy` · Cần trước: Áp suất chất lỏng (p = d·h)
+Mã `p8.buoyancy` · Học kì 1 · Cần trước: Áp suất chất lỏng (p = d·h)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -193,7 +194,7 @@ Mã `p8.buoyancy` · Cần trước: Áp suất chất lỏng (p = d·h)
 
 ### Đòn bẩy, moment lực
 
-Mã `p8.lever` · Cần trước: Khối lượng và trọng lượng (P = 10m)
+Mã `p8.lever` · Học kì 2 · Cần trước: Khối lượng và trọng lượng (P = 10m)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -208,7 +209,7 @@ Mã `p8.lever` · Cần trước: Khối lượng và trọng lượng (P = 10m)
 
 ### Công và công suất cơ học
 
-Mã `p9.work_power` · Cần trước: Áp suất trên bề mặt (p = F/S), Tốc độ chuyển động (v = s/t)
+Mã `p9.work_power` · Học kì 1 · Cần trước: Áp suất trên bề mặt (p = F/S), Tốc độ chuyển động (v = s/t)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -221,7 +222,7 @@ Mã `p9.work_power` · Cần trước: Áp suất trên bề mặt (p = F/S), T�
 
 ### Động năng, thế năng, cơ năng
 
-Mã `p9.mechanical_energy` · Cần trước: Công và công suất cơ học
+Mã `p9.mechanical_energy` · Học kì 1 · Cần trước: Công và công suất cơ học
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -234,7 +235,7 @@ Mã `p9.mechanical_energy` · Cần trước: Công và công suất cơ học
 
 ### Định luật Ohm (I = U/R)
 
-Mã `p9.ohm_law` · Nền Toán: Tỉ lệ thức
+Mã `p9.ohm_law` · Học kì 1 · Nền Toán: Tỉ lệ thức
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -247,7 +248,7 @@ Mã `p9.ohm_law` · Nền Toán: Tỉ lệ thức
 
 ### Đoạn mạch nối tiếp, song song: điện trở tương đương
 
-Mã `p9.resistors` · Cần trước: Định luật Ohm (I = U/R)
+Mã `p9.resistors` · Học kì 1 · Cần trước: Định luật Ohm (I = U/R)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -260,7 +261,7 @@ Mã `p9.resistors` · Cần trước: Định luật Ohm (I = U/R)
 
 ### Công suất điện, năng lượng điện (kWh, tiền điện)
 
-Mã `p9.electric_energy` · Cần trước: Định luật Ohm (I = U/R)
+Mã `p9.electric_energy` · Học kì 1 · Cần trước: Định luật Ohm (I = U/R)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -273,7 +274,7 @@ Mã `p9.electric_energy` · Cần trước: Định luật Ohm (I = U/R)
 
 ### Thấu kính hội tụ: vị trí và độ cao của ảnh
 
-Mã `p9.thin_lens` · Cần trước: Đo chiều dài, đổi đơn vị độ dài · Nền Toán: Phương trình bậc nhất một ẩn, Cộng, trừ phân số
+Mã `p9.thin_lens` · Học kì 1 · Cần trước: Đo chiều dài, đổi đơn vị độ dài · Nền Toán: Phương trình bậc nhất một ẩn, Cộng, trừ phân số
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -288,7 +289,7 @@ Mã `p9.thin_lens` · Cần trước: Đo chiều dài, đổi đơn vị độ 
 
 ### Chuyển động thẳng biến đổi đều
 
-Mã `p10.uniform_acceleration` · Cần trước: Đổi đơn vị tốc độ (km/h và m/s)
+Mã `p10.uniform_acceleration` · Học kì 1 · Cần trước: Đổi đơn vị tốc độ (km/h và m/s)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -301,7 +302,7 @@ Mã `p10.uniform_acceleration` · Cần trước: Đổi đơn vị tốc độ 
 
 ### Rơi tự do
 
-Mã `p10.free_fall` · Cần trước: Chuyển động thẳng biến đổi đều
+Mã `p10.free_fall` · Học kì 1 · Cần trước: Chuyển động thẳng biến đổi đều
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -314,7 +315,7 @@ Mã `p10.free_fall` · Cần trước: Chuyển động thẳng biến đổi đ
 
 ### Định luật 2 Newton (F = m·a)
 
-Mã `p10.newton_second_law` · Cần trước: Chuyển động thẳng biến đổi đều
+Mã `p10.newton_second_law` · Học kì 1 · Cần trước: Chuyển động thẳng biến đổi đều
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -327,7 +328,7 @@ Mã `p10.newton_second_law` · Cần trước: Chuyển động thẳng biến �
 
 ### Lực ma sát trượt
 
-Mã `p10.friction` · Cần trước: Định luật 2 Newton (F = m·a)
+Mã `p10.friction` · Học kì 1 · Cần trước: Định luật 2 Newton (F = m·a)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -340,7 +341,7 @@ Mã `p10.friction` · Cần trước: Định luật 2 Newton (F = m·a)
 
 ### Động lượng, định luật bảo toàn động lượng
 
-Mã `p10.momentum` · Cần trước: Định luật 2 Newton (F = m·a)
+Mã `p10.momentum` · Học kì 2 · Cần trước: Định luật 2 Newton (F = m·a)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -353,7 +354,7 @@ Mã `p10.momentum` · Cần trước: Định luật 2 Newton (F = m·a)
 
 ### Định luật bảo toàn cơ năng
 
-Mã `p10.energy_conservation` · Cần trước: Động năng, thế năng, cơ năng, Rơi tự do
+Mã `p10.energy_conservation` · Học kì 2 · Cần trước: Động năng, thế năng, cơ năng, Rơi tự do
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -366,7 +367,7 @@ Mã `p10.energy_conservation` · Cần trước: Động năng, thế năng, cơ
 
 ### Chuyển động tròn đều, gia tốc hướng tâm
 
-Mã `p10.circular_motion` · Cần trước: Chuyển động thẳng biến đổi đều
+Mã `p10.circular_motion` · Học kì 2 · Cần trước: Chuyển động thẳng biến đổi đều
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -381,7 +382,7 @@ Mã `p10.circular_motion` · Cần trước: Chuyển động thẳng biến đ�
 
 ### Dao động điều hòa: chu kì, tần số, tần số góc
 
-Mã `p11.harmonic_oscillation` · Cần trước: Chuyển động tròn đều, gia tốc hướng tâm
+Mã `p11.harmonic_oscillation` · Học kì 1 · Cần trước: Chuyển động tròn đều, gia tốc hướng tâm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -394,7 +395,7 @@ Mã `p11.harmonic_oscillation` · Cần trước: Chuyển động tròn đều,
 
 ### Con lắc lò xo, con lắc đơn
 
-Mã `p11.spring_pendulum` · Cần trước: Dao động điều hòa: chu kì, tần số, tần số góc
+Mã `p11.spring_pendulum` · Học kì 1 · Cần trước: Dao động điều hòa: chu kì, tần số, tần số góc
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -407,7 +408,7 @@ Mã `p11.spring_pendulum` · Cần trước: Dao động điều hòa: chu kì, 
 
 ### Sóng: bước sóng, tốc độ truyền sóng (v = λf)
 
-Mã `p11.waves` · Cần trước: Dao động điều hòa: chu kì, tần số, tần số góc
+Mã `p11.waves` · Học kì 1 · Cần trước: Dao động điều hòa: chu kì, tần số, tần số góc
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -420,7 +421,7 @@ Mã `p11.waves` · Cần trước: Dao động điều hòa: chu kì, tần số
 
 ### Định luật Coulomb
 
-Mã `p11.coulomb` · Cần trước: Định luật 2 Newton (F = m·a)
+Mã `p11.coulomb` · Học kì 2 · Cần trước: Định luật 2 Newton (F = m·a)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -433,7 +434,7 @@ Mã `p11.coulomb` · Cần trước: Định luật 2 Newton (F = m·a)
 
 ### Điện trường của điện tích điểm
 
-Mã `p11.electric_field` · Cần trước: Định luật Coulomb
+Mã `p11.electric_field` · Học kì 2 · Cần trước: Định luật Coulomb
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -446,7 +447,7 @@ Mã `p11.electric_field` · Cần trước: Định luật Coulomb
 
 ### Tụ điện: điện tích, năng lượng
 
-Mã `p11.capacitor` · Cần trước: Điện trường của điện tích điểm
+Mã `p11.capacitor` · Học kì 2 · Cần trước: Điện trường của điện tích điểm
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -459,7 +460,7 @@ Mã `p11.capacitor` · Cần trước: Điện trường của điện tích đi
 
 ### Định luật Ohm cho toàn mạch (nguồn có điện trở trong)
 
-Mã `p11.emf_circuit` · Cần trước: Đoạn mạch nối tiếp, song song: điện trở tương đương
+Mã `p11.emf_circuit` · Học kì 2 · Cần trước: Đoạn mạch nối tiếp, song song: điện trở tương đương
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -474,7 +475,7 @@ Mã `p11.emf_circuit` · Cần trước: Đoạn mạch nối tiếp, song song:
 
 ### Nhiệt lượng, nhiệt dung riêng (Q = mcΔt)
 
-Mã `p12.heat` · Cần trước: Thang nhiệt độ Celsius và Fahrenheit
+Mã `p12.heat` · Học kì 1 · Cần trước: Thang nhiệt độ Celsius và Fahrenheit
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -487,7 +488,7 @@ Mã `p12.heat` · Cần trước: Thang nhiệt độ Celsius và Fahrenheit
 
 ### Phương trình trạng thái khí lí tưởng
 
-Mã `p12.ideal_gas` · Cần trước: Nhiệt lượng, nhiệt dung riêng (Q = mcΔt)
+Mã `p12.ideal_gas` · Học kì 1 · Cần trước: Nhiệt lượng, nhiệt dung riêng (Q = mcΔt)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -500,7 +501,7 @@ Mã `p12.ideal_gas` · Cần trước: Nhiệt lượng, nhiệt dung riêng (Q 
 
 ### Lực từ tác dụng lên đoạn dây dẫn
 
-Mã `p12.magnetic_force` · Cần trước: Định luật Ohm (I = U/R)
+Mã `p12.magnetic_force` · Học kì 2 · Cần trước: Định luật Ohm (I = U/R)
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -513,7 +514,7 @@ Mã `p12.magnetic_force` · Cần trước: Định luật Ohm (I = U/R)
 
 ### Từ thông, suất điện động cảm ứng
 
-Mã `p12.induction` · Cần trước: Lực từ tác dụng lên đoạn dây dẫn
+Mã `p12.induction` · Học kì 2 · Cần trước: Lực từ tác dụng lên đoạn dây dẫn
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|
@@ -526,7 +527,7 @@ Mã `p12.induction` · Cần trước: Lực từ tác dụng lên đoạn dây 
 
 ### Định luật phóng xạ, chu kì bán rã
 
-Mã `p12.radioactive_decay` · Cần trước: Đổi đơn vị khối lượng và thời gian · Nền Toán: Lũy thừa và lôgarit
+Mã `p12.radioactive_decay` · Học kì 2 · Cần trước: Đổi đơn vị khối lượng và thời gian · Nền Toán: Lũy thừa và lôgarit
 
 | Độ khó | Câu hỏi | Đáp án | Công thức |
 |---|---|---|---|

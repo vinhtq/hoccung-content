@@ -14,6 +14,10 @@
 # Skill codes are permanent (mastery is stored by code): to rename, change `name` and keep `code`.
 # Teacher review: review/literature.md. `math_basis` is empty for every skill.
 
+# `term: 2` marks a topic taught in semester 2 (học kì 2, from mid-January); without it a topic
+# is semester 1. Practice and homework leave semester-2 topics of the learner's own grade out
+# until semester 2 starts. Teachers: please check the semester of each topic.
+
 subject: literature
 skills:
   # ---- Lớp 2–5 (Tiếng Việt)
@@ -63,6 +67,7 @@ skills:
   # ---- Lớp 7
   - code: v7.proverbs
     grade: 7
+    term: 2
     name: Tục ngữ
     prereqs: [v6.idioms]
   - code: v7.poem_form

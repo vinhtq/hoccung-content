@@ -8,6 +8,10 @@
 # This is a working subset of the programme, not the whole of it: add skills here and a
 # generator for each. Names follow the wording of the Vietnamese textbooks.
 
+# `term: 2` marks a topic taught in semester 2 (học kì 2, from mid-January); without it a topic
+# is semester 1. Practice and homework leave semester-2 topics of the learner's own grade out
+# until semester 2 starts. Teachers: please check the semester of each topic.
+
 subject: math
 skills:
   # ---- Lớp 1
@@ -17,10 +21,12 @@ skills:
     prereqs: []
   - code: m1.compare_100
     grade: 1
+    term: 2
     name: So sánh các số trong phạm vi 100
     prereqs: []
   - code: m1.add_sub_100_no_carry
     grade: 1
+    term: 2
     name: Cộng, trừ không nhớ trong phạm vi 100
     prereqs: [m1.add_sub_10]
 
@@ -31,10 +37,12 @@ skills:
     prereqs: [m1.add_sub_100_no_carry]
   - code: m2.mul_div_2_5
     grade: 2
+    term: 2
     name: Phép nhân, phép chia (bảng 2, bảng 5)
     prereqs: [m1.add_sub_100_no_carry]
   - code: m2.add_sub_1000
     grade: 2
+    term: 2
     name: Cộng, trừ trong phạm vi 1000
     prereqs: [m2.add_sub_100_carry]
 
@@ -67,18 +75,22 @@ skills:
     prereqs: [m3.mul_by_one_digit, m3.div_by_one_digit]
   - code: m4.average
     grade: 4
+    term: 2
     name: Tìm số trung bình cộng
     prereqs: [m4.add_sub_large, m3.div_by_one_digit]
   - code: m4.fraction_simplify
     grade: 4
+    term: 2
     name: Rút gọn phân số
     prereqs: [m3.mul_div_tables]
   - code: m4.fraction_add_sub
     grade: 4
+    term: 2
     name: Cộng, trừ phân số
     prereqs: [m4.fraction_simplify]
   - code: m4.fraction_mul_div
     grade: 4
+    term: 2
     name: Nhân, chia phân số
     prereqs: [m4.fraction_simplify]
 
@@ -93,6 +105,7 @@ skills:
     prereqs: [m5.decimal_add_sub, m4.mul_div_multi_digit]
   - code: m5.percent
     grade: 5
+    term: 2
     name: Tỉ số phần trăm
     prereqs: [m5.decimal_mul_div, m4.fraction_mul_div]
   - code: m5.area_triangle_trapezoid
@@ -115,6 +128,7 @@ skills:
     prereqs: [m3.order_of_operations]
   - code: m6.fraction_ops
     grade: 6
+    term: 2
     name: Phép tính với phân số (có số âm)
     prereqs: [m6.integer_ops, m4.fraction_add_sub, m4.fraction_mul_div]
 
@@ -125,6 +139,7 @@ skills:
     prereqs: [m6.fraction_ops, m5.decimal_mul_div]
   - code: m7.proportion
     grade: 7
+    term: 2
     name: Tỉ lệ thức
     prereqs: [m7.rational_ops]
   - code: m7.sqrt_basic
@@ -133,14 +148,17 @@ skills:
     prereqs: [m6.powers]
   - code: m7.evaluate_expression
     grade: 7
+    term: 2
     name: Giá trị của biểu thức đại số
     prereqs: [m6.integer_ops, m6.powers]
   - code: m7.poly_add_sub
     grade: 7
+    term: 2
     name: Cộng, trừ đa thức một biến
     prereqs: [m7.evaluate_expression]
   - code: m7.poly_mul
     grade: 7
+    term: 2
     name: Nhân đa thức một biến
     prereqs: [m7.poly_add_sub]
 
@@ -155,10 +173,12 @@ skills:
     prereqs: [m8.identities, m6.gcd_lcm]
   - code: m8.rational_expr
     grade: 8
+    term: 2
     name: Rút gọn phân thức đại số
     prereqs: [m8.factor]
   - code: m8.linear_equation
     grade: 8
+    term: 2
     name: Phương trình bậc nhất một ẩn
     prereqs: [m7.rational_ops]
   - code: m8.pythagoras
@@ -181,20 +201,24 @@ skills:
     prereqs: [m8.linear_equation]
   - code: m9.quadratic_equation
     grade: 9
+    term: 2
     name: Phương trình bậc hai một ẩn
     prereqs: [m8.factor, m9.radicals]
   - code: m9.vieta
     grade: 9
+    term: 2
     name: Định lí Viète
     prereqs: [m9.quadratic_equation]
 
   # ---- Lớp 10
   - code: m10.parabola_vertex
     grade: 10
+    term: 2
     name: Hàm số bậc hai, đỉnh của parabol
     prereqs: [m9.quadratic_equation]
   - code: m10.quadratic_inequality
     grade: 10
+    term: 2
     name: Dấu của tam thức bậc hai, bất phương trình bậc hai
     prereqs: [m9.quadratic_equation, m9.linear_inequality]
   - code: m10.dot_product
@@ -203,14 +227,17 @@ skills:
     prereqs: [m6.integer_ops]
   - code: m10.counting
     grade: 10
+    term: 2
     name: Hoán vị, chỉnh hợp, tổ hợp
     prereqs: [m4.mul_div_multi_digit]
   - code: m10.binomial
     grade: 10
+    term: 2
     name: Nhị thức Newton
     prereqs: [m10.counting, m8.identities]
   - code: m10.probability
     grade: 10
+    term: 2
     name: Xác suất cổ điển
     prereqs: [m10.counting, m4.fraction_simplify]
 
@@ -229,6 +256,7 @@ skills:
     prereqs: [m6.powers]
   - code: m11.exp_log
     grade: 11
+    term: 2
     name: Lũy thừa và lôgarit
     prereqs: [m6.powers]
   - code: m11.limits
@@ -237,6 +265,7 @@ skills:
     prereqs: [m8.rational_expr]
   - code: m11.derivative
     grade: 11
+    term: 2
     name: Đạo hàm
     prereqs: [m11.limits, m7.poly_mul]
 
@@ -247,10 +276,12 @@ skills:
     prereqs: [m11.derivative, m9.quadratic_equation]
   - code: m12.antiderivative
     grade: 12
+    term: 2
     name: Nguyên hàm
     prereqs: [m11.derivative]
   - code: m12.integral
     grade: 12
+    term: 2
     name: Tích phân
     prereqs: [m12.antiderivative]
   - code: m12.distance_3d
