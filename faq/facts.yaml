@@ -1,0 +1,276 @@
+# Câu hỏi có đáp án cố định: Học cùng trả lời ngay, không gọi AI (không phải chờ, không tốn lượt).
+#
+# Khi học sinh hỏi đúng một câu dưới đây (hoặc gần giống, kể cả viết không dấu), máy chủ gửi luôn
+# `answer`, kèm các gợi ý `suggest`. Câu khác đi hoặc hỏi thêm "tại sao" thì vẫn do AI trả lời.
+#
+# GIÁO VIÊN DUYỆT: mỗi đáp án phải đúng theo sách giáo khoa và dễ hiểu với lớp `grades`.
+# Muốn thêm câu: thêm một mục mới. Câu AI trả lời tốt trong bản xem lại chat hằng tuần cũng có thể
+# được chuyển vào đây sau khi giáo viên duyệt.
+#
+#   id        mã cố định (không đổi)
+#   subject   math | physics | chemistry | literature | english | science (Tự nhiên và Xã hội,
+#             Khoa học: trả lời được trong phiên của mọi môn)
+#   grades    [lớp nhỏ nhất, lớp lớn nhất] học sinh được trả lời bằng câu này
+#   questions các cách hỏi thường gặp (máy chủ bỏ dấu câu, chữ hoa, "ạ", "bạn ơi"…)
+#   answer    câu trả lời (Markdown), kết thúc bằng một câu hỏi nhỏ để học sinh nghĩ tiếp
+#   suggest   2–3 câu học sinh có thể bấm tiếp
+
+facts:
+  - id: sun_rise_set
+    subject: science
+    grades: [1, 9]
+    questions:
+      - mặt trời mọc ở hướng nào
+      - mặt trời mọc hướng nào
+      - mặt trời lặn ở hướng nào
+      - mặt trời lặn hướng nào
+      - mặt trời mọc và lặn ở hướng nào
+    answer: |
+      Mặt Trời **mọc ở hướng Đông** và **lặn ở hướng Tây**. 🌅
+
+      Mẹo nhớ: buổi sáng đứng giang tay, tay phải chỉ về phía Mặt Trời mọc (Đông) thì tay trái chỉ hướng Tây, trước mặt là hướng Bắc, sau lưng là hướng Nam.
+
+      Bạn thử nghĩ xem: buổi chiều, bóng của bạn ngả về hướng nào?
+    suggest: ["Bóng ngả về hướng Đông", "Vì sao có ngày và đêm?", "Có mấy hướng chính?"]
+
+  - id: four_directions
+    subject: science
+    grades: [1, 9]
+    questions:
+      - có mấy hướng chính
+      - bốn hướng chính là gì
+      - các phương hướng chính là gì
+    answer: |
+      Có **4 hướng chính**: **Đông, Tây, Nam, Bắc**. 🧭
+
+      Đứng giang tay, tay phải chỉ hướng Đông (nơi Mặt Trời mọc), tay trái là hướng Tây, trước mặt là hướng Bắc, sau lưng là hướng Nam.
+
+      Nếu bạn quay mặt về hướng Nam thì tay phải bạn chỉ hướng nào?
+    suggest: ["Hướng Tây", "Mặt trời mọc ở hướng nào?", "La bàn dùng để làm gì?"]
+
+  - id: whale_breathes
+    subject: science
+    grades: [1, 9]
+    questions:
+      - cá voi thở bằng gì
+      - cá voi thở bằng phổi hay mang
+      - cá voi có thở bằng mang không
+      - cá voi có phải là cá không
+    answer: |
+      Cá voi **thở bằng phổi**, không thở bằng mang. 🐋
+
+      Cá voi tuy sống dưới nước nhưng là **động vật có vú**: đẻ con và nuôi con bằng sữa. Nó phải ngoi lên mặt nước để lấy không khí qua lỗ thở trên đỉnh đầu, rồi mới lặn tiếp.
+
+      Bạn có biết con vật nào khác sống dưới nước mà cũng thở bằng phổi không?
+    suggest: ["Cá heo", "Cá thở bằng gì?", "Động vật có vú là gì?"]
+
+  - id: fish_breathe
+    subject: science
+    grades: [1, 9]
+    questions:
+      - cá thở bằng gì
+      - con cá thở bằng gì
+      - cá thở bằng mang hay phổi
+    answer: |
+      Phần lớn các loài cá **thở bằng mang**. 🐟
+
+      Nước đi qua mang, mang lấy khí ô-xi hoà tan trong nước để cá thở. Vì vậy cá ra khỏi nước lâu sẽ chết.
+
+      Còn cá voi thì thở bằng gì nhỉ?
+    suggest: ["Bằng phổi", "Ếch thở bằng gì?", "Ô-xi là gì?"]
+
+  - id: plants_need
+    subject: science
+    grades: [1, 9]
+    questions:
+      - cây cần gì để sống
+      - cây xanh cần gì để sống
+      - thực vật cần gì để sống và phát triển
+    answer: |
+      Cây cần **nước, ánh sáng, không khí** và **chất khoáng** (trong đất) để sống và lớn lên. 🌱
+
+      Nếu thiếu ánh sáng, cây sẽ yếu và lá vàng dần; thiếu nước thì cây héo.
+
+      Bạn thử đoán: cây trồng trong phòng tối lâu ngày sẽ thế nào?
+    suggest: ["Cây sẽ yếu và vàng lá", "Vì sao lá cây màu xanh?", "Cây thở như thế nào?"]
+
+  - id: earth_shape
+    subject: science
+    grades: [1, 9]
+    questions:
+      - trái đất có hình gì
+      - trái đất hình gì
+      - trái đất hình tròn hay hình cầu
+    answer: |
+      Trái Đất có **dạng hình cầu**, hơi dẹt ở hai cực. 🌍 Mô hình thu nhỏ của Trái Đất là **quả địa cầu**.
+
+      Bạn có biết Trái Đất quay quanh cái gì không?
+    suggest: ["Quanh Mặt Trời", "Vì sao có ngày và đêm?", "Một năm có bao nhiêu ngày?"]
+
+  - id: day_night
+    subject: science
+    grades: [1, 9]
+    questions:
+      - vì sao có ngày và đêm
+      - tại sao có ngày và đêm
+      - tại sao lại có ban ngày và ban đêm
+    answer: |
+      Vì **Trái Đất luôn tự quay quanh mình nó**. ☀️🌙
+
+      Phần Trái Đất quay về phía Mặt Trời được chiếu sáng là **ban ngày**; phần quay khuất phía bên kia là **ban đêm**. Trái Đất quay một vòng hết khoảng **24 giờ**, tức là một ngày đêm.
+
+      Bạn thử dùng đèn pin và quả bóng để làm thí nghiệm này không?
+    suggest: ["Làm thế nào?", "Mặt trời mọc ở hướng nào?", "Vì sao có bốn mùa?"]
+
+  - id: water_states
+    subject: science
+    grades: [3, 9]
+    questions:
+      - nước có mấy thể
+      - nước tồn tại ở những thể nào
+      - ba thể của nước là gì
+    answer: |
+      Nước có **3 thể**: **rắn** (nước đá), **lỏng** (nước ta uống) và **khí** (hơi nước). 💧
+
+      Nước đá tan thành nước lỏng; nước lỏng bay hơi thành hơi nước; hơi nước gặp lạnh lại ngưng tụ thành giọt nước.
+
+      Khi bạn đun sôi nước, nước chuyển sang thể nào?
+    suggest: ["Thể khí (hơi nước)", "Mưa từ đâu ra?", "Nước sôi ở bao nhiêu độ?"]
+
+  - id: water_boils
+    subject: science
+    grades: [3, 12]
+    questions:
+      - nước sôi ở bao nhiêu độ
+      - nhiệt độ sôi của nước là bao nhiêu
+    answer: |
+      Ở điều kiện bình thường (áp suất khí quyển ở mặt nước biển), nước tinh khiết **sôi ở 100 °C**. 🔥 Còn nước đá **tan ở 0 °C**.
+
+      Lên núi cao, nước sôi ở nhiệt độ thấp hơn 100 °C một chút.
+
+      Bạn đoán xem nước đá tan ở bao nhiêu độ?
+    suggest: ["0 °C", "Nước có mấy thể?", "Nhiệt kế dùng để làm gì?"]
+
+  - id: human_senses
+    subject: science
+    grades: [1, 5]
+    questions:
+      - con người có mấy giác quan
+      - người có mấy giác quan
+      - năm giác quan là gì
+    answer: |
+      Con người có **5 giác quan**: 👀 **thị giác** (mắt nhìn), 👂 **thính giác** (tai nghe), 👃 **khứu giác** (mũi ngửi), 👅 **vị giác** (lưỡi nếm), ✋ **xúc giác** (da cảm nhận).
+
+      Khi ăn một quả cam, bạn dùng những giác quan nào?
+    suggest: ["Mắt, mũi, lưỡi, tay", "Vì sao phải bảo vệ mắt?", "Mũi giúp mình làm gì?"]
+
+  - id: week_days
+    subject: math
+    grades: [1, 5]
+    questions:
+      - một tuần có mấy ngày
+      - 1 tuần có mấy ngày
+      - một tuần có bao nhiêu ngày
+    answer: |
+      Một tuần có **7 ngày**: thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy và Chủ nhật. 📅
+
+      Nếu hôm nay là thứ Sáu thì 2 ngày nữa là thứ mấy?
+    suggest: ["Chủ nhật", "Một năm có mấy tháng?", "Một ngày có bao nhiêu giờ?"]
+
+  - id: day_hours
+    subject: math
+    grades: [1, 5]
+    questions:
+      - một ngày có bao nhiêu giờ
+      - 1 ngày có mấy giờ
+      - một ngày có mấy giờ
+    answer: |
+      Một ngày có **24 giờ**. 🕛 Một ngày bắt đầu từ 12 giờ đêm hôm trước đến 12 giờ đêm hôm sau.
+
+      Buổi chiều 3 giờ còn được gọi là mấy giờ?
+    suggest: ["15 giờ", "Một giờ có bao nhiêu phút?", "Một tuần có mấy ngày?"]
+
+  - id: hour_minutes
+    subject: math
+    grades: [1, 5]
+    questions:
+      - một giờ có bao nhiêu phút
+      - 1 giờ bằng bao nhiêu phút
+      - 1 giờ có mấy phút
+    answer: |
+      **1 giờ = 60 phút**, và **1 phút = 60 giây**. ⏰
+
+      Vậy nửa giờ là bao nhiêu phút?
+    suggest: ["30 phút", "Một ngày có bao nhiêu giờ?", "Cách xem đồng hồ"]
+
+  - id: year_months
+    subject: math
+    grades: [1, 5]
+    questions:
+      - một năm có mấy tháng
+      - 1 năm có bao nhiêu tháng
+      - một năm có bao nhiêu ngày
+      - 1 năm có mấy ngày
+    answer: |
+      Một năm có **12 tháng**. Năm thường có **365 ngày**, năm nhuận có **366 ngày** (tháng Hai có 29 ngày). 🗓️
+
+      Mẹo nhớ số ngày: nắm hai bàn tay lại, đếm tháng trên các đốt lồi (31 ngày) và chỗ lõm (30 ngày, riêng tháng Hai có 28 hoặc 29 ngày).
+
+      Tháng 12 có bao nhiêu ngày?
+    suggest: ["31 ngày", "Một tuần có mấy ngày?", "Năm nhuận là gì?"]
+
+  - id: square_sides
+    subject: math
+    grades: [1, 5]
+    questions:
+      - hình vuông có mấy cạnh
+      - hình vuông có bao nhiêu cạnh
+      - hình vuông có mấy góc
+    answer: |
+      Hình vuông có **4 cạnh bằng nhau** và **4 góc vuông**. ⬜
+
+      Hình chữ nhật cũng có 4 góc vuông, nhưng khác hình vuông ở chỗ nào nhỉ?
+    suggest: ["Các cạnh không bằng nhau hết", "Hình tam giác có mấy cạnh?", "Chu vi hình vuông tính thế nào?"]
+
+  - id: triangle_sides
+    subject: math
+    grades: [1, 5]
+    questions:
+      - hình tam giác có mấy cạnh
+      - tam giác có mấy cạnh
+      - hình tam giác có mấy góc
+    answer: |
+      Hình tam giác có **3 cạnh**, **3 góc** và **3 đỉnh**. 🔺
+
+      Xung quanh bạn có đồ vật nào có hình tam giác không?
+    suggest: ["Biển báo giao thông", "Hình vuông có mấy cạnh?", "Hình tròn có cạnh không?"]
+
+  - id: water_formula
+    subject: chemistry
+    grades: [7, 12]
+    questions:
+      - công thức hoá học của nước là gì
+      - công thức hóa học của nước
+      - nước có công thức hoá học là gì
+    answer: |
+      Công thức hoá học của nước là **H₂O**: mỗi phân tử nước gồm **2 nguyên tử hydrogen (H)** và **1 nguyên tử oxygen (O)**.
+
+      Khối lượng phân tử của nước là 2·1 + 16 = **18 amu**.
+
+      Bạn thử tính khối lượng phân tử của khí carbon dioxide (CO₂) xem?
+    suggest: ["44 amu", "Phân tử là gì?", "Nguyên tố hoá học là gì?"]
+
+  - id: light_speed
+    subject: physics
+    grades: [7, 12]
+    questions:
+      - tốc độ ánh sáng là bao nhiêu
+      - vận tốc ánh sáng bằng bao nhiêu
+      - ánh sáng đi nhanh bao nhiêu
+    answer: |
+      Trong chân không, ánh sáng đi với tốc độ khoảng **300 000 km/s** (chính xác là 299 792 458 m/s, thường lấy **c = 3·10⁸ m/s**). ⚡
+
+      Ánh sáng từ Mặt Trời đến Trái Đất mất khoảng 8 phút 20 giây.
+
+      Vì sao khi có sấm sét, ta thấy tia chớp trước rồi mới nghe tiếng sấm?
+    suggest: ["Vì ánh sáng nhanh hơn âm thanh", "Tốc độ âm thanh là bao nhiêu?", "Năm ánh sáng là gì?"]
