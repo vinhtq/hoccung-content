@@ -1,0 +1,171 @@
+# Tiếng Anh skill graph, lớp 1–5 (first cut, 23/12/2026), following the topics of the primary
+# programme (GDPT 2018; Tiếng Anh 1–2 are optional, compulsory from lớp 3) as the common textbooks
+# (Global Success, i-Learn Smart Start, Family and Friends) teach them. Only what a machine can
+# grade reliably: words by topic (meaning both ways, spelling) and short grammar choices. Speaking
+# and writing are practised in the chat with the AI and are not part of mastery.
+#
+# Where the questions come from (backend app/learning/gen_english.py):
+#   - word skills (`words: <topic>`) build questions from english/vocab.yaml: the meaning of an
+#     English word, the English for a Vietnamese word, then typing the English word;
+#   - grammar skills (`bank: <name>`) use the hand-written sentences of english/grammar.yaml.
+#
+# Skill codes are permanent (mastery is stored by code): to rename, change `name` and keep `code`.
+# `term: 2` marks a topic taught in semester 2. Teacher review: review/english.md.
+# Teachers: please check the grade and the semester of each topic.
+
+subject: english
+skills:
+  # ---- Lớp 1
+  - code: e1.greetings
+    grade: 1
+    name: Chào hỏi (Hello, Goodbye, How are you?)
+    prereqs: []
+    bank: greetings
+  - code: e1.colours
+    grade: 1
+    name: Màu sắc
+    prereqs: []
+    words: colours
+  - code: e1.numbers
+    grade: 1
+    name: Số đếm 1–10
+    prereqs: []
+    words: numbers
+  - code: e1.animals
+    grade: 1
+    name: Con vật
+    prereqs: []
+    words: animals
+    term: 2
+  - code: e1.school_things
+    grade: 1
+    name: Đồ dùng học tập
+    prereqs: []
+    words: school_things
+    term: 2
+
+  # ---- Lớp 2
+  - code: e2.family
+    grade: 2
+    name: Gia đình
+    prereqs: []
+    words: family
+  - code: e2.body
+    grade: 2
+    name: Bộ phận cơ thể
+    prereqs: []
+    words: body
+  - code: e2.this_that
+    grade: 2
+    name: This is… / That is… / What is this?
+    prereqs: [e1.school_things]
+    bank: this_that
+  - code: e2.food
+    grade: 2
+    name: Đồ ăn, đồ uống
+    prereqs: []
+    words: food
+    term: 2
+  - code: e2.toys
+    grade: 2
+    name: Đồ chơi
+    prereqs: []
+    words: toys
+    term: 2
+
+  # ---- Lớp 3
+  - code: e3.numbers_20
+    grade: 3
+    name: Số đếm 11–20
+    prereqs: [e1.numbers]
+    words: numbers_20
+  - code: e3.a_an
+    grade: 3
+    name: Mạo từ a / an
+    prereqs: [e1.school_things]
+    bank: a_an
+  - code: e3.be
+    grade: 3
+    name: Động từ to be (am / is / are)
+    prereqs: [e2.this_that]
+    bank: be
+  - code: e3.house
+    grade: 3
+    name: Ngôi nhà, các phòng
+    prereqs: []
+    words: house
+  - code: e3.plural
+    grade: 3
+    name: Danh từ số nhiều (cats, boxes, children)
+    prereqs: [e3.a_an]
+    bank: plural
+    term: 2
+  - code: e3.clothes
+    grade: 3
+    name: Quần áo
+    prereqs: []
+    words: clothes
+    term: 2
+
+  # ---- Lớp 4
+  - code: e4.days
+    grade: 4
+    name: Các ngày trong tuần
+    prereqs: []
+    words: days
+  - code: e4.jobs
+    grade: 4
+    name: Nghề nghiệp
+    prereqs: []
+    words: jobs
+  - code: e4.prepositions
+    grade: 4
+    name: Giới từ chỉ vị trí (in, on, under, next to, behind)
+    prereqs: [e3.be]
+    bank: prepositions
+  - code: e4.can
+    grade: 4
+    name: Can / can't (khả năng)
+    prereqs: [e3.be]
+    bank: can
+  - code: e4.months
+    grade: 4
+    name: Các tháng trong năm
+    prereqs: [e4.days]
+    words: months
+    term: 2
+  - code: e4.present_simple
+    grade: 4
+    name: Thì hiện tại đơn (I like / she likes)
+    prereqs: [e3.be]
+    bank: present_simple
+    term: 2
+
+  # ---- Lớp 5
+  - code: e5.weather
+    grade: 5
+    name: Thời tiết, các mùa
+    prereqs: []
+    words: weather
+  - code: e5.wh_questions
+    grade: 5
+    name: Từ để hỏi (What, Where, When, Who, How)
+    prereqs: [e4.present_simple]
+    bank: wh_questions
+  - code: e5.places
+    grade: 5
+    name: Địa điểm trong thành phố
+    prereqs: []
+    words: places
+  - code: e5.past_be
+    grade: 5
+    name: Quá khứ của to be (was / were)
+    prereqs: [e3.be]
+    bank: past_be
+    term: 2
+  - code: e5.past_simple
+    grade: 5
+    name: Thì quá khứ đơn (played, went, ate)
+    prereqs: [e5.past_be, e4.present_simple]
+    bank: past_simple
+    term: 2

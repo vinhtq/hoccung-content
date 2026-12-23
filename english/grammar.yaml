@@ -1,0 +1,156 @@
+# Tiếng Anh grammar sentences, for the grammar skills of curriculum/english.yaml.
+# Each item: s = the sentence with ___ where the answer goes, a = the right answer,
+# w = wrong answers a learner could really pick, vi = the meaning (shown with the answer).
+# Difficulty 1 offers the answer and one wrong word, difficulty 2 all of them; difficulty 3 asks to
+# type the word, unless the bank says `typed: false` (answers too long to type).
+# Teachers: please check every sentence (review/english.md).
+
+greetings:
+  typed: false
+  ask: Chọn câu đáp phù hợp.
+  items:
+    - {s: "A: Hello! — B: ___", a: "Hello!", w: ["Goodbye!", "Thank you.", "I'm seven."], vi: "Xin chào! — Xin chào!"}
+    - {s: "A: How are you? — B: ___", a: "I'm fine, thank you.", w: ["I'm eight.", "My name is Nam.", "Goodbye!"], vi: "Bạn khoẻ không? — Mình khoẻ, cảm ơn bạn."}
+    - {s: "A: What's your name? — B: ___", a: "My name is Mai.", w: ["I'm fine.", "Hello!", "It's red."], vi: "Bạn tên là gì? — Mình tên là Mai."}
+    - {s: "A: Goodbye! — B: ___", a: "Bye! See you later.", w: ["Hello!", "I'm fine.", "Thank you."], vi: "Tạm biệt! — Tạm biệt! Hẹn gặp lại."}
+    - {s: "A: How old are you? — B: ___", a: "I'm seven years old.", w: ["I'm fine.", "My name is Nam.", "It's blue."], vi: "Bạn bao nhiêu tuổi? — Mình bảy tuổi."}
+    - {s: "A: Thank you! — B: ___", a: "You're welcome.", w: ["Goodbye!", "I'm nine.", "Hello!"], vi: "Cảm ơn bạn! — Không có gì."}
+    - {s: "A: Nice to meet you. — B: ___", a: "Nice to meet you, too.", w: ["I'm fine, thanks.", "Goodbye!", "My name is Mai."], vi: "Rất vui được gặp bạn. — Mình cũng rất vui được gặp bạn."}
+    - {s: "A: Good morning, teacher! — B: ___", a: "Good morning, class!", w: ["Good night!", "I'm six.", "You're welcome."], vi: "Chào buổi sáng cô ạ! — Chào buổi sáng các em!"}
+
+this_that:
+  items:
+    - {s: "___ is my pen. (cái bút ở ngay trong tay mình)", a: "This", w: ["That", "These"], vi: "Đây là cái bút của mình."}
+    - {s: "___ is a kite. (con diều ở trên trời, xa mình)", a: "That", w: ["This", "Those"], vi: "Kia là một con diều."}
+    - {s: "What ___ this? — It's a book.", a: "is", w: ["are", "am"], vi: "Đây là cái gì? — Đó là quyển sách."}
+    - {s: "What is this? — ___ a ruler.", a: "It's", w: ["I'm", "They're"], vi: "Đây là cái gì? — Đó là cái thước."}
+    - {s: "Is this your bag? — Yes, it ___.", a: "is", w: ["are", "am"], vi: "Đây có phải cặp của bạn không? — Đúng vậy."}
+    - {s: "Is that a cat? — No, it ___. It's a dog.", a: "isn't", w: ["aren't", "is"], vi: "Kia có phải con mèo không? — Không phải. Đó là con chó."}
+    - {s: "___ is my mother. (mẹ đứng cạnh mình)", a: "This", w: ["That", "It"], vi: "Đây là mẹ của mình."}
+    - {s: "What is ___? — It's a ball. (quả bóng ở xa)", a: "that", w: ["this", "those"], vi: "Kia là cái gì? — Đó là quả bóng."}
+
+a_an:
+  items:
+    - {s: "It's ___ apple.", a: "an", w: ["a"], vi: "Đó là một quả táo."}
+    - {s: "It's ___ book.", a: "a", w: ["an"], vi: "Đó là một quyển sách."}
+    - {s: "I have ___ egg.", a: "an", w: ["a"], vi: "Mình có một quả trứng."}
+    - {s: "She has ___ cat.", a: "a", w: ["an"], vi: "Bạn ấy có một con mèo."}
+    - {s: "It's ___ orange.", a: "an", w: ["a"], vi: "Đó là một quả cam."}
+    - {s: "This is ___ umbrella.", a: "an", w: ["a"], vi: "Đây là một cái ô."}
+    - {s: "That is ___ elephant.", a: "an", w: ["a"], vi: "Kia là một con voi."}
+    - {s: "I have ___ pencil.", a: "a", w: ["an"], vi: "Mình có một cái bút chì."}
+    - {s: "He is ___ doctor.", a: "a", w: ["an"], vi: "Ông ấy là một bác sĩ."}
+    - {s: "It's ___ ice cream.", a: "an", w: ["a"], vi: "Đó là một cây kem."}
+    - {s: "My mother is ___ teacher.", a: "a", w: ["an"], vi: "Mẹ mình là một giáo viên."}
+    - {s: "It's ___ old house.", a: "an", w: ["a"], vi: "Đó là một ngôi nhà cũ."}
+
+be:
+  items:
+    - {s: "I ___ a student.", a: "am", w: ["is", "are"], vi: "Mình là học sinh."}
+    - {s: "She ___ my sister.", a: "is", w: ["am", "are"], vi: "Bạn ấy là em gái mình."}
+    - {s: "They ___ my friends.", a: "are", w: ["is", "am"], vi: "Họ là bạn của mình."}
+    - {s: "He ___ ten years old.", a: "is", w: ["are", "am"], vi: "Bạn ấy mười tuổi."}
+    - {s: "We ___ in the classroom.", a: "are", w: ["is", "am"], vi: "Chúng mình đang ở trong lớp."}
+    - {s: "You ___ my best friend.", a: "are", w: ["is", "am"], vi: "Bạn là bạn thân nhất của mình."}
+    - {s: "The cat ___ black.", a: "is", w: ["are", "am"], vi: "Con mèo màu đen."}
+    - {s: "My books ___ on the desk.", a: "are", w: ["is", "am"], vi: "Sách của mình ở trên bàn."}
+    - {s: "It ___ a big house.", a: "is", w: ["are", "am"], vi: "Đó là một ngôi nhà lớn."}
+    - {s: "Nam and Mai ___ classmates.", a: "are", w: ["is", "am"], vi: "Nam và Mai là bạn cùng lớp."}
+
+plural:
+  items:
+    - {s: "one cat, two ___", a: "cats", w: ["cat", "cates"], vi: "một con mèo, hai con mèo"}
+    - {s: "one box, three ___", a: "boxes", w: ["boxs", "box"], vi: "một cái hộp, ba cái hộp"}
+    - {s: "one bus, two ___", a: "buses", w: ["buss", "bus"], vi: "một xe buýt, hai xe buýt"}
+    - {s: "one child, four ___", a: "children", w: ["childs", "childrens"], vi: "một đứa trẻ, bốn đứa trẻ"}
+    - {s: "one man, two ___", a: "men", w: ["mans", "mens"], vi: "một người đàn ông, hai người đàn ông"}
+    - {s: "one foot, two ___", a: "feet", w: ["foots", "feets"], vi: "một bàn chân, hai bàn chân"}
+    - {s: "one tooth, many ___", a: "teeth", w: ["tooths", "teeths"], vi: "một cái răng, nhiều cái răng"}
+    - {s: "one book, five ___", a: "books", w: ["bookes", "book"], vi: "một quyển sách, năm quyển sách"}
+    - {s: "one watch, two ___", a: "watches", w: ["watchs", "watch"], vi: "một cái đồng hồ đeo tay, hai cái"}
+    - {s: "one baby, three ___", a: "babies", w: ["babys", "babyes"], vi: "một em bé, ba em bé"}
+    - {s: "one mouse, two ___", a: "mice", w: ["mouses", "mices"], vi: "một con chuột, hai con chuột"}
+    - {s: "one dog, six ___", a: "dogs", w: ["doges", "dog"], vi: "một con chó, sáu con chó"}
+
+prepositions:
+  items:
+    - {s: "The book is ___ the desk. (ở trên mặt bàn)", a: "on", w: ["in", "under", "behind"], vi: "Quyển sách ở trên bàn."}
+    - {s: "The cat is ___ the box. (ở bên trong hộp)", a: "in", w: ["on", "under", "next to"], vi: "Con mèo ở trong hộp."}
+    - {s: "The ball is ___ the chair. (ở bên dưới ghế)", a: "under", w: ["on", "in", "behind"], vi: "Quả bóng ở dưới ghế."}
+    - {s: "The dog is ___ the door. (ở phía sau cửa)", a: "behind", w: ["in", "on", "under"], vi: "Con chó ở sau cửa."}
+    - {s: "The lamp is ___ the bed. (ở ngay bên cạnh giường)", a: "next to", w: ["in", "under", "on"], vi: "Cái đèn ở cạnh giường."}
+    - {s: "My pencils are ___ the pencil case. (ở bên trong hộp bút)", a: "in", w: ["on", "under", "behind"], vi: "Bút chì của mình ở trong hộp bút."}
+    - {s: "The picture is ___ the wall. (treo trên tường)", a: "on", w: ["in", "under", "next to"], vi: "Bức tranh ở trên tường."}
+    - {s: "The shoes are ___ the bed. (ở bên dưới giường)", a: "under", w: ["on", "in", "next to"], vi: "Đôi giày ở dưới gầm giường."}
+    - {s: "Mai sits ___ Nam. (ngồi ngay cạnh Nam)", a: "next to", w: ["under", "in", "on"], vi: "Mai ngồi cạnh Nam."}
+    - {s: "The tree is ___ the house. (ở phía sau ngôi nhà)", a: "behind", w: ["in", "on", "under"], vi: "Cái cây ở phía sau ngôi nhà."}
+
+can:
+  items:
+    - {s: "A fish ___ swim.", a: "can", w: ["can't"], vi: "Con cá biết bơi."}
+    - {s: "A fish ___ fly.", a: "can't", w: ["can"], vi: "Con cá không biết bay."}
+    - {s: "A bird ___ fly.", a: "can", w: ["can't"], vi: "Con chim biết bay."}
+    - {s: "A cat ___ read books.", a: "can't", w: ["can"], vi: "Con mèo không biết đọc sách."}
+    - {s: "A baby ___ drive a car.", a: "can't", w: ["can"], vi: "Em bé không biết lái ô tô."}
+    - {s: "A monkey ___ climb trees.", a: "can", w: ["can't"], vi: "Con khỉ biết trèo cây."}
+    - {s: "___ you swim? — Yes, I can.", a: "Can", w: ["Are", "Do"], vi: "Bạn có biết bơi không? — Có, mình biết."}
+    - {s: "Can she sing? — No, she ___.", a: "can't", w: ["isn't", "doesn't"], vi: "Bạn ấy có biết hát không? — Không, bạn ấy không biết."}
+    - {s: "An elephant ___ jump very high.", a: "can't", w: ["can"], vi: "Con voi không nhảy cao được."}
+    - {s: "A horse ___ run fast.", a: "can", w: ["can't"], vi: "Con ngựa chạy nhanh được."}
+
+present_simple:
+  items:
+    - {s: "I ___ apples. (like)", a: "like", w: ["likes", "liking"], vi: "Mình thích táo."}
+    - {s: "She ___ apples. (like)", a: "likes", w: ["like", "liking"], vi: "Bạn ấy thích táo."}
+    - {s: "He ___ to school by bike. (go)", a: "goes", w: ["go", "gos"], vi: "Bạn ấy đi học bằng xe đạp."}
+    - {s: "They ___ football after school. (play)", a: "play", w: ["plays", "playes"], vi: "Họ chơi bóng đá sau giờ học."}
+    - {s: "My mother ___ TV in the evening. (watch)", a: "watches", w: ["watch", "watchs"], vi: "Mẹ mình xem ti vi vào buổi tối."}
+    - {s: "We ___ English on Monday. (have)", a: "have", w: ["has", "haves"], vi: "Chúng mình có tiết tiếng Anh vào thứ Hai."}
+    - {s: "Nam ___ a dog. (have)", a: "has", w: ["have", "haves"], vi: "Nam có một con chó."}
+    - {s: "My father ___ milk. (drink)", a: "drinks", w: ["drink", "drinkes"], vi: "Bố mình uống sữa."}
+    - {s: "I ___ like fish. (không thích)", a: "don't", w: ["doesn't", "isn't"], vi: "Mình không thích cá."}
+    - {s: "She ___ like milk. (không thích)", a: "doesn't", w: ["don't", "isn't"], vi: "Bạn ấy không thích sữa."}
+    - {s: "___ you like bananas? — Yes, I do.", a: "Do", w: ["Does", "Are"], vi: "Bạn có thích chuối không? — Có."}
+    - {s: "My sister ___ her homework every day. (do)", a: "does", w: ["do", "dos"], vi: "Em gái mình làm bài tập mỗi ngày."}
+
+wh_questions:
+  typed: false
+  items:
+    - {s: "___ is your name? — My name is Lan.", a: "What", w: ["Where", "Who", "How"], vi: "Bạn tên là gì? — Mình tên là Lan."}
+    - {s: "___ do you live? — I live in Hà Nội.", a: "Where", w: ["What", "When", "Who"], vi: "Bạn sống ở đâu? — Mình sống ở Hà Nội."}
+    - {s: "___ is your birthday? — It's in May.", a: "When", w: ["Where", "What", "Who"], vi: "Sinh nhật bạn khi nào? — Vào tháng Năm."}
+    - {s: "___ is that man? — He's my uncle.", a: "Who", w: ["What", "Where", "How"], vi: "Người đàn ông kia là ai? — Đó là chú của mình."}
+    - {s: "___ are you? — I'm fine, thank you.", a: "How", w: ["What", "Who", "Where"], vi: "Bạn có khoẻ không? — Mình khoẻ, cảm ơn."}
+    - {s: "___ old are you? — I'm ten.", a: "How", w: ["What", "When", "Who"], vi: "Bạn bao nhiêu tuổi? — Mình mười tuổi."}
+    - {s: "___ colour is your bag? — It's blue.", a: "What", w: ["Who", "Where", "When"], vi: "Cặp của bạn màu gì? — Màu xanh dương."}
+    - {s: "___ is my pen? — It's under the chair.", a: "Where", w: ["What", "Who", "When"], vi: "Bút của mình ở đâu? — Nó ở dưới ghế."}
+    - {s: "___ do you get up? — At six o'clock.", a: "When", w: ["Where", "Who", "What colour"], vi: "Bạn ngủ dậy lúc nào? — Lúc sáu giờ."}
+    - {s: "___ is your teacher? — Ms Hoa.", a: "Who", w: ["Where", "When", "How"], vi: "Cô giáo của bạn là ai? — Cô Hoa."}
+
+past_be:
+  items:
+    - {s: "I ___ at home yesterday.", a: "was", w: ["were", "am"], vi: "Hôm qua mình ở nhà."}
+    - {s: "They ___ at the zoo last Sunday.", a: "were", w: ["was", "are"], vi: "Chủ nhật tuần trước họ ở sở thú."}
+    - {s: "She ___ ill last week.", a: "was", w: ["were", "is"], vi: "Tuần trước bạn ấy bị ốm."}
+    - {s: "We ___ in Đà Nẵng last summer.", a: "were", w: ["was", "are"], vi: "Mùa hè năm ngoái chúng mình ở Đà Nẵng."}
+    - {s: "The weather ___ sunny yesterday.", a: "was", w: ["were", "is"], vi: "Hôm qua trời nắng."}
+    - {s: "My parents ___ at work this morning.", a: "were", w: ["was", "are"], vi: "Sáng nay bố mẹ mình đi làm."}
+    - {s: "___ you at school yesterday? — Yes, I was.", a: "Were", w: ["Was", "Are"], vi: "Hôm qua bạn có ở trường không? — Có."}
+    - {s: "Was he happy? — Yes, he ___.", a: "was", w: ["were", "is"], vi: "Bạn ấy có vui không? — Có."}
+    - {s: "There ___ a cat in the garden yesterday.", a: "was", w: ["were", "is"], vi: "Hôm qua có một con mèo trong vườn."}
+    - {s: "The books ___ on the table last night.", a: "were", w: ["was", "are"], vi: "Tối qua mấy quyển sách ở trên bàn."}
+
+past_simple:
+  items:
+    - {s: "Yesterday I ___ football. (play)", a: "played", w: ["play", "plaied"], vi: "Hôm qua mình chơi bóng đá."}
+    - {s: "Last Sunday we ___ to the park. (go)", a: "went", w: ["goed", "go"], vi: "Chủ nhật tuần trước chúng mình đi công viên."}
+    - {s: "She ___ a cake yesterday. (eat)", a: "ate", w: ["eated", "eat"], vi: "Hôm qua bạn ấy ăn một cái bánh."}
+    - {s: "He ___ TV last night. (watch)", a: "watched", w: ["watch", "watcht"], vi: "Tối qua bạn ấy xem ti vi."}
+    - {s: "I ___ my grandparents last week. (visit)", a: "visited", w: ["visit", "visitted"], vi: "Tuần trước mình đến thăm ông bà."}
+    - {s: "They ___ a lot of animals at the zoo. (see)", a: "saw", w: ["seed", "see"], vi: "Họ nhìn thấy rất nhiều con vật ở sở thú."}
+    - {s: "My mother ___ a new dress. (buy)", a: "bought", w: ["buyed", "buy"], vi: "Mẹ mình đã mua một chiếc váy mới."}
+    - {s: "We ___ English songs in class. (sing)", a: "sang", w: ["singed", "sing"], vi: "Chúng mình hát bài hát tiếng Anh trong lớp."}
+    - {s: "I ___ go to school yesterday. (không đi)", a: "didn't", w: ["don't", "wasn't"], vi: "Hôm qua mình không đi học."}
+    - {s: "___ you do your homework? — Yes, I did.", a: "Did", w: ["Do", "Were"], vi: "Bạn đã làm bài tập chưa? — Rồi."}
+    - {s: "Nam ___ his room this morning. (clean)", a: "cleaned", w: ["clean", "cleanned"], vi: "Sáng nay Nam dọn phòng."}
+    - {s: "She ___ a letter to her friend. (write)", a: "wrote", w: ["writed", "write"], vi: "Bạn ấy viết thư cho bạn của mình."}
